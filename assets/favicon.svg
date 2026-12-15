@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="페이지포지">
+  <rect width="64" height="64" rx="14" fill="#12695b"/>
+  <rect x="17" y="13" width="30" height="38" rx="5" fill="#ffffff"/>
+  <rect x="23" y="23" width="18" height="4.5" rx="2.25" fill="#12695b"/>
+  <rect x="23" y="32" width="13" height="4.5" rx="2.25" fill="#12695b"/>
+  <rect x="23" y="41" width="18" height="4.5" rx="2.25" fill="#12695b" opacity=".45"/>
+</svg>

@@ -1,4 +1,95 @@
 /* ============================================================
+   판매 페이지 진입 (2026-12-16 추가) — 세 갈래 카드 + 판매처 링크
+   ============================================================ */
+.doors {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+.door {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px 22px 20px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: transform .15s, border-color .15s, box-shadow .15s;
+}
+.door:hover,
+.door:focus-visible {
+  color: var(--ink);
+  border-color: var(--teal);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(18, 105, 91, .10);
+  text-decoration: none;
+}
+.door-kicker {
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .06em;
+  color: var(--teal);
+}
+.door h3 {
+  margin: 0;
+  font-size: 1.12rem;
+  line-height: 1.4;
+  letter-spacing: -.01em;
+}
+.door p {
+  margin: 0;
+  font-size: .92rem;
+  line-height: 1.65;
+  color: var(--ink-2);
+}
+.door .door-go {
+  margin-top: auto;
+  padding-top: 12px;
+  font-size: .88rem;
+  font-weight: 700;
+  color: var(--teal-dark);
+}
+.door .door-go::after { content: " →"; }
+
+.store-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  font-size: .9rem;
+}
+.store-links .store-label {
+  font-weight: 700;
+  color: var(--ink-3);
+  margin-right: 4px;
+}
+.store-links a {
+  display: inline-block;
+  padding: 7px 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--ink-2);
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color .15s, color .15s;
+}
+.store-links a:hover {
+  border-color: var(--teal);
+  color: var(--teal-dark);
+  text-decoration: none;
+}
+
+@media (max-width: 860px) {
+  .doors { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
    페이지포지 PageForge — 원페이지 스타일
    외부 라이브러리·웹폰트 없음. 시스템 폰트만 씁니다.
    ============================================================ */
@@ -606,6 +697,16 @@ section[id] { scroll-margin-top: 78px; }
   color: var(--ink-3);
 }
 .footer-meta a { color: var(--ink-2); }
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 4px 0 0;
+  font-size: .84rem;
+}
+.footer-links a { color: var(--ink-3); text-decoration: none; }
+.footer-links a:hover { color: var(--teal-dark); text-decoration: underline; }
 
 /* ============================================================
    반응형

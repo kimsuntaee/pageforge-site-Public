@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>생활 준비물 추천 — 페이지포지</title>
-<meta name="description" content="집에서 자주 떨어지는 것부터 하나씩. 주방·세탁·위생·유아·간식·건강까지 12개 카테고리에서 지금 많이 팔리는 상품을 골라 정리했습니다. 가격은 2026년 12월 16일 기준.">
+<meta name="description" content="집에서 자주 떨어지는 것부터 아이 홈스쿨 준비물, 겨울 준비, 먹거리까지 42개 상품을 카테고리별로 정리했습니다. 쿠팡 파트너스·오늘의집 제휴 링크. 가격은 2026년 12월 16일 기준.">
 <meta name="author" content="김선태">
 <meta name="theme-color" content="#12695b">
 <meta name="robots" content="index,follow">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="페이지포지 PageForge">
 <meta property="og:title" content="생활 준비물 추천 — 페이지포지">
-<meta property="og:description" content="주방·세탁·위생·유아·간식·건강 12개 카테고리, 지금 많이 팔리는 상품만 골랐습니다.">
+<meta property="og:description" content="주방·세탁·홈스쿨·먹거리·겨울 준비까지 42개 상품, 카테고리별로 골랐습니다.">
 <meta property="og:url" content="https://kimsuntaee.github.io/pageforge-site-Public/coupang/">
 <meta property="og:locale" content="ko_KR">
 <style>
@@ -47,7 +47,16 @@
     border-radius:10px; font-size:13.5px; color:#33544c; line-height:1.55;
   }
   .disclosure strong{color:var(--brand-2)}
-  .grid{display:grid; grid-template-columns:1fr; gap:14px; margin:22px 0 0}
+  .toc{margin:20px 0 0; padding:0; list-style:none; display:flex; flex-wrap:wrap; gap:8px}
+  .toc a{
+    display:inline-block; font-size:13.5px; font-weight:600; color:var(--brand-2);
+    background:var(--bg-soft); border:1px solid var(--line); border-radius:999px; padding:8px 13px; min-height:38px;
+  }
+  .group{margin:34px 0 0}
+  .group-head{display:flex; align-items:baseline; gap:10px; border-bottom:2px solid var(--brand); padding-bottom:8px; margin:0 0 16px}
+  .group-head h2{font-size:20px; letter-spacing:-.02em; margin:0}
+  .group-head .count{font-size:13px; color:#6b7684; font-weight:600}
+  .grid{display:grid; grid-template-columns:1fr; gap:14px; margin:0}
   @media (min-width:600px){ .grid{grid-template-columns:1fr 1fr} }
   .card{
     display:flex; flex-direction:column; gap:10px; border:1px solid var(--line);
@@ -62,7 +71,7 @@
     display:inline-block; font-size:12px; font-weight:700; color:var(--brand-2);
     background:#eaf3f0; border-radius:999px; padding:4px 9px; letter-spacing:.01em;
   }
-  .card h2{font-size:16.5px; line-height:1.45; margin:0; letter-spacing:-.01em; font-weight:700}
+  .card h3{font-size:16.5px; line-height:1.45; margin:0; letter-spacing:-.01em; font-weight:700}
   .reason{margin:0; font-size:14.5px; color:var(--ink-soft)}
   .price-row{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; margin-top:auto}
   .price{font-size:19px; font-weight:800; letter-spacing:-.02em}
@@ -71,9 +80,11 @@
   .ship{font-size:12.5px; color:#6b7684}
   .btn{
     display:block; text-align:center; margin-top:2px; padding:13px 16px; border-radius:10px;
-    background:var(--brand); color:#fff;font-weight:700; font-size:15.5px; min-height:48px;
+    background:var(--brand); color:#fff; font-weight:700; font-size:15.5px; min-height:48px;
   }
   .btn:hover{background:var(--brand-2); text-decoration:none}
+  .btn.ohou{background:#2f3438}
+  .btn.ohou:hover{background:#1b1f22}
   .note{font-size:13px; color:#6b7684; margin:18px 0 0}
   .foot-nav{margin:26px 0 0; padding:18px 0 0; border-top:1px solid var(--line); font-size:14.5px; display:flex; flex-wrap:wrap; gap:14px}
   footer.site{margin-top:30px; border-top:1px solid var(--line); background:var(--bg-soft)}
@@ -96,114 +107,423 @@
 <main class="wrap">
 
   <h1>생활 준비물 추천</h1>
-  <p class="lead">집에서 자주 떨어지는 것부터, 하나씩. 주방·세탁·위생·유아·간식·건강까지 12개 카테고리에서 <strong>지금 많이 팔리는 상품</strong>을 골라 정리했습니다.</p>
-  <p class="meta">가격은 2026년 12월 16일 쿠팡 파트너스 화면에서 확인한 값입니다. 지금 보고 계실 때와 다를 수 있고, 할인은 예고 없이 끝납니다.</p>
+  <p class="lead">집에서 자주 떨어지는 것부터 아이 홈스쿨 준비물, 겨울 준비, 먹거리까지 <strong>42개 상품</strong>을 카테고리별로 골라 정리했습니다.</p>
+  <p class="meta">가격은 2026년 12월 16일 각 판매처(쿠팡 파트너스·오늘의집) 화면에서 확인한 값입니다. 지금 보고 계실 때와 다를 수 있고, 할인은 예고 없이 끝납니다.</p>
 
-  <p class="disclosure"><strong>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong><br>상품을 사는 값은 그대로이고, 이 페이지의 링크를 거쳐 구매하시면 그중 일부가 저에게 돌아옵니다.</p>
+  <p class="disclosure"><strong>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong><br>
+  이 페이지에는 오늘의집 제휴 링크가 포함되어 있으며, 구매 시 일정액의 수수료를 받을 수 있습니다.<br>
+  상품을 사는 값은 그대로이고, 이 페이지의 링크를 거쳐 구매하시면 그중 일부가 저에게 돌아옵니다.</p>
 
-  <div class="grid">
+  <ul class="toc">
+    <li><a href="#kitchen">🍳 주방·살림</a></li>
+    <li><a href="#clean">🧺 청소·세탁·욕실</a></li>
+    <li><a href="#kids">👶 아이·홈스쿨</a></li>
+    <li><a href="#food">🍎 먹거리·간식</a></li>
+    <li><a href="#winter">🧣 겨울·나들이</a></li>
+    <li><a href="#daily">🎧 매일 쓰는 잡화</a></li>
+    <li><a href="#ohou">🛋️ 오늘의집</a></li>
+  </ul>
 
-    <article class="card">
-      <div class="card-top"><span class="emoji" aria-hidden="true">🍳</span><span class="chip">주방·조리도구</span></div>
-      <h2>휘슬러 인덕션 시아믹 세라믹 팬 세트 2종 (24cm + 28cm)</h2>
-      <p class="reason">24cm와 28cm 두 사이즈 한 세트. 프라이팬 하나로 대부분의 요리를 해결하고 싶을 때 좋습니다.</p>
-      <div class="price-row"><span class="price">41,900원</span><span class="was">129,000원</span><span class="off">67%</span><span class="ship">로켓배송</span></div>
-      <a class="btn" href="https://link.coupang.com/a/jwgEc37omi" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
-    </article>
+  <!-- ── 주방·살림 ─────────────────────────────────────────── -->
+  <section class="group" id="kitchen">
+    <div class="group-head"><h2>🍳 주방·살림</h2><span class="count">4개</span></div>
+    <div class="grid">
 
-    <article class="card">
-      <div class="card-top"><span class="emoji" aria-hidden="true">🧻</span><span class="chip">생활잡화·위생</span></div>
-      <h2>깨끗한나라 순수 프리미엄 더 퍼스트 천연펄프 3겹 롤화장지 30m × 30개입</h2>
-      <p class="reason">3겹 30m 30롤. 집에서 가장 먼저 떨어지는 물건이라 한 번에 쌓아 두기 좋습니다.</p>
-      <div class="price-row"><span class="price">16,920원</span><span class="was">32,900원</span><span class="off">48%</span><span class="ship">로켓배송</span></div>
-      <a class="btn" href="https://link.coupang.com/a/jwg3T4mpRA" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
-    </article>
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🍳</span><span class="chip">주방·조리도구</span></div>
+        <h3>휘슬러 인덕션 시아믹 세라믹 팬 세트 2종 (24cm + 28cm)</h3>
+        <p class="reason">24cm와 28cm 두 사이즈 한 세트. 프라이팬 하나로 대부분의 요리를 해결하고 싶을 때 좋습니다.</p>
+        <div class="price-row"><span class="price">41,900원</span><span class="was">129,000원</span><span class="off">67%</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwgEc37omi" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
 
-    <article class="card">
-      <div class="card-top"><span class="emoji" aria-hidden="true">🧺</span><span class="chip">세탁·청소</span></div>
-      <h2>액츠 퍼펙트 실내건조 프레시 플로럴향 액상세제 3.2L</h2>
-      <p class="reason">실내건조용이라 빨래를 집 안에 널어 말리는 집에 맞습니다. 3.2L 한 통이면 한동안 넉넉합니다.</p>
-      <div class="price-row"><span class="price">7,950원</span><span class="was">17,900원</span><span class="off">55%</span><span class="ship">로켓배송</span></div>
-      <a class="btn" href="https://link.coupang.com/a/jwg5qZfaKa" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
-    </article>
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🍜</span><span class="chip">주방 소품</span></div>
+        <h3>아띠홈 딥모드 전자레인지 라면용기 2개</h3>
+        <p class="reason">전자레인지에 바로 넣는 라면용기 두 개. 냄비 안 꺼내고 한 그릇으로 끝낼 때.</p>
+        <div class="price-row"><span class="price">8,580원</span><span class="was">19,500원</span><span class="off">56%</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwhi5DWrLw" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
 
-    <article class="card">
-      <div class="card-top"><span class="emoji" aria-hidden="true">👶</span><span class="chip">유아·아동</span></div>
-      <h2>코멧 오리지널 유아용 아기물티슈 캡형 100매 × 10개</h2>
-      <p class="reason">캡형 100매 10팩 묶음. 하루에도 몇 장씩 쓰는 소모품이라 묶음이 편합니다.</p>
-      <div class="price-row"><span class="price">8,990원</span><span class="was">18,000원</span><span class="off">50%</span><span class="ship">로켓배송</span></div>
-      <a class="btn" href="https://link.coupang.com/a/jwg6OF7gjI" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
-    </article>
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🧊</span><span class="chip">냉장고 관리</span></div>
+        <h3>제로모어 냉장고 탈취제 PRO, 2개, 4ml</h3>
+        <p class="reason">김치·생선 냄새가 신경 쓰일 때 냉장고 안에 붙여 두는 탈취제. 2개 한 세트입니다.</p>
+        <div class="price-row"><span class="price">8,990원</span><span class="was">29,990원</span><span class="off">70%</span><span class="ship">판매자배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwiqOuJpBs" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
 
-    <article class="card">
-      <div class="card-top"><span class="emoji" aria-hidden="true">🧸</span><span class="chip">완구·아동</span></div>
-      <h2>토요요 어린이 토끼 의사 역할 병원놀이 세트</h2>
-      <p class="reason">진찰 도구와 토끼 인형이 한 세트. 아이가 병원 놀이를 좋아할 때 꺼내 주기 좋습니다.</p>
-      <div class="price-row"><span class="price">14,800원</span><span class="was">26,000원</span><span class="off">43%</span><span class="ship">로켓배송</span></div>
-      <a class="btn" href="https://link.coupang.com/a/jwg7RsA3ga" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
-    </article>
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🧳</span><span class="chip">수납</span></div>
+        <h3>할로글로리 3D 입체 진공 압축팩 대용량 (3개입)</h3>
+        <p class="reason">이불·패딩처럼 부피만 큰 옷을 눌러 담는 압축백. 옷장 계절 정리할 때 쓰기 좋습니다.</p>
+        <div class="price-row"><span class="price">8,700원</span><span class="was">29,800원</span><span class="off">70%</span><span class="ship">판매자배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwirUAA8xU" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
 
-    <article class="card">
-      <div class="card-top"><span class="emoji" aria-hidden="true">🧦</span><span class="chip">패션잡화</span></div>
-      <h2>양과말 무압박 수면양말 4P</h2>
-      <p class="reason">조이는 밴드가 없는 수면양말 4켤레. 발이 차서 잘 때 양말을 신는 편이라면.</p>
-      <div class="price-row"><span class="price">7,900원</span><span class="was">31,900원</span><span class="off">75%</span><span class="ship">판매자배송</span></div>
-      <a class="btn" href="https://link.coupang.com/a/jwg9H67BFQ" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
-    </article>
+    </div>
+  </section>
 
-    <article class="card">
-      <div class="card-top"><span class="emoji" aria-hidden="true">🐟</span><span class="chip">간식·식품</span></div>
-      <h2>서건푸드 실속 진미채 대용량 400g</h2>
-      <p class="reason">400g 한 봉지. 반찬이 없을 때 한 접시 내기 좋고, 아이 간식으로도 꺼내기 편합니다.</p>
-      <div class="price-row"><span class="price">11,060원</span><span class="was">21,800원</span><span class="off">49%</span><span class="ship">판매자배송</span></div>
-      <a class="btn" href="https://link.coupang.com/a/jwhcY8Qvgi" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
-    </article>
+  <!-- ── 청소·세탁·욕실 ────────────────────────────────────── -->
+  <section class="group" id="clean">
+    <div class="group-head"><h2>🧺 청소·세탁·욕실</h2><span class="count">6개</span></div>
+    <div class="grid">
 
-    <article class="card">
-      <div class="card-top"><span class="emoji" aria-hidden="true">🪥</span><span class="chip">건강·구강</span></div>
-      <h2>가그린 어린이용 구강세정제 사과향 380ml × 3개</h2>
-      <p class="reason">사과향 380ml 세 병. 양치가 아직 서툰 아이의 마무리 한 번으로 쓰기 좋습니다.</p>
-      <div class="price-row"><span class="price">6,790원</span><span class="was">16,500원</span><span class="off">58%</span><span class="ship">로켓배송</span></div>
-      <a class="btn" href="https://link.coupang.com/a/jwhdZbnK5A" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
-    </article>
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🧻</span><span class="chip">생활잡화·위생</span></div>
+        <h3>깨끗한나라 순수 프리미엄 더 퍼스트 3겹 롤화장지 30m × 30개입</h3>
+        <p class="reason">3겹 30m 30롤. 집에서 가장 먼저 떨어지는 물건이라 한 번에 쌓아 두기 좋습니다.</p>
+        <div class="price-row"><span class="price">16,920원</span><span class="was">32,900원</span><span class="off">48%</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwg3T4mpRA" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
 
-    <article class="card">
-      <div class="card-top"><span class="emoji" aria-hidden="true">🍎</span><span class="chip">신선식품</span></div>
-      <h2>최대 15brix 세척사과 껍질째 먹는 햇사과 3kg</h2>
-      <p class="reason">씻어 나와 껍질째 먹는 사과 3kg 한 박스. 냉장고 과일칸이 비었을 때 채우기 좋습니다.</p>
-      <div class="price-row"><span class="price">10,600원</span><span class="was">29,900원</span><span class="off">64%</span><span class="ship">판매자배송</span></div>
-      <a class="btn" href="https://link.coupang.com/a/jwhgnWzEXs" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
-    </article>
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🧴</span><span class="chip">세탁</span></div>
+        <h3>액츠 퍼펙트 실내건조 프레시 플로럴향 액상세제 3.2L</h3>
+        <p class="reason">실내건조용이라 빨래를 집 안에 널어 말리는 집에 맞습니다. 3.2L 한 통이면 한동안 넉넉합니다.</p>
+        <div class="price-row"><span class="price">7,950원</span><span class="was">17,900원</span><span class="off">55%</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwg5qZfaKa" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
 
-    <article class="card">
-      <div class="card-top"><span class="emoji" aria-hidden="true">🍜</span><span class="chip">주방 소품·수납</span></div>
-      <h2>아띠홈 딥모드 전자레인지 라면용기 2개</h2>
-      <p class="reason">전자레인지에 바로 넣는 라면용기 두 개. 냄비 안 꺼내고 한 그릇으로 끝낼 때.</p>
-      <div class="price-row"><span class="price">8,580원</span><span class="was">19,500원</span><span class="off">56%</span><span class="ship">로켓배송</span></div>
-      <a class="btn" href="https://link.coupang.com/a/jwhi5DWrLw" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
-    </article>
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🌀</span><span class="chip">세탁</span></div>
+        <h3>스너글 고농축 섬유유연제 블루 스파클 플러스 본품 4L</h3>
+        <p class="reason">고농축이라 조금만 넣는 4L 대용량. 세제와 함께 두면 세탁 순서가 단순해집니다.</p>
+        <div class="price-row"><span class="price">13,000원</span><span class="was">31,500원</span><span class="off">58%</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwiIayDww8" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
 
-    <article class="card">
-      <div class="card-top"><span class="emoji" aria-hidden="true">🎧</span><span class="chip">디지털·음향</span></div>
-      <h2>샥즈 오픈 런 프로 2 골전도 블루투스 이어폰 S820</h2>
-      <p class="reason">귀를 막지 않는 오픈형. 운동하거나 오래 착용하는 편이라면 한 번쯤 비교해 볼 만한 제품입니다.</p>
-      <div class="price-row"><span class="price">129,000원</span><span class="was">269,000원</span><span class="off">52%</span><span class="ship">판매자배송</span></div>
-      <a class="btn" href="https://link.coupang.com/a/jwhe4OPlq8" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
-    </article>
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🧻</span><span class="chip">생활잡화</span></div>
+        <h3>코디 뉴플라워 천연펄프 미용티슈 2겹 250매 × 6개</h3>
+        <p class="reason">2겹 250매 여섯 갑. 화장대·식탁·차 안에 하나씩 두기 좋은 묶음입니다.</p>
+        <div class="price-row"><span class="price">7,740원</span><span class="was">10,470원</span><span class="off">26%</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwiLmPrSA8" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
 
-    <article class="card">
-      <div class="card-top"><span class="emoji" aria-hidden="true">🤖</span><span class="chip">생활가전</span></div>
-      <h2>틴도우 올인원 물걸레 로봇청소기 T11S</h2>
-      <p class="reason">물걸레까지 한 번에 하는 올인원. 청소에 쓰는 시간을 줄이고 싶을 때 보는 제품입니다.</p>
-      <div class="price-row"><span class="price">109,900원</span><span class="was">129,900원</span><span class="off">15%</span><span class="ship">판매자배송</span></div>
-      <a class="btn" href="https://link.coupang.com/a/jwhhijpd0e" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
-    </article>
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🍽️</span><span class="chip">식탁·손님상</span></div>
+        <h3>미쁘 프리미 냅킨, 흰색, 10,000개입</h3>
+        <p class="reason">만 개들이 대용량 냅킨. 손님이 잦은 집이나 매일 식탁에 깔아 쓰는 집에 맞습니다.</p>
+        <div class="price-row"><span class="price">15,520원</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwivELu2yO" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
 
-  </div>
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🪥</span><span class="chip">건강·구강</span></div>
+        <h3>가그린 어린이용 구강세정제 사과향 380ml × 3개</h3>
+        <p class="reason">사과향 380ml 세 병. 양치가 아직 서툰 아이의 마무리 한 번으로 쓰기 좋습니다.</p>
+        <div class="price-row"><span class="price">6,790원</span><span class="was">16,500원</span><span class="off">58%</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwhdZbnK5A" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
 
-  <p class="note">위 가격은 2026년 12월 16일 쿠팡 파트너스 화면 기준입니다. 상품 정보와 가격은 판매자 사정에 따라 바뀌니, 구매 전에 쿠팡 상품 페이지에서 한 번 더 확인해 주세요.</p>
+    </div>
+  </section>
 
-  <p class="disclosure"><strong>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong><br>이 페이지에 상품 사진은 넣지 않았습니다. 상품의 실제 모습과 구성은 쿠팡 상품 페이지에서 확인하실 수 있습니다.</p>
+  <!-- ── 아이·홈스쿨 ──────────────────────────────────────── -->
+  <section class="group" id="kids">
+    <div class="group-head"><h2>👶 아이·홈스쿨</h2><span class="count">11개</span></div>
+    <div class="grid">
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">👶</span><span class="chip">유아·아동</span></div>
+        <h3>코멧 오리지널 유아용 아기물티슈 캡형 100매 × 10개</h3>
+        <p class="reason">캡형 100매 10팩 묶음. 하루에도 몇 장씩 쓰는 소모품이라 묶음이 편합니다.</p>
+        <div class="price-row"><span class="price">8,990원</span><span class="was">18,000원</span><span class="off">50%</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwg6OF7gjI" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">✏️</span><span class="chip">한글 쓰기</span></div>
+        <h3>펜피아 한글 쓰기 세트 1·2·3단계 배움노트 (1세트)</h3>
+        <p class="reason">획순부터 낱말 쓰기, 받아쓰기까지 단계별로 이어 쓰는 세 권. 홈스쿨 첫 쓰기 준비물.</p>
+        <div class="price-row"><span class="price">14,000원</span><span class="was">18,000원</span><span class="off">22%</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/ju3MroWW5Y" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🔤</span><span class="chip">한글 교구</span></div>
+        <h3>플레이맥스 매일 꼭 자석글자 한글, 104피스</h3>
+        <p class="reason">냉장고·화이트보드에 붙여 낱말을 만드는 자석글자 104피스. 놀이처럼 한글을 익힐 때.</p>
+        <div class="price-row"><span class="price">11,900원</span><span class="was">25,000원</span><span class="off">52%</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwbM2LBsLk" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🔢</span><span class="chip">숫자 학습</span></div>
+        <h3>혼자서도 잘하는 첫 숫자 쓰기 (길벗스쿨, 1권)</h3>
+        <p class="reason">숫자 모양을 처음 잡는 아이가 혼자 한 장씩 넘겨 쓰도록 만든 워크북입니다.</p>
+        <div class="price-row"><span class="price">6,750원</span><span class="was">7,500원</span><span class="off">10%</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwbHnZYwGO" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🃏</span><span class="chip">낱말카드 만들기</span></div>
+        <h3>올커버 내가 꾸미는 무지 단어카드 400매 (화이트)</h3>
+        <p class="reason">앞면에 글자, 뒷면에 그림을 직접 그려 우리 아이만의 낱말 카드를 만드는 무지 카드 400매.</p>
+        <div class="price-row"><span class="price">8,900원</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/ju3KHdsS7g" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🖍️</span><span class="chip">미술</span></div>
+        <h3>지구화학 투명이 색연필 36색</h3>
+        <p class="reason">36색 한 통. 색칠과 그림 일기용으로 가장 무난한 기본 색연필 세트입니다.</p>
+        <div class="price-row"><span class="price">8,920원</span></div>
+        <a class="btn" href="https://link.coupang.com/a/ju3I2wryoK" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">📓</span><span class="chip">미술</span></div>
+        <h3>탐사 손잡이가 있는 스케치북 130g, 8절, 3개 (각 30매)</h3>
+        <p class="reason">들고 다니기 좋은 손잡이형 스케치북 세 권. 색연필과 함께 두면 숙제가 빨라집니다.</p>
+        <div class="price-row"><span class="price">6,520원</span><span class="was">8,000원</span><span class="off">18%</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwbKArRePk" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">👝</span><span class="chip">홈스쿨 책상</span></div>
+        <h3>HB문화사 솔리드 캔버스 페브릭 확장형 필통 (핑크)</h3>
+        <p class="reason">펼치면 필기구가 한눈에 보이는 확장형 파우치. 책상 위 정리용으로 씁니다.</p>
+        <div class="price-row"><span class="price">11,400원</span><span class="was">14,440원</span><span class="off">21%</span><span class="ship">판매자배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwbPQAouHc" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🧸</span><span class="chip">완구·아동</span></div>
+        <h3>토요요 어린이 토끼 의사 역할 병원놀이 세트</h3>
+        <p class="reason">진찰 도구와 토끼 인형이 한 세트. 아이가 병원 놀이를 좋아할 때 꺼내 주기 좋습니다.</p>
+        <div class="price-row"><span class="price">14,800원</span><span class="was">26,000원</span><span class="off">43%</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwg7RsA3ga" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🌙</span><span class="chip">신생아·수면</span></div>
+        <h3>머미쿨쿨 메쉬 무소음 스와들 스트랩 수트 속싸개 (국내생산)</h3>
+        <p class="reason">메쉬 소재 속싸개. 아기가 손을 뻗어 잠을 깰 때 감싸 주는 용도로 찾는 제품입니다.</p>
+        <div class="price-row"><span class="price">27,900원</span><span class="was">40,000원</span><span class="off">30%</span><span class="ship">판매자배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwiGj3enRY" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🎄</span><span class="chip">시즌·파티</span></div>
+        <h3>러블리팜 LED 크리스마스 매직벌룬 + 아크릴 트리 세트</h3>
+        <p class="reason">벌룬과 아크릴 트리를 한 번에 꾸미는 세트. 12월 아이 방·거실 분위기용입니다.</p>
+        <div class="price-row"><span class="price">23,370원</span><span class="was">71,820원</span><span class="off">67%</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwiuGz5XZA" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── 먹거리·간식 ──────────────────────────────────────── -->
+  <section class="group" id="food">
+    <div class="group-head"><h2>🍎 먹거리·간식</h2><span class="count">5개</span></div>
+    <div class="grid">
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🐟</span><span class="chip">반찬·간식</span></div>
+        <h3>서건푸드 실속 진미채 대용량 400g</h3>
+        <p class="reason">400g 한 봉지. 반찬이 없을 때 한 접시 내기 좋고, 아이 간식으로도 꺼내기 편합니다.</p>
+        <div class="price-row"><span class="price">11,060원</span><span class="was">21,800원</span><span class="off">49%</span><span class="ship">판매자배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwhcY8Qvgi" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🍲</span><span class="chip">국·탕</span></div>
+        <h3>비비고 한우사골곰탕, 500g × 18개</h3>
+        <p class="reason">500g 18봉. 밥 말아 한 끼 해결하거나 아이 반찬 국물로 쓰기 좋은 묶음입니다.</p>
+        <div class="price-row"><span class="price">19,900원</span><span class="was">63,000원</span><span class="off">68%</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwitLDxb88" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🍎</span><span class="chip">과일</span></div>
+        <h3>최대 15brix 세척사과 껍질째 먹는 햇사과 3kg</h3>
+        <p class="reason">씻어 나와 껍질째 먹는 사과 3kg 한 박스. 냉장고 과일칸이 비었을 때 채우기 좋습니다.</p>
+        <div class="price-row"><span class="price">10,600원</span><span class="was">29,900원</span><span class="off">64%</span><span class="ship">판매자배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwhgnWzEXs" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🍯</span><span class="chip">한국 간식</span></div>
+        <h3>김규흔한과 패스츄리 꿀약과 16p + 쇼핑백 (480g)</h3>
+        <p class="reason">꿀을 넣어 구운 약과 16개. 손님상이나 아이 간식으로 내기 좋은 포장입니다.</p>
+        <div class="price-row"><span class="price">11,150원</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwbSY1H2FE" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🥤</span><span class="chip">음료</span></div>
+        <h3>코카콜라 오리지널 190ml × 30개</h3>
+        <p class="reason">작은 캔 30개 묶음. 손님이나 아이 친구가 왔을 때 꺼내 두기 좋은 사이즈입니다.</p>
+        <div class="price-row"><span class="price">13,480원</span><span class="was">21,900원</span><span class="off">38%</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwiKkSlucm" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── 겨울·나들이 ──────────────────────────────────────── -->
+  <section class="group" id="winter">
+    <div class="group-head"><h2>🧣 겨울·나들이</h2><span class="count">6개</span></div>
+    <div class="grid">
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🪟</span><span class="chip">단열·방풍</span></div>
+        <h3>핀즈 외풍차단 비닐 창문 방풍비닐</h3>
+        <p class="reason">창문에서 새는 찬 바람을 막는 비닐. 난방비가 신경 쓰이는 겨울에 붙여 두는 물건입니다.</p>
+        <div class="price-row"><span class="price">14,480원</span><span class="was">45,000원</span><span class="off">67%</span><span class="ship">판매자배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwixJnwN9E" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🧣</span><span class="chip">방한</span></div>
+        <h3>라세르 겨울 방한 기모 바라클라바</h3>
+        <p class="reason">목·귀·머리를 한 번에 감싸는 기모 바라클라바. 출퇴근이나 아이 하원길에 쓰기 좋습니다.</p>
+        <div class="price-row"><span class="price">9,800원</span><span class="was">65,000원</span><span class="off">85%</span><span class="ship">판매자배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwiBQnhbO0" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">👖</span><span class="chip">겨울 의류</span></div>
+        <h3>에이플심플 겨울 일자 기모바지</h3>
+        <p class="reason">안쪽에 기모를 넣은 일자핏 바지. 두꺼운 옷을 여러 겹 입기 싫을 때 한 장으로 버팁니다.</p>
+        <div class="price-row"><span class="price">14,900원</span><span class="was">22,900원</span><span class="off">35%</span><span class="ship">판매자배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwiFsn3sHI" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">☂️</span><span class="chip">장마·우산</span></div>
+        <h3>아머렉스 UV차단 3단자동우산 (암막 겸 우양산)</h3>
+        <p class="reason">버튼 한 번에 펴지는 3단 자동우산. 가방에 넣어 두면 비 오는 날 바로 씁니다.</p>
+        <div class="price-row"><span class="price">9,890원</span><span class="was">25,000원</span><span class="off">60%</span><span class="ship">판매자배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwiCCeLfnU" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🧦</span><span class="chip">수면</span></div>
+        <h3>양과말 무압박 수면양말 4P</h3>
+        <p class="reason">조이는 밴드가 없는 수면양말 4켤레. 발이 차서 잘 때 양말을 신는 편이라면.</p>
+        <div class="price-row"><span class="price">7,900원</span><span class="was">31,900원</span><span class="off">75%</span><span class="ship">판매자배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwg9H67BFQ" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">😴</span><span class="chip">수면</span></div>
+        <h3>슬립핏 4D 고급 암막 수면안대</h3>
+        <p class="reason">빛을 막는 입체형 수면안대. 낮잠이나 불빛에 예민한 아이·어른이 함께 쓰는 물건입니다.</p>
+        <div class="price-row"><span class="price">5,900원</span><span class="was">35,000원</span><span class="off">83%</span><span class="ship">판매자배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwiyObKTIG" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── 매일 쓰는 잡화 ───────────────────────────────────── -->
+  <section class="group" id="daily">
+    <div class="group-head"><h2>🎧 매일 쓰는 잡화</h2><span class="count">8개</span></div>
+    <div class="grid">
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">📱</span><span class="chip">휴대폰 케이스</span></div>
+        <h3>누아트 변색없는 1mm 초슬림 힌지보호 투명 휴대폰 케이스</h3>
+        <p class="reason">변색이 잘 안 되는 1mm 투명 케이스. 두껍지 않아 그립이 편한 쪽을 찾을 때.</p>
+        <div class="price-row"><span class="price">20,900원</span><span class="was">57,700원</span><span class="off">63%</span><span class="ship">로켓배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwiwz3FzSC" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🎀</span><span class="chip">미용잡화</span></div>
+        <h3>헤어센틱 무매듭 여성 머리끈 500개 + 파우치 5개</h3>
+        <p class="reason">매듭 없이 묶는 머리끈 500개 묶음. 자주 잃어버리는 물건이라 넉넉한 쪽이 편합니다.</p>
+        <div class="price-row"><span class="price">8,900원</span><span class="was">50,000원</span><span class="off">82%</span><span class="ship">판매자배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwiAT7CAyy" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">💎</span><span class="chip">액세서리</span></div>
+        <h3>FISIVER 진주 귀걸이 5종세트</h3>
+        <p class="reason">진주 귀걸이 다섯 켤레. 손님 모시는 날이나 회식 자리에 골라 끼기 좋습니다.</p>
+        <div class="price-row"><span class="price">9,900원</span><span class="was">29,800원</span><span class="ship">판매자배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwiEqNhwd2" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">👟</span><span class="chip">신발·발 관리</span></div>
+        <h3>이노벨런스 기능성 아치 쿠션 깔창</h3>
+        <p class="reason">발 아치를 받쳐 주는 쿠션 깔창. 오래 서서 일하거나 걸을 때 신발 안에 넣어 씁니다.</p>
+        <div class="price-row"><span class="price">9,800원</span><span class="was">60,000원</span><span class="off">84%</span><span class="ship">판매자배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwizXNfvEb" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🎒</span><span class="chip">가방</span></div>
+        <h3>스위스톤 대용량 노트북 백팩 확장형 (ST4D18)</h3>
+        <p class="reason">노트북을 넣고도 여유가 남는 확장형 백팩. 출퇴근 가방과 여행 가방을 하나로 쓸 때.</p>
+        <div class="price-row"><span class="price">29,800원</span><span class="was">98,000원</span><span class="off">70%</span><span class="ship">판매자배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwiDy3Y9GS" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🐕</span><span class="chip">반려동물</span></div>
+        <h3>리노아 강아지 미끄럼방지 양말 (1세트, 5색)</h3>
+        <p class="reason">미끄러운 마루에서 미끄러지는 강아지·고양이 발에 신기는 양말. 다섯 색 한 세트입니다.</p>
+        <div class="price-row"><span class="price">12,500원</span><span class="was">21,700원</span><span class="off">42%</span><span class="ship">판매자배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwinWpa8ui" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🎧</span><span class="chip">디지털·음향</span></div>
+        <h3>샥즈 오픈 런 프로 2 골전도 블루투스 이어폰 S820</h3>
+        <p class="reason">귀를 막지 않는 오픈형. 운동하거나 오래 착용하는 편이라면 한 번쯤 비교해 볼 만한 제품입니다.</p>
+        <div class="price-row"><span class="price">129,000원</span><span class="was">269,000원</span><span class="off">52%</span><span class="ship">판매자배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwhe4OPlq8" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🤖</span><span class="chip">생활가전</span></div>
+        <h3>틴도우 올인원 물걸레 로봇청소기 T11S</h3>
+        <p class="reason">물걸레까지 한 번에 하는 올인원. 청소에 쓰는 시간을 줄이고 싶을 때 보는 제품입니다.</p>
+        <div class="price-row"><span class="price">109,900원</span><span class="was">129,900원</span><span class="off">15%</span><span class="ship">판매자배송</span></div>
+        <a class="btn" href="https://link.coupang.com/a/jwhhijpd0e" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── 오늘의집 ───────────────────────────────────────────
+       ※ 나중에 오늘의집 큐레이터 공식 가이드에서 정해진 경제적 이해관계 문구가 확인되면,
+          아래 disclosure 문단의 오늘의집 안내 문장을 그 공식 문구로 바꿔 주세요.
+          (2026-12-16 확인 시점까지 오늘의집 제휴용 표준 문구를 찾지 못해 임의 문장으로 적었습니다.) -->
+  <section class="group" id="ohou">
+    <div class="group-head"><h2>🛋️ 오늘의집</h2><span class="count">2개</span></div>
+    <div class="grid">
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🔠</span><span class="chip">한글 교구</span></div>
+        <h3>승승노리 한글벽보 한글자석 58피스 세트 (자음모음 포스터)</h3>
+        <p class="reason">벽보와 자석 58피스를 함께 쓰는 한글 교구. 벽에 붙여 두고 매일 한 글자씩 찾는 놀이로.</p>
+        <div class="price-row"><span class="price">25,500원</span><span class="was">32,800원</span><span class="off">22%</span><span class="ship">무료배송</span></div>
+        <a class="btn ohou" href="https://ozip.me/FjD8S6r?af" target="_blank" rel="sponsored nofollow noopener">오늘의집에서 보기</a>
+      </article>
+
+      <article class="card">
+        <div class="card-top"><span class="emoji" aria-hidden="true">🪑</span><span class="chip">아이방 가구</span></div>
+        <h3>리바트 꼼므 1200 아이책상 + 의자세트 (화이트/베이지)</h3>
+        <p class="reason">초등 저학년 책상과 의자를 한 세트로. 아이 공부 자리를 새로 만들 때 비교해 볼 만한 구성입니다.</p>
+        <div class="price-row"><span class="price">157,100원</span><span class="was">265,000원</span><span class="off">40%</span><span class="ship">업체직접배송</span></div>
+        <a class="btn ohou" href="https://ozip.me/aIpIAHA?af" target="_blank" rel="sponsored nofollow noopener">오늘의집에서 보기</a>
+      </article>
+
+    </div>
+  </section>
+
+  <p class="note">위 가격은 2026년 12월 16일 쿠팡 파트너스·오늘의집 화면 기준입니다. 상품 정보와 가격은 판매자 사정에 따라 바뀌니, 구매 전에 각 판매처의 상품 페이지에서 한 번 더 확인해 주세요.</p>
+
+  <p class="disclosure"><strong>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong><br>
+  이 페이지에는 오늘의집 제휴 링크가 포함되어 있으며, 구매 시 일정액의 수수료를 받을 수 있습니다.<br>
+  이 페이지에 상품 사진은 넣지 않았습니다. 상품의 실제 모습과 구성은 각 판매처 상품 페이지에서 확인하실 수 있습니다.</p>
 
   <p class="foot-nav">
     <a href="../index.html">페이지포지 홈</a>
@@ -216,7 +536,7 @@
 <footer class="site">
   <div class="wrap">
     1인 스튜디오 페이지포지 · 대표 김선태 · <a href="mailto:kimsuntaee@gmail.com">kimsuntaee@gmail.com</a><br>
-    이 페이지의 상품 링크는 쿠팡 파트너스 제휴 링크이며, 구매 시 일정액의 수수료를 제공받습니다.
+    이 페이지의 상품 링크는 쿠팡 파트너스 및 오늘의집 제휴 링크이며, 구매 시 일정액의 수수료를 제공받습니다.
   </div>
 </footer>
 

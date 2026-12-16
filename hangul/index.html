@@ -177,6 +177,17 @@
   .topic-links{display:flex; flex-wrap:wrap; gap:8px}
   .topic-links a{display:inline-block; font-size:13.5px; font-weight:700; color:var(--brand-2); background:#fff; border:1px solid var(--line); border-radius:999px; padding:8px 13px; min-height:38px}
   .topic-links a:hover{border-color:var(--brand); text-decoration:none}
+  /* 차트 받은 뒤 다음 단계 */
+  .next-steps{margin:26px 0 0; padding:16px 16px 17px; border:1px solid #cfe3dd; border-radius:var(--radius); background:#f2f8f6}
+  .next-steps h2{font-size:18px; letter-spacing:-.02em; margin:0 0 6px}
+  .next-steps .ns-lead{margin:0 0 12px; font-size:13.5px; line-height:1.6; color:#33544c}
+  .ns-grid{display:grid; grid-template-columns:1fr; gap:10px}
+  @media (min-width:600px){ .ns-grid{grid-template-columns:1fr 1fr} }
+  .ns-card{display:flex; flex-direction:column; gap:3px; padding:12px 13px; border:1px solid var(--line); border-radius:10px; background:#fff; color:var(--ink)}
+  .ns-card:hover{border-color:var(--brand); text-decoration:none}
+  .ns-kicker{font-size:11.5px; font-weight:800; letter-spacing:.02em; color:var(--brand)}
+  .ns-title{font-size:14.5px; font-weight:800; line-height:1.4}
+  .ns-desc{font-size:12.5px; line-height:1.5; color:#5b6673}
 </style></head>
 <body>
 
@@ -224,6 +235,43 @@
     </ol>
     <p>처음 며칠은 글자를 쓰는 것보다 소리 내어 읽는 연습에 시간을 더 써 보세요. 읽을 수 있는 글자가 늘면 쓰기가 훨씬 쉬워집니다.</p>
   </article>
+
+  <section class="next-steps" aria-label="차트를 받은 뒤 다음 단계">
+    <h2>차트를 받았다면, 다음 한 걸음</h2>
+    <p class="ns-lead">같은 차트의 영문 페이지와, 이어서 공부할 한글 학습 PDF·영상·자료를 아래에서 바로 이어 갈 수 있습니다. <span lang="en">Learning Korean? Start with the free chart, then pick a printable pack.</span></p>
+    <div class="ns-grid">
+      <a class="ns-card" href="https://ko-fi.com/s/b7a91afa4f" target="_blank" rel="noopener">
+        <span class="ns-kicker">Ko-fi · 무료 ($0)</span>
+        <span class="ns-title">Free Korean Alphabet Chart — 40 Hangul Letters, Stroke Order</span>
+        <span class="ns-desc">같은 2쪽 차트의 영문 안내 페이지. Get now로 $0에 바로 받습니다.</span>
+      </a>
+      <a class="ns-card" href="https://ko-fi.com/koreanstudylab" target="_blank" rel="noopener">
+        <span class="ns-kicker">Ko-fi · 유료</span>
+        <span class="ns-title">Korean Study Lab — 한글 학습 PDF 스토어</span>
+        <span class="ns-desc">워크북·플래시카드·문법·TOPIK 등 인쇄용 PDF를 개별 또는 번들로.</span>
+      </a>
+      <a class="ns-card" href="https://ko-fi.com/s/ed33ca2fb9" target="_blank" rel="noopener">
+        <span class="ns-kicker">Ko-fi · 번들</span>
+        <span class="ns-title">Korean Learning Bundle — 18 Printable Packs, $19</span>
+        <span class="ns-desc">18종 323쪽을 한 번에 받는 묶음 상품. 2027-01-15까지 얼리버드 $19.</span>
+      </a>
+      <a class="ns-card" href="https://www.youtube.com/channel/UCF8ROy2fFlKLZp6Iyt50XYw" target="_blank" rel="noopener">
+        <span class="ns-kicker">YouTube</span>
+        <span class="ns-title">@KoreanStudyLab — 한글·한국어 학습 영상</span>
+        <span class="ns-desc">짧은 영상으로 글자와 발음을 함께 익혀요.</span>
+      </a>
+      <a class="ns-card" href="https://kr.pinterest.com/kimsuntae0504/" target="_blank" rel="noopener">
+        <span class="ns-kicker">Pinterest</span>
+        <span class="ns-title">Korean Study Lab — 한글 학습자료 보드</span>
+        <span class="ns-desc">한글 워크시트·플래시카드·문법 자료를 모아 둔 보드.</span>
+      </a>
+      <a class="ns-card" href="../offer/global.html">
+        <span class="ns-kicker">페이지포지 · 해외 판매</span>
+        <span class="ns-title">한글 학습자료 18종 전체 보기 (English)</span>
+        <span class="ns-desc">상품 구성과 가격을 한 페이지에서 비교해 보세요.</span>
+      </a>
+    </div>
+  </section>
 
   <section class="faq" aria-label="자주 묻는 질문">
     <h2>자주 묻는 질문</h2>

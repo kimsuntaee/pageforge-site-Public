@@ -13,8 +13,11 @@
 <meta property="og:site_name" content="페이지포지 PageForge">
 <meta property="og:title" content="생활 준비물 추천 — 페이지포지">
 <meta property="og:description" content="주방·세탁·홈스쿨·먹거리·겨울 준비까지 42개 상품, 카테고리별로 골랐습니다.">
+<link rel="canonical" href="https://kimsuntaee.github.io/pageforge-site-Public/coupang/">
 <meta property="og:url" content="https://kimsuntaee.github.io/pageforge-site-Public/coupang/">
+<meta property="og:image" content="https://kimsuntaee.github.io/pageforge-site-Public/assets/og-cover.jpg">
 <meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   :root{
     --ink:#14181d; --ink-soft:#4b5562; --line:#e2e6eb; --bg:#fff; --bg-soft:#f6f8fa;
@@ -122,6 +125,12 @@
   footer.site{margin-top:30px; border-top:1px solid var(--line); background:var(--bg-soft)}
   footer.site .wrap{padding:20px 20px 26px; font-size:13px; color:#6b7684; line-height:1.7}
   footer.site a{color:#4b5562}
+  /* 주제별 페이지 링크 */
+  .topics{margin:22px 0 0; padding:14px 16px 15px; border:1px solid var(--line); border-radius:12px; background:var(--bg-soft)}
+  .topics h2{font-size:15px; margin:0 0 10px; letter-spacing:-.01em}
+  .topic-links{display:flex; flex-wrap:wrap; gap:8px}
+  .topic-links a{display:inline-block; font-size:13.5px; font-weight:700; color:var(--brand-2); background:#fff; border:1px solid var(--line); border-radius:999px; padding:8px 13px; min-height:38px}
+  .topic-links a:hover{border-color:var(--brand); text-decoration:none}
 </style>
 </head>
 <body>
@@ -157,6 +166,16 @@
     <li><a href="#daily">🎧 매일 쓰는 잡화</a></li>
     <li><a href="#ohou">🛋️ 오늘의집</a></li>
   </ul>
+
+  <nav class="topics" aria-label="주제별 추천 페이지">
+    <h2>주제별로 골라 보기</h2>
+    <div class="topic-links">
+      <a href="../hangul/">🔤 한글 배우기 시작</a>
+      <a href="../kids/">👶 아이 한글 홈스쿨 준비물</a>
+      <a href="../kitchen/">🍳 주방·살림 준비물</a>
+      <a href="../winter/">🧣 겨울·나들이</a>
+    </div>
+  </nav>
 
   <section class="deals" id="deals">
     <div class="deals-head"><h2>오늘 확인한 특가 5</h2><p>42개 중 할인율이 높은 순으로 골랐습니다. 할인율은 판매처가 표시한 정가 대비 값입니다.</p></div>
@@ -586,6 +605,10 @@
 
   <p class="foot-nav">
     <a href="../index.html">페이지포지 홈</a>
+    <a href="../hangul/">한글 배우기 시작</a>
+    <a href="../kids/">아이 한글 홈스쿨</a>
+    <a href="../kitchen/">주방·살림</a>
+    <a href="../winter/">겨울·나들이</a>
     <a href="../offer/domestic.html">국내 의뢰 (문서·PPT·랜딩)</a>
     <a href="../offer/global.html">해외 판매 (한글 교재)</a>
   </p>

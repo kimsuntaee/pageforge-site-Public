@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kimsuntaee.github.io/pageforge-site-Public/sitemap.xml

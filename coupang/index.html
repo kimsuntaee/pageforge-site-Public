@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>생활 준비물 추천 90선 — 아이 한글 홈스쿨·주방·겨울·먹거리 | 페이지포지</title>
-<meta name="description" content="집에서 자주 떨어지는 것부터 아이 홈스쿨 준비물, 겨울 준비, 먹거리까지 90개 상품을 카테고리별로 정리했습니다. 쿠팡 파트너스·오늘의집·CJ온스타일 제휴 링크. 가격은 2026년 12월 16~18일 기준.">
+<title>생활 준비물 추천 90선 — 상황별 비교 가이드 | 페이지포지</title>
+<meta name="description" content="상황별 빠른 추천 표로 고르는 생활 준비물 90선. 집안 정리·아이 한글 홈스쿨·겨울 준비·먹거리까지 90개 상품을 용도·가격대·추천 대상으로 비교했습니다. 쿠팡 파트너스·오늘의집·CJ온스타일 제휴 링크. 가격은 2026년 12월 16~18일 기준.">
 <meta name="author" content="김선태">
 <meta name="theme-color" content="#12695b">
 <meta name="robots" content="index,follow">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="페이지포지 PageForge">
-<meta property="og:title" content="생활 준비물 추천 — 페이지포지">
+<meta property="og:title" content="생활 준비물 추천 90선 — 상황별 비교 가이드 | 페이지포지">
 <meta property="og:description" content="주방·세탁·홈스쿨·먹거리·겨울 준비까지 90개 상품, 카테고리별로 골랐습니다.">
 <link rel="canonical" href="https://kimsuntaee.github.io/pageforge-site-Public/coupang/">
 <meta property="og:url" content="https://kimsuntaee.github.io/pageforge-site-Public/coupang/">
@@ -133,6 +133,51 @@
   .topic-links{display:flex; flex-wrap:wrap; gap:8px}
   .topic-links a{display:inline-block; font-size:13.5px; font-weight:700; color:var(--brand-2); background:#fff; border:1px solid var(--line); border-radius:999px; padding:8px 13px; min-height:38px}
   .topic-links a:hover{border-color:var(--brand); text-decoration:none}
+
+  /* ── 상황별 빠른 추천 · 고르는 기준 (전환 개편) ── */
+  .quick-pick{margin:24px 0 0; padding:18px 16px 6px; border:1px solid #cfe3dd; background:#f6faf9; border-radius:16px}
+  .quick-pick h2{font-size:20px; letter-spacing:-.02em; margin:0 0 6px; line-height:1.35}
+  .quick-pick .qp-lead{margin:0 0 12px; font-size:14px; color:var(--ink-soft); line-height:1.65}
+  .pick-jump{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 14px}
+  .pick-jump a{display:inline-block; font-size:13px; font-weight:700; color:var(--brand-2); background:#fff; border:1px solid var(--line); border-radius:999px; padding:7px 12px; min-height:36px}
+  .pick-jump a:hover{border-color:var(--brand); text-decoration:none}
+  .pick-card{margin:0 0 14px; background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px 14px 12px}
+  .pick-card h3{font-size:17px; letter-spacing:-.02em; margin:0 0 2px; line-height:1.4}
+  .pick-card .pc-sub{margin:0 0 10px; font-size:13px; color:#6b7684; line-height:1.55}
+  .cmp{border:1px solid var(--line); border-radius:10px; overflow:hidden}
+  .cmp-head,.cmp-row{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1.9fr) minmax(0,.75fr) minmax(0,1.35fr) auto; gap:8px; align-items:center; padding:9px 10px}
+  .cmp-head{background:var(--bg-soft); font-size:12px; font-weight:800; color:#6b7684; border-bottom:1px solid var(--line)}
+  .cmp-row{border-top:1px solid var(--line); font-size:13.5px; line-height:1.5}
+  .cmp-row>span{min-width:0; overflow-wrap:anywhere}
+  .cmp-row .c-use{font-weight:800; color:var(--brand-2)}
+  .cmp-row .c-item a{font-weight:700; color:var(--ink)}
+  .cmp-row .c-item a:hover{color:var(--brand)}
+  .cmp-row .c-price{font-weight:800; letter-spacing:-.01em}
+  .cmp-row .c-for{color:var(--ink-soft)}
+  .rate-badge{display:inline-block; margin-left:4px; font-size:11px; font-weight:800; color:#7a4d00; background:#fff3d6; border-radius:999px; padding:1px 7px; white-space:nowrap}
+  .cmp-btn{display:inline-flex; align-items:center; justify-content:center; padding:9px 12px; border-radius:8px; background:var(--brand); color:#fff; font-size:13px; font-weight:800; min-height:40px; white-space:nowrap}
+  .cmp-btn:hover{background:var(--brand-2); text-decoration:none}
+  .cmp-btn.cjon{background:#d6001c}
+  .cmp-btn.cjon:hover{background:#a80016}
+  .cmp-btn.ohou{background:#2f3438}
+  .cmp-btn.ohou:hover{background:#1b1f22}
+  .pick-more{display:inline-block; margin:8px 0 0; font-size:13px; font-weight:700; color:var(--brand-2)}
+  @media (max-width:700px){
+    .cmp-head{display:none}
+    .cmp-row{grid-template-columns:1fr; gap:5px; padding:11px 12px}
+    .cmp-row [data-label]::before{content:attr(data-label) " · "; font-size:12px; font-weight:800; color:#6b7684}
+    .cmp-btn{width:100%; margin-top:2px}
+  }
+  .picking{margin:0 0 16px; padding:13px 15px; border:1px solid #e6dcc0; background:#fdfaf2; border-radius:12px}
+  .picking-title{margin:0 0 6px; font-size:14px; font-weight:800; color:#6b5312; letter-spacing:-.01em}
+  .picking ol{margin:0 0 8px; padding-left:20px; font-size:14px; line-height:1.7; color:#3d3a2e}
+  .picking li{margin:0 0 3px}
+  .picking li strong{color:var(--ink)}
+  .picking-pick{margin:0; padding-top:8px; border-top:1px dashed #e2d6b4; font-size:13.5px; line-height:1.6}
+  .picking-pick .pk-label{display:block; font-size:12px; font-weight:800; color:#8a6a18; margin:0 0 2px}
+  .picking-pick a{font-weight:800; color:var(--brand-2); text-decoration:underline; text-underline-offset:2px}
+  .picking-pick .pk-rate{display:inline-block; margin-left:4px; font-size:11px; font-weight:800; color:#7a4d00; background:#fff3d6; border-radius:999px; padding:1px 7px; white-space:nowrap}
+
 </style>
 </head>
 <body>
@@ -149,14 +194,201 @@
 
 <main class="wrap">
 
-  <h1>생활 준비물 추천 90선</h1>
-  <p class="lead">집에서 자주 떨어지는 것부터 아이 홈스쿨 준비물, 겨울 준비, 먹거리까지 <strong>90개 상품</strong>을 카테고리별로 골라 정리했습니다.</p>
+  <h1>생활 준비물 추천 90선 — 상황별 비교 가이드</h1>
+  <p class="lead">집에서 자주 떨어지는 것부터 아이 홈스쿨 준비물, 겨울 준비, 먹거리까지 <strong>90개 상품</strong>을 카테고리별로 골라 정리했습니다. 무엇을 살지 고민된다면 맨 위 <strong>상황별 빠른 추천</strong>에서 용도·가격대·추천 대상을 비교하고 바로 고르세요.</p>
   <p class="meta">가격은 2026년 12월 16~18일 각 판매처(쿠팡 파트너스·오늘의집·CJ온스타일 온트너) 화면에서 확인한 값입니다. 지금 보고 계실 때와 다를 수 있고, 할인은 예고 없이 끝납니다.</p>
 
   <p class="disclosure"><strong>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong><br>
   이 페이지에는 오늘의집 제휴 링크가 포함되어 있으며, 구매 시 일정액의 수수료를 받습니다.<br>
   이 포스팅은 온트너 리워드링크 활동의 일환으로, 주문 발생 시 일정액의 수수료를 제공받습니다. (CJ온스타일)<br>
   상품을 사는 값은 그대로이고, 이 페이지의 링크를 거쳐 구매하시면 그중 일부가 저에게 돌아옵니다.</p>
+
+  <section class="quick-pick" id="quick-pick" aria-label="상황별 빠른 추천">
+    <h2>상황별 빠른 추천 — 3분 선택 가이드</h2>
+    <p class="qp-lead">무엇을 사야 할지 고민될 때는 상황부터 고르세요. 각 상황에서 가장 먼저 볼 만한 <strong>3개</strong>를 용도·가격대·추천 대상으로 비교했습니다. 표의 버튼은 쿠팡·오늘의집·CJ온스타일의 제휴 링크로 바로 이동하며, 맨 위에는 온트너 수수료가 높은(10~20%) CJ온스타일 겨울 특가를 배치했습니다.</p>
+    <nav class="pick-jump" aria-label="상황 바로가기">
+      <a href="#pick-coupang-cjon">🛍️ CJ온스타일 온트너</a>
+      <a href="#pick-coupang-home">🏠 집안 정리·수납</a>
+      <a href="#pick-coupang-kids">👶 아이 한글·홈스쿨</a>
+      <a href="#pick-coupang-winter">🧣 겨울·나들이</a>
+      <a href="#pick-coupang-food">🍲 먹거리·집밥</a>
+      <a href="#pick-coupang-daily">🎧 매일 잡화·가전</a>
+    </nav>
+    <div class="pick-card" id="pick-coupang-cjon">
+      <h3>🛍️ CJ온스타일 온트너 — 겨울 특가 Best 3 (수수료 10~20%)</h3>
+      <p class="pc-sub">온트너 리워드링크 수수료가 10~20%로 높은 구간입니다. 할인 전후 가격과 사이즈표는 CJ온스타일 상품 페이지에서 확인하세요.</p>
+      <div class="cmp">
+        <div class="cmp-head"><span>용도</span><span>추천 상품</span><span>가격대</span><span>이런 분께 추천</span><span>바로 보기</span></div>
+        <div class="cmp-row">
+          <span class="c-use" data-label="용도">겨울 아우터</span>
+          <span class="c-item" data-label="추천 상품"><a href="https://cjon.style/0udUVCLarM" target="_blank" rel="sponsored nofollow noopener">지스튜디오 26FW 하이넥 헝가리 구스 다운</a><span class="rate-badge">수수료 20%</span></span>
+          <span class="c-price" data-label="가격대">159,000원</span>
+          <span class="c-for" data-label="이런 분께 추천">겨울 아우터를 한 벌 장만하려는 분</span>
+          <a class="cmp-btn cjon" href="https://cjon.style/0udUVCLarM" target="_blank" rel="sponsored nofollow noopener" aria-label="지스튜디오 26FW 하이넥 헝가리 구스 다운 보기">바로 보기</a>
+        </div>
+        <div class="cmp-row">
+          <span class="c-use" data-label="용도">메리노울 니트 세트</span>
+          <span class="c-item" data-label="추천 상품"><a href="https://cjon.style/lsrmcwAXto" target="_blank" rel="sponsored nofollow noopener">르네디피 26FW 메리노울100 V넥 풀오버 + 워머 세트</a><span class="rate-badge">수수료 15%</span></span>
+          <span class="c-price" data-label="가격대">79,920원</span>
+          <span class="c-for" data-label="이런 분께 추천">99,900원에서 20% 내려온 메리노울 니트를 찾는 분</span>
+          <a class="cmp-btn cjon" href="https://cjon.style/lsrmcwAXto" target="_blank" rel="sponsored nofollow noopener" aria-label="르네디피 26FW 메리노울100 V넥 풀오버 + 워머 세트 보기">바로 보기</a>
+        </div>
+        <div class="cmp-row">
+          <span class="c-use" data-label="용도">홀리데이 식품</span>
+          <span class="c-item" data-label="추천 상품"><a href="https://cjon.style/MiO2CrKkta" target="_blank" rel="sponsored nofollow noopener">소금집 샤퀴테리 홀리데이 패키지 (5종)</a><span class="rate-badge">수수료 10%</span></span>
+          <span class="c-price" data-label="가격대">47,880원</span>
+          <span class="c-for" data-label="이런 분께 추천">연말 손님상·선물용을 찾는 분</span>
+          <a class="cmp-btn cjon" href="https://cjon.style/MiO2CrKkta" target="_blank" rel="sponsored nofollow noopener" aria-label="소금집 샤퀴테리 홀리데이 패키지 (5종) 보기">바로 보기</a>
+        </div>
+      </div>
+      <a class="pick-more" href="#cjon">CJ온스타일 9개 전체 보기 →</a>
+    </div>
+    <div class="pick-card" id="pick-coupang-home">
+      <h3>🏠 집안 정리·수납 — 옷장·주방을 한 번에</h3>
+      <p class="pc-sub">쿠팡 로켓배송·판매자배송과 오늘의집(수수료 3%) 제휴 링크입니다. 지금 가장 답답한 자리 하나부터 채워 보세요.</p>
+      <div class="cmp">
+        <div class="cmp-head"><span>용도</span><span>추천 상품</span><span>가격대</span><span>이런 분께 추천</span><span>바로 보기</span></div>
+        <div class="cmp-row">
+          <span class="c-use" data-label="용도">옷장 계절 정리</span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwirUAA8xU" target="_blank" rel="sponsored nofollow noopener">할로글로리 3D 입체 진공 압축팩 대용량 (3개입)</a><span class="rate-badge">쿠팡</span></span>
+          <span class="c-price" data-label="가격대">8,700원</span>
+          <span class="c-for" data-label="이런 분께 추천">이불·패딩처럼 부피만 큰 옷을 눌러 담으려는 분</span>
+          <a class="cmp-btn" href="https://link.coupang.com/a/jwirUAA8xU" target="_blank" rel="sponsored nofollow noopener" aria-label="할로글로리 3D 입체 진공 압축팩 대용량 (3개입) 보기">바로 보기</a>
+        </div>
+        <div class="cmp-row">
+          <span class="c-use" data-label="용도">주방 하부장 수납</span>
+          <span class="c-item" data-label="추천 상품"><a href="https://ozip.me/insdkEN?af" target="_blank" rel="sponsored nofollow noopener">무타공마켓 3단 높이조절 하부장 슬라이딩 선반 주방선반 (3size·2colors)</a><span class="rate-badge">오늘의집 수수료 3%</span></span>
+          <span class="c-price" data-label="가격대">23,900원</span>
+          <span class="c-for" data-label="이런 분께 추천">타공 없이 주방 수납을 늘이려는 분</span>
+          <a class="cmp-btn ohou" href="https://ozip.me/insdkEN?af" target="_blank" rel="sponsored nofollow noopener" aria-label="무타공마켓 3단 높이조절 하부장 슬라이딩 선반 주방선반 (3size·2colors) 보기">바로 보기</a>
+        </div>
+        <div class="cmp-row">
+          <span class="c-use" data-label="용도">입고 벗는 옷 자리</span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jzq8sjMC7M" target="_blank" rel="sponsored nofollow noopener">키루에 이동식 스탠드 행거 (화이트)</a><span class="rate-badge">쿠팡</span></span>
+          <span class="c-price" data-label="가격대">23,000원</span>
+          <span class="c-for" data-label="이런 분께 추천">설치 없이 옷을 걸 자리가 필요한 분</span>
+          <a class="cmp-btn" href="https://link.coupang.com/a/jzq8sjMC7M" target="_blank" rel="sponsored nofollow noopener" aria-label="키루에 이동식 스탠드 행거 (화이트) 보기">바로 보기</a>
+        </div>
+      </div>
+      <a class="pick-more" href="#ohou">오늘의집 8개 전체 보기 →</a>
+    </div>
+    <div class="pick-card" id="pick-coupang-kids">
+      <h3>👶 아이 한글·홈스쿨 — 쓰기·자석·벽보</h3>
+      <p class="pc-sub">한글을 처음 쓰는 단계부터 자석·벽보로 매일 보는 단계까지, 아이 수준에 맞는 3개입니다.</p>
+      <div class="cmp">
+        <div class="cmp-head"><span>용도</span><span>추천 상품</span><span>가격대</span><span>이런 분께 추천</span><span>바로 보기</span></div>
+        <div class="cmp-row">
+          <span class="c-use" data-label="용도">한글 쓰기 시작</span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/ju3MroWW5Y" target="_blank" rel="sponsored nofollow noopener">펜피아 한글 쓰기 세트 1·2·3단계 배움노트 (1세트)</a><span class="rate-badge">쿠팡</span></span>
+          <span class="c-price" data-label="가격대">14,000원</span>
+          <span class="c-for" data-label="이런 분께 추천">획순 → 낱말 → 받아쓰기 순서로 이어 쓰고 싶을 때</span>
+          <a class="cmp-btn" href="https://link.coupang.com/a/ju3MroWW5Y" target="_blank" rel="sponsored nofollow noopener" aria-label="펜피아 한글 쓰기 세트 1·2·3단계 배움노트 (1세트) 보기">바로 보기</a>
+        </div>
+        <div class="cmp-row">
+          <span class="c-use" data-label="용도">놀이처럼 자음·모음</span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwbM2LBsLk" target="_blank" rel="sponsored nofollow noopener">플레이맥스 매일 꼭 자석글자 한글, 104피스</a><span class="rate-badge">쿠팡</span></span>
+          <span class="c-price" data-label="가격대">11,900원</span>
+          <span class="c-for" data-label="이런 분께 추천">글자에 관심을 보이는 아이 · 놀이처럼 익히고 싶을 때</span>
+          <a class="cmp-btn" href="https://link.coupang.com/a/jwbM2LBsLk" target="_blank" rel="sponsored nofollow noopener" aria-label="플레이맥스 매일 꼭 자석글자 한글, 104피스 보기">바로 보기</a>
+        </div>
+        <div class="cmp-row">
+          <span class="c-use" data-label="용도">벽에 붙여 매일 보기</span>
+          <span class="c-item" data-label="추천 상품"><a href="https://ozip.me/FjD8S6r?af" target="_blank" rel="sponsored nofollow noopener">승승노리 한글벽보 한글자석 58피스 세트 (자음모음 포스터)</a><span class="rate-badge">오늘의집 수수료 3%</span></span>
+          <span class="c-price" data-label="가격대">25,500원</span>
+          <span class="c-for" data-label="이런 분께 추천">벽에 붙여 두고 매일 한 글자 · 포스터와 자석 한 세트</span>
+          <a class="cmp-btn ohou" href="https://ozip.me/FjD8S6r?af" target="_blank" rel="sponsored nofollow noopener" aria-label="승승노리 한글벽보 한글자석 58피스 세트 (자음모음 포스터) 보기">바로 보기</a>
+        </div>
+      </div>
+      <a class="pick-more" href="#kids">아이·홈스쿨 14개 전체 보기 →</a>
+    </div>
+    <div class="pick-card" id="pick-coupang-winter">
+      <h3>🧣 겨울 준비·나들이 — 방한·손난로·숙면</h3>
+      <p class="pc-sub">할인율 80%대 방한용품부터 수면용품까지. 겨울에 매일 쓰는 것부터 골랐습니다.</p>
+      <div class="cmp">
+        <div class="cmp-head"><span>용도</span><span>추천 상품</span><span>가격대</span><span>이런 분께 추천</span><span>바로 보기</span></div>
+        <div class="cmp-row">
+          <span class="c-use" data-label="용도">방한 필수품</span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwiBQnhbO0" target="_blank" rel="sponsored nofollow noopener">라세르 겨울 방한 기모 바라클라바</a><span class="rate-badge">85% 할인</span></span>
+          <span class="c-price" data-label="가격대">9,800원</span>
+          <span class="c-for" data-label="이런 분께 추천">자전거·출퇴근·야외 활동에 목까지 덮고 싶은 분</span>
+          <a class="cmp-btn" href="https://link.coupang.com/a/jwiBQnhbO0" target="_blank" rel="sponsored nofollow noopener" aria-label="라세르 겨울 방한 기모 바라클라바 보기">바로 보기</a>
+        </div>
+        <div class="cmp-row">
+          <span class="c-use" data-label="용도">손난로 겸 보조배터리</span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jzq9Z2pgiW" target="_blank" rel="sponsored nofollow noopener">단미 고구마 듀얼 손난로 보조배터리 2p</a><span class="rate-badge">56% 할인</span></span>
+          <span class="c-price" data-label="가격대">27,700원</span>
+          <span class="c-for" data-label="이런 분께 추천">겨울 야외에서 손난로와 충전을 한 번에 하려는 분</span>
+          <a class="cmp-btn" href="https://link.coupang.com/a/jzq9Z2pgiW" target="_blank" rel="sponsored nofollow noopener" aria-label="단미 고구마 듀얼 손난로 보조배터리 2p 보기">바로 보기</a>
+        </div>
+        <div class="cmp-row">
+          <span class="c-use" data-label="용도">숙면 암막 안대</span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwiyObKTIG" target="_blank" rel="sponsored nofollow noopener">슬립핏 4D 고급 암막 수면안대</a><span class="rate-badge">83% 할인</span></span>
+          <span class="c-price" data-label="가격대">5,900원</span>
+          <span class="c-for" data-label="이런 분께 추천">빛 때문에 잠이 얕은 분</span>
+          <a class="cmp-btn" href="https://link.coupang.com/a/jwiyObKTIG" target="_blank" rel="sponsored nofollow noopener" aria-label="슬립핏 4D 고급 암막 수면안대 보기">바로 보기</a>
+        </div>
+      </div>
+      <a class="pick-more" href="#winter">겨울·나들이 13개 전체 보기 →</a>
+    </div>
+    <div class="pick-card" id="pick-coupang-food">
+      <h3>🍲 먹거리·집밥 — 국·탕·계란·과일</h3>
+      <p class="pc-sub">자주 사는 식품을 총량과 할인율 기준으로 골랐습니다.</p>
+      <div class="cmp">
+        <div class="cmp-head"><span>용도</span><span>추천 상품</span><span>가격대</span><span>이런 분께 추천</span><span>바로 보기</span></div>
+        <div class="cmp-row">
+          <span class="c-use" data-label="용도">국·탕 간단히</span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwitLDxb88" target="_blank" rel="sponsored nofollow noopener">비비고 한우사골곰탕, 500g × 18개</a><span class="rate-badge">68% 할인</span></span>
+          <span class="c-price" data-label="가격대">19,900원</span>
+          <span class="c-for" data-label="이런 분께 추천">한 그릇 국물 요리를 간단히 해결하려는 분</span>
+          <a class="cmp-btn" href="https://link.coupang.com/a/jwitLDxb88" target="_blank" rel="sponsored nofollow noopener" aria-label="비비고 한우사골곰탕, 500g × 18개 보기">바로 보기</a>
+        </div>
+        <div class="cmp-row">
+          <span class="c-use" data-label="용도">쟁여 두는 계란</span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jxLoU8b4HQ" target="_blank" rel="sponsored nofollow noopener">곰곰 맥반석 구운란, 15구, 1개</a><span class="rate-badge">쿠팡</span></span>
+          <span class="c-price" data-label="가격대">8,970원</span>
+          <span class="c-for" data-label="이런 분께 추천">매일 삶은 계란 대신 구운란을 쟁여 두려는 분</span>
+          <a class="cmp-btn" href="https://link.coupang.com/a/jxLoU8b4HQ" target="_blank" rel="sponsored nofollow noopener" aria-label="곰곰 맥반석 구운란, 15구, 1개 보기">바로 보기</a>
+        </div>
+        <div class="cmp-row">
+          <span class="c-use" data-label="용도">과일</span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwhgnWzEXs" target="_blank" rel="sponsored nofollow noopener">최대 15brix 세척사과 껍질째 먹는 햇사과 3kg</a><span class="rate-badge">64% 할인</span></span>
+          <span class="c-price" data-label="가격대">10,600원</span>
+          <span class="c-for" data-label="이런 분께 추천">껍질째 먹는 세척사과를 찾는 분</span>
+          <a class="cmp-btn" href="https://link.coupang.com/a/jwhgnWzEXs" target="_blank" rel="sponsored nofollow noopener" aria-label="최대 15brix 세척사과 껍질째 먹는 햇사과 3kg 보기">바로 보기</a>
+        </div>
+      </div>
+      <a class="pick-more" href="#food">먹거리·간식 17개 전체 보기 →</a>
+    </div>
+    <div class="pick-card" id="pick-coupang-daily">
+      <h3>🎧 매일 쓰는 잡화·생활가전 — 머리끈·홈카메라·로봇청소기</h3>
+      <p class="pc-sub">자주 잃어버리거나 매일 쓰는 것부터, 집안일을 줄여 주는 생활가전까지.</p>
+      <div class="cmp">
+        <div class="cmp-head"><span>용도</span><span>추천 상품</span><span>가격대</span><span>이런 분께 추천</span><span>바로 보기</span></div>
+        <div class="cmp-row">
+          <span class="c-use" data-label="용도">작은 소모품</span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwiAT7CAyy" target="_blank" rel="sponsored nofollow noopener">헤어센틱 무매듭 여성 머리끈 500개 + 파우치 5개</a><span class="rate-badge">82% 할인</span></span>
+          <span class="c-price" data-label="가격대">8,900원</span>
+          <span class="c-for" data-label="이런 분께 추천">머리끈을 자주 잃어버려 넉넉히 쟁여 두려는 분</span>
+          <a class="cmp-btn" href="https://link.coupang.com/a/jwiAT7CAyy" target="_blank" rel="sponsored nofollow noopener" aria-label="헤어센틱 무매듭 여성 머리끈 500개 + 파우치 5개 보기">바로 보기</a>
+        </div>
+        <div class="cmp-row">
+          <span class="c-use" data-label="용도">집 안 지켜보기</span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jzrbFy7lnM" target="_blank" rel="sponsored nofollow noopener">티피링크 Tapo C100 실내 스마트 홈 카메라 (1080p)</a><span class="rate-badge">19% 할인</span></span>
+          <span class="c-price" data-label="가격대">28,900원</span>
+          <span class="c-for" data-label="이런 분께 추천">반려동물·아이·집 안을 폰으로 확인하려는 분</span>
+          <a class="cmp-btn" href="https://link.coupang.com/a/jzrbFy7lnM" target="_blank" rel="sponsored nofollow noopener" aria-label="티피링크 Tapo C100 실내 스마트 홈 카메라 (1080p) 보기">바로 보기</a>
+        </div>
+        <div class="cmp-row">
+          <span class="c-use" data-label="용도">물걸레 청소</span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwhhijpd0e" target="_blank" rel="sponsored nofollow noopener">틴도우 올인원 물걸레 로봇청소기 T11S</a><span class="rate-badge">15% 할인</span></span>
+          <span class="c-price" data-label="가격대">109,900원</span>
+          <span class="c-for" data-label="이런 분께 추천">매일 물걸레 청소를 자동화하고 싶은 분</span>
+          <a class="cmp-btn" href="https://link.coupang.com/a/jwhhijpd0e" target="_blank" rel="sponsored nofollow noopener" aria-label="틴도우 올인원 물걸레 로봇청소기 T11S 보기">바로 보기</a>
+        </div>
+      </div>
+      <a class="pick-more" href="#daily">매일 쓰는 잡화 13개 전체 보기 →</a>
+    </div>
+  </section>
 
   <a class="jump" href="#deals"><span>오늘 확인한 특가 5개 — 할인율이 높은 순</span><span class="go">바로 보기 ↓</span></a>
 
@@ -215,6 +447,15 @@
   <!-- ── 주방·살림 ─────────────────────────────────────────── -->
   <section class="group" id="kitchen">
     <div class="group-head"><h2>🍳 주방·살림</h2><span class="count">6개</span></div>
+        <aside class="picking" aria-label="고르는 기준">
+      <p class="picking-title">✔ 고르는 기준 3가지</p>
+      <ol>
+        <li><strong>자주 쓰는 조리도구는 소재·열원 호환부터</strong> — 실리콘 주걱은 코팅 냄비에, 팬은 인덕션(IH) 사용 가능 여부를 확인하세요.</li>
+        <li><strong>수납은 빈자리 하나부터</strong> — 행거나 압축팩 중 지금 가장 답답한 곳부터 채우세요.</li>
+        <li><strong>소형 가전·소품은 쓰는 방식으로</strong> — 전자레인지 라면용기·냉장고 탈취제는 매일 쓰는지 생각해 보고 고르세요.</li>
+      </ol>
+      <p class="picking-pick"><span class="pk-label">이 기준에 맞는 대표 상품</span><a href="https://link.coupang.com/a/jwgEc37omi" target="_blank" rel="sponsored nofollow noopener">휘슬러 인덕션 시아믹 세라믹 팬 세트 2종 (24cm + 28cm) · 41,900원 바로 보기 →</a></p>
+    </aside>
     <div class="grid">
 
       <article class="card">
@@ -271,6 +512,15 @@
   <!-- ── 청소·세탁·욕실 ────────────────────────────────────── -->
   <section class="group" id="clean">
     <div class="group-head"><h2>🧺 청소·세탁·욕실</h2><span class="count">8개</span></div>
+        <aside class="picking" aria-label="고르는 기준">
+      <p class="picking-title">✔ 고르는 기준 3가지</p>
+      <ol>
+        <li><strong>소모품은 묶음 단가</strong> — 화장지 30롤, 미용티슈 6개처럼 총량으로 비교하세요.</li>
+        <li><strong>세제·유연제는 사용 환경</strong> — 실내건조·고농축·향(화이트티·블루스파클)을 세탁 습관에 맞춰 고르세요.</li>
+        <li><strong>위생용품은 사이즈·재질</strong> — 니트릴장갑은 L 등 사이즈와 재질을 확인하세요.</li>
+      </ol>
+      <p class="picking-pick"><span class="pk-label">이 기준에 맞는 대표 상품</span><a href="https://link.coupang.com/a/jwg3T4mpRA" target="_blank" rel="sponsored nofollow noopener">깨끗한나라 순수 프리미엄 더 퍼스트 3겹 롤화장지 30m × 30개입 · 16,920원 바로 보기 →</a></p>
+    </aside>
     <div class="grid">
 
       <article class="card">
@@ -343,6 +593,15 @@
   <!-- ── 아이·홈스쿨 ──────────────────────────────────────── -->
   <section class="group" id="kids">
     <div class="group-head"><h2>👶 아이·홈스쿨</h2><span class="count">14개</span></div>
+        <aside class="picking" aria-label="고르는 기준">
+      <p class="picking-title">✔ 고르는 기준 3가지</p>
+      <ol>
+        <li><strong>한글은 아이 단계에 맞춰</strong> — 쓰기 시작 → 자석·카드·벽보 → 받아쓰기 순서로 고르세요.</li>
+        <li><strong>교구는 조각 수와 크기</strong> — 자석글자 104피스 등 조각 수와 아이 손 크기, 벽 부착 여부를 확인하세요.</li>
+        <li><strong>미술·역할놀이는 소모량</strong> — 색연필·스케치북은 묶음 단가, 역할놀이는 조각 수를 보세요.</li>
+      </ol>
+      <p class="picking-pick"><span class="pk-label">이 기준에 맞는 대표 상품</span><a href="https://link.coupang.com/a/ju3MroWW5Y" target="_blank" rel="sponsored nofollow noopener">펜피아 한글 쓰기 세트 1·2·3단계 배움노트 (1세트) · 14,000원 바로 보기 →</a></p>
+    </aside>
     <div class="grid">
 
       <article class="card">
@@ -470,6 +729,15 @@
   <!-- ── 먹거리·간식 ──────────────────────────────────────── -->
   <section class="group" id="food">
     <div class="group-head"><h2>🍎 먹거리·간식</h2><span class="count">17개</span></div>
+        <aside class="picking" aria-label="고르는 기준">
+      <p class="picking-title">✔ 고르는 기준 3가지</p>
+      <ol>
+        <li><strong>국·탕·반찬은 총 중량과 개수</strong> — 18개입·1kg처럼 1인분 단가로 비교하세요.</li>
+        <li><strong>신선식품은 배송·보관</strong> — 사과·무·우유·계란은 배송 방식과 유통기한을 확인하세요.</li>
+        <li><strong>간식·음료는 소비 속도에 맞춰</strong> — 대용량은 빨리 먹을 것만, 아니면 소포장으로 고르세요.</li>
+      </ol>
+      <p class="picking-pick"><span class="pk-label">이 기준에 맞는 대표 상품</span><a href="https://link.coupang.com/a/jwitLDxb88" target="_blank" rel="sponsored nofollow noopener">비비고 한우사골곰탕, 500g × 18개 · 19,900원 바로 보기 →</a></p>
+    </aside>
     <div class="grid">
 
       <article class="card">
@@ -614,6 +882,15 @@
   <!-- ── 겨울·나들이 ──────────────────────────────────────── -->
   <section class="group" id="winter">
     <div class="group-head"><h2>🧣 겨울·나들이</h2><span class="count">13개</span></div>
+        <aside class="picking" aria-label="고르는 기준">
+      <p class="picking-title">✔ 고르는 기준 3가지</p>
+      <ol>
+        <li><strong>방한은 부위별로</strong> — 목·귀는 바라클라바, 손은 손난로·장갑, 발은 기모양말로 나눠 준비하세요.</li>
+        <li><strong>난방비를 줄이는 단열</strong> — 방풍비닐·전기요는 창문 치수와 사용 면적을 확인하세요.</li>
+        <li><strong>여행·외출 준비는 배송 기간</strong> — 캐리어·스니커즈는 출발일 전에 도착하는지 확인하세요.</li>
+      </ol>
+      <p class="picking-pick"><span class="pk-label">이 기준에 맞는 대표 상품</span><a href="https://link.coupang.com/a/jwiBQnhbO0" target="_blank" rel="sponsored nofollow noopener">라세르 겨울 방한 기모 바라클라바 · 9,800원 바로 보기 →</a></p>
+    </aside>
     <div class="grid">
 
       <article class="card">
@@ -726,6 +1003,15 @@
   <!-- ── 건강·영양·뷰티 ──────────────────────────────────── -->
   <section class="group" id="health">
     <div class="group-head"><h2>💪 건강·영양·뷰티</h2><span class="count">2개</span></div>
+        <aside class="picking" aria-label="고르는 기준">
+      <p class="picking-title">✔ 고르는 기준 3가지</p>
+      <ol>
+        <li><strong>단백질 음료는 1병당</strong> — 245ml×24개처럼 총량과 단백질 양을 확인하세요.</li>
+        <li><strong>립케어는 가격·성분</strong> — 오리지널 바세린 립테라피는 2,340원으로 부담 없습니다.</li>
+        <li><strong>건강식품은 섭취량</strong> — 하루 권장량과 보관 방법을 확인하세요.</li>
+      </ol>
+      <p class="picking-pick"><span class="pk-label">이 기준에 맞는 대표 상품</span><a href="https://link.coupang.com/a/jxLfsGr2DQ" target="_blank" rel="sponsored nofollow noopener">뉴케어 올프로틴 고소한맛, 245ml, 24개 · 34,650원 바로 보기 →</a></p>
+    </aside>
     <div class="grid">
 
       <article class="card">
@@ -750,6 +1036,15 @@
   <!-- ── 매일 쓰는 잡화 ───────────────────────────────────── -->
   <section class="group" id="daily">
     <div class="group-head"><h2>🎧 매일 쓰는 잡화</h2><span class="count">13개</span></div>
+        <aside class="picking" aria-label="고르는 기준">
+      <p class="picking-title">✔ 고르는 기준 3가지</p>
+      <ol>
+        <li><strong>잡화는 오래 쓰는 것부터</strong> — 머리끈 500개·깔창·벨트처럼 자주 바꾸는 것부터 쟁여 두세요.</li>
+        <li><strong>디지털은 호환 확인</strong> — 이어폰·홈카메라·로봇청소기는 쓰는 폰과 앱 지원을 확인하세요.</li>
+        <li><strong>가방·케이스는 수납 크기</strong> — 노트북 백팩은 노트북 인치, 휴대폰 케이스는 기종을 확인하세요.</li>
+      </ol>
+      <p class="picking-pick"><span class="pk-label">이 기준에 맞는 대표 상품</span><a href="https://link.coupang.com/a/jwiAT7CAyy" target="_blank" rel="sponsored nofollow noopener">헤어센틱 무매듭 여성 머리끈 500개 + 파우치 5개 · 8,900원 바로 보기 →</a></p>
+    </aside>
     <div class="grid">
 
       <article class="card">
@@ -865,6 +1160,15 @@
           (2026-12-16 확인 시점까지 오늘의집 제휴용 표준 문구를 찾지 못해 임의 문장으로 적었습니다.) -->
   <section class="group" id="ohou">
     <div class="group-head"><h2>🛋️ 오늘의집</h2><span class="count">8개</span></div>
+        <aside class="picking" aria-label="고르는 기준">
+      <p class="picking-title">✔ 고르는 기준 3가지</p>
+      <ol>
+        <li><strong>가구는 치수와 설치</strong> — 아이책상은 1000/1200/1400 등 이 방 크기에 맞는지, 설치 필요 여부를 확인하세요.</li>
+        <li><strong>주방 정리는 무타공 여부</strong> — 타공 없이 붙이는 선반인지, 하부장 높이 조절이 되는지 확인하세요.</li>
+        <li><strong>침구·수납은 색상 옵션</strong> — 차렵이불 17컬러처럼 방 분위기에 맞는 색을 고르세요.</li>
+      </ol>
+      <p class="picking-pick"><span class="pk-label">이 기준에 맞는 대표 상품</span><a href="https://ozip.me/aIpIAHA?af" target="_blank" rel="sponsored nofollow noopener">리바트 꼼므 1200 아이책상 + 의자세트 (화이트/베이지) · 157,100원 바로 보기 →</a></p>
+    </aside>
     <div class="grid">
 
       <article class="card">
@@ -940,6 +1244,15 @@
           주문 발생 시 일정액의 수수료를 제공받습니다. (상단 disclosure에도 적어 두었습니다) -->
   <section class="group" id="cjon">
     <div class="group-head"><h2>🛍️ CJ온스타일</h2><span class="count">9개</span></div>
+        <aside class="picking" aria-label="고르는 기준">
+      <p class="picking-title">✔ 고르는 기준 3가지</p>
+      <ol>
+        <li><strong>아우터·니트는 소재부터</strong> — 구스 다운·캐시미어울100·메리노울100 등 소재와 세트 구성을 확인하세요.</li>
+        <li><strong>할인 전후 가격·사이즈표</strong> — CJ온스타일 상품 페이지에서 최종 결제가와 사이즈를 확인하세요.</li>
+        <li><strong>수수료 10~20% 구간을 먼저</strong> — 구스 다운·코트·니트·부츠가 이번 달 높은 요율로 올라 있습니다.</li>
+      </ol>
+      <p class="picking-pick"><span class="pk-label">이 기준에 맞는 대표 상품</span><a href="https://cjon.style/0udUVCLarM" target="_blank" rel="sponsored nofollow noopener">지스튜디오 26FW 하이넥 헝가리 구스 다운 · 159,000원 바로 보기 →</a> <span class="pk-rate">수수료 20%</span></p>
+    </aside>
     <div class="grid">
 
       <article class="card">
@@ -1020,6 +1333,15 @@
   <section class="group" id="categories">
     <div class="group-head"><h2>🗂️ 카테고리에서 더 보기</h2><span class="count">2개</span></div>
     <p class="reason" style="margin:0 0 14px">상품 하나가 아니라 쿠팡 카테고리 전체를 훑고 싶을 때 쓰는 링크입니다. 가격과 재고는 카테고리 페이지에서 확인해 주세요.</p>
+        <aside class="picking" aria-label="고르는 기준">
+      <p class="picking-title">✔ 고르는 기준 3가지</p>
+      <ol>
+        <li><strong>단품이 아니라 전체를 훑을 때</strong> — 카테고리 링크는 상품 하나가 아니라 쿠팡 카테고리 전체로 이동합니다.</li>
+        <li><strong>아직 단품이 적은 분야</strong> — 로켓 캠핑·로켓 자동차용품처럼 단품 카드가 적은 곳을 채울 때 보세요.</li>
+        <li><strong>가격·재고는 페이지에서</strong> — 카테고리 페이지의 가격과 재고는 수시로 바뀝니다.</li>
+      </ol>
+      <p class="picking-pick"><span class="pk-label">이 기준에 맞는 대표 상품</span><a href="https://link.coupang.com/a/jwuVCVJDEW" target="_blank" rel="sponsored nofollow noopener">로켓 캠핑 카테고리 · 카테고리 페이지 바로 보기 →</a></p>
+    </aside>
     <div class="grid">
 
       <article class="card">

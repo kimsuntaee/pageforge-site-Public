@@ -1,22 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" role="img" aria-label="ㅐ와 ㅔ 모양 비교 — ㅐ는 ㅏ와 ㅣ를 합친 글자, ㅔ는 ㅓ와 ㅣ를 합친 글자">
-  <rect width="720" height="320" fill="#f6f8fa"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-label="애와 에 구분 그림 — 개는 ㅐ, 게는 ㅔ. ㅐ는 ㅏ와 ㅣ를, ㅔ는 ㅓ와 ㅣ를 합친 글자이며 표준 발음은 ɛ와 e">
+  <rect width="720" height="300" fill="#f6f8fa"/>
   <g font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif">
-    <rect x="20" y="20" width="330" height="280" rx="14" fill="#ffffff" stroke="#e2e6eb"/>
-    <text x="185" y="56" text-anchor="middle" font-size="17" font-weight="700" fill="#12695b">ㅐ — 이름 ‘애’</text>
-    <text x="122" y="132" text-anchor="middle" font-size="52" fill="#14181d">ㅏ</text>
-    <text x="185" y="126" text-anchor="middle" font-size="30" fill="#8b95a1">＋</text>
-    <text x="248" y="132" text-anchor="middle" font-size="52" fill="#14181d">ㅣ</text>
-    <text x="185" y="196" text-anchor="middle" font-size="30" fill="#8b95a1">＝</text>
-    <text x="185" y="256" text-anchor="middle" font-size="50" font-weight="700" fill="#12695b">ㅐ</text>
-    <text x="185" y="284" text-anchor="middle" font-size="14" fill="#4b5562">입을 조금 더 벌려 [ɛ]</text>
+    <text x="360" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#14181d">애와 에 구분 — 소리는 비슷해도 글자는 다릅니다</text>
 
-    <rect x="370" y="20" width="330" height="280" rx="14" fill="#ffffff" stroke="#e2e6eb"/>
-    <text x="535" y="56" text-anchor="middle" font-size="17" font-weight="700" fill="#12695b">ㅔ — 이름 ‘에’</text>
-    <text x="472" y="132" text-anchor="middle" font-size="52" fill="#14181d">ㅓ</text>
-    <text x="535" y="126" text-anchor="middle" font-size="30" fill="#8b95a1">＋</text>
-    <text x="598" y="132" text-anchor="middle" font-size="52" fill="#14181d">ㅣ</text>
-    <text x="535" y="196" text-anchor="middle" font-size="30" fill="#8b95a1">＝</text>
-    <text x="535" y="256" text-anchor="middle" font-size="50" font-weight="700" fill="#12695b">ㅔ</text>
-    <text x="535" y="284" text-anchor="middle" font-size="14" fill="#4b5562">입을 조금 덜 벌려 [e]</text>
+    <rect x="24" y="52" width="322" height="228" rx="14" fill="#ffffff" stroke="#e2e6eb"/>
+    <text x="185" y="150" text-anchor="middle" font-size="96" font-weight="700" fill="#14181d">개</text>
+    <text x="185" y="196" text-anchor="middle" font-size="22" font-weight="700" fill="#12695b">ㅐ · 이름 ‘애’</text>
+    <text x="185" y="228" text-anchor="middle" font-size="15" fill="#4b5562">ㅏ + ㅣ 로 만든 글자</text>
+    <text x="185" y="254" text-anchor="middle" font-size="15" fill="#4b5562">표준 발음 [ɛ] — 입을 조금 더 벌림</text>
+
+    <rect x="374" y="52" width="322" height="228" rx="14" fill="#ffffff" stroke="#e2e6eb"/>
+    <text x="535" y="150" text-anchor="middle" font-size="96" font-weight="700" fill="#14181d">게</text>
+    <text x="535" y="196" text-anchor="middle" font-size="22" font-weight="700" fill="#12695b">ㅔ · 이름 ‘에’</text>
+    <text x="535" y="228" text-anchor="middle" font-size="15" fill="#4b5562">ㅓ + ㅣ 로 만든 글자</text>
+    <text x="535" y="254" text-anchor="middle" font-size="15" fill="#4b5562">표준 발음 [e] — 입을 조금 덜 벌림</text>
   </g>
 </svg>

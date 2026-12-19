@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">예사소리·된소리·거센소리 비교 그림</title>
+  <desc>예사소리(가 다 바 사 자), 된소리 쌍자음(까 따 빠 싸 짜), 거센소리(카 타 파 차)를 완성형 음절로 나란히 비교한 표</desc>
+  <rect width="720" height="300" rx="14" fill="#f6f8fa"/>
+  <text x="360" y="34" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="16" font-weight="800" fill="#14181d">예사소리 · 된소리(쌍자음) · 거센소리 비교</text>
+
+  <!-- Column headers -->
+  <rect x="28" y="52" width="206" height="222" rx="12" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="131" y="78" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="14" font-weight="800" fill="#4b5562">예사소리 (힘 빼고)</text>
+  <text x="131" y="114" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="22" font-weight="800" fill="#14181d">가 · 다 · 바</text>
+  <text x="131" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="22" font-weight="800" fill="#14181d">사 · 자</text>
+  <text x="131" y="196" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="13" fill="#5b6673">바람이 약하고 부드러움</text>
+  <text x="131" y="222" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="13" font-weight="700" fill="#12695b">불 · 달 · 자다</text>
+  <text x="131" y="250" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="12" fill="#6b7684">ㄱ · ㄷ · ㅂ · ㅅ · ㅈ</text>
+
+  <rect x="257" y="52" width="206" height="222" rx="12" fill="#f2f8f6" stroke="#12695b" stroke-width="2"/>
+  <text x="360" y="78" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="14" font-weight="800" fill="#12695b">된소리 쌍자음 (목에 힘)</text>
+  <text x="360" y="114" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="22" font-weight="800" fill="#0d4f44">까 · 따 · 빠</text>
+  <text x="360" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="22" font-weight="800" fill="#0d4f44">싸 · 짜</text>
+  <text x="360" y="196" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="13" fill="#33544c">바람은 적고 단단히 끊어짐</text>
+  <text x="360" y="222" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="13" font-weight="700" fill="#0d4f44">뿔 · 딸 · 짜다</text>
+  <text x="360" y="250" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="12" fill="#33544c">ㄲ · ㄸ · ㅃ · ㅆ · ㅉ</text>
+
+  <rect x="486" y="52" width="206" height="222" rx="12" fill="#ffffff" stroke="#d5dde6" stroke-width="1.5"/>
+  <text x="589" y="78" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="14" font-weight="800" fill="#4b5562">거센소리 (바람 세게)</text>
+  <text x="589" y="114" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="22" font-weight="800" fill="#14181d">카 · 타 · 파</text>
+  <text x="589" y="150" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="22" font-weight="800" fill="#14181d">차</text>
+  <text x="589" y="196" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="13" fill="#5b6673">입 앞 휴지가 펄럭이는 바람</text>
+  <text x="589" y="222" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="13" font-weight="700" fill="#12695b">풀 · 탈 · 차다</text>
+  <text x="589" y="250" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-size="12" fill="#6b7684">ㅋ · ㅌ · ㅍ · ㅊ (ㅅ은 없음)</text>
+</svg>

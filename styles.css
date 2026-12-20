@@ -842,3 +842,53 @@ section[id] { scroll-margin-top: 78px; }
   .sample, .step, .note, .self-card { break-inside: avoid; }
   a[href^="mailto"]::after { content: " (" attr(href) ")"; }
 }
+
+/* ============================================================
+   가장 먼저 볼 것 (2026-12-20 추가) — 3갈래 원클릭 진입
+   ============================================================ */
+.start-strip { background: var(--teal-tint, #e7f0ec); }
+.start-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.start-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 20px 20px 18px;
+  background: var(--white, #fff);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform .15s, border-color .15s, box-shadow .15s;
+}
+.start-card:hover,
+.start-card:focus-visible {
+  color: var(--ink);
+  border-color: var(--teal);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(18, 105, 91, .10);
+  text-decoration: none;
+}
+.start-k {
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .05em;
+  color: var(--teal);
+}
+.start-card strong { font-size: 1.12rem; line-height: 1.4; letter-spacing: -.01em; }
+.start-d { font-size: .92rem; line-height: 1.6; color: var(--ink-2); }
+.start-go {
+  margin-top: 6px;
+  font-size: .92rem;
+  font-weight: 700;
+  color: var(--teal-dark);
+}
+.start-go::after { content: " →"; }
+.start-foot { margin: 14px 0 0; font-size: .9rem; color: var(--ink-3); }
+.start-foot a { font-weight: 700; }
+@media (max-width: 760px) {
+  .start-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-label="얘와 예 구분 그림 — 왼쪽은 ㅒ를 쓴 얘·걔·쟤·얘기, 오른쪽은 ㅖ를 쓴 예·계·례·폐·혜">
+  <rect width="720" height="300" fill="#f6f8fa"/>
+  <g font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif">
+    <text x="360" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#14181d">얘와 예 구분 — ㅒ는 ㅑ+ㅣ, ㅖ는 ㅕ+ㅣ</text>
+
+    <rect x="24" y="52" width="322" height="228" rx="14" fill="#ffffff" stroke="#e2e6eb"/>
+    <text x="185" y="148" text-anchor="middle" font-size="92" font-weight="700" fill="#14181d">얘</text>
+    <text x="185" y="188" text-anchor="middle" font-size="21" font-weight="700" fill="#12695b">‘얘’ — ㅒ (ㅑ+ㅣ)</text>
+    <text x="185" y="218" text-anchor="middle" font-size="15" fill="#4b5562">‘이 아이’를 줄인 말 · [얘]</text>
+    <text x="185" y="252" text-anchor="middle" font-size="19" font-weight="700" fill="#2a323c">얘 · 걔 · 쟤 · 얘기</text>
+
+    <rect x="374" y="52" width="322" height="228" rx="14" fill="#ffffff" stroke="#e2e6eb"/>
+    <text x="535" y="148" text-anchor="middle" font-size="92" font-weight="700" fill="#14181d">예</text>
+    <text x="535" y="188" text-anchor="middle" font-size="21" font-weight="700" fill="#12695b">‘예’ — ㅖ (ㅕ+ㅣ)</text>
+    <text x="535" y="218" text-anchor="middle" font-size="15" fill="#4b5562">대답 ‘예’ · [예]</text>
+    <text x="535" y="252" text-anchor="middle" font-size="19" font-weight="700" fill="#2a323c">예 · 계 · 례 · 폐 · 혜</text>
+  </g>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440" role="img" aria-label="TOPIK I grammar 12 patterns chart">
+  <rect width="880" height="440" fill="#f6f8fa"/>
+  <rect x="0.5" y="0.5" width="879" height="439" fill="none" stroke="#e2e6eb"/>
+  <text x="28" y="44" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif" font-size="26" font-weight="800" fill="#14181d">TOPIK I Grammar — 12 patterns</text>
+  <text x="28" y="68" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif" font-size="13.5" fill="#4b5562">One line each: the pattern, then what it does.</text>
+
+  <g font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif">
+    <g>
+      <rect x="24" y="90" width="204" height="92" rx="12" fill="#fff" stroke="#e2e6eb"/>
+      <text x="38" y="124" font-size="19" font-weight="800" fill="#0d4f44">이에요 / 예요</text>
+      <text x="38" y="150" font-size="13" fill="#4b5562">is / am / are</text>
+      <text x="38" y="168" font-size="12" fill="#6b7684">학생이에요 · 의사예요</text>
+    </g>
+    <g>
+      <rect x="236" y="90" width="204" height="92" rx="12" fill="#fff" stroke="#e2e6eb"/>
+      <text x="250" y="124" font-size="19" font-weight="800" fill="#0d4f44">은 / 는</text>
+      <text x="250" y="150" font-size="13" fill="#4b5562">topic marker</text>
+      <text x="250" y="168" font-size="12" fill="#6b7684">저는 학생이에요</text>
+    </g>
+    <g>
+      <rect x="448" y="90" width="204" height="92" rx="12" fill="#fff" stroke="#e2e6eb"/>
+      <text x="462" y="124" font-size="19" font-weight="800" fill="#0d4f44">이 / 가</text>
+      <text x="462" y="150" font-size="13" fill="#4b5562">subject marker</text>
+      <text x="462" y="168" font-size="12" fill="#6b7684">책이 있어요</text>
+    </g>
+    <g>
+      <rect x="660" y="90" width="196" height="92" rx="12" fill="#fff" stroke="#e2e6eb"/>
+      <text x="674" y="124" font-size="19" font-weight="800" fill="#0d4f44">을 / 를</text>
+      <text x="674" y="150" font-size="13" fill="#4b5562">object marker</text>
+      <text x="674" y="168" font-size="12" fill="#6b7684">밥을 먹어요</text>
+    </g>
+
+    <g>
+      <rect x="24" y="190" width="204" height="92" rx="12" fill="#fff" stroke="#e2e6eb"/>
+      <text x="38" y="224" font-size="19" font-weight="800" fill="#0d4f44">에 / 에서</text>
+      <text x="38" y="250" font-size="13" fill="#4b5562">place, time, from</text>
+      <text x="38" y="268" font-size="12" fill="#6b7684">집에 있어요 · 학교에서</text>
+    </g>
+    <g>
+      <rect x="236" y="190" width="204" height="92" rx="12" fill="#fff" stroke="#e2e6eb"/>
+      <text x="250" y="222" font-size="17" font-weight="800" fill="#0d4f44">-아요 / -어요</text>
+      <text x="250" y="250" font-size="13" fill="#4b5562">polite present</text>
+      <text x="250" y="268" font-size="12" fill="#6b7684">가요 · 먹어요</text>
+    </g>
+    <g>
+      <rect x="448" y="190" width="204" height="92" rx="12" fill="#fff" stroke="#e2e6eb"/>
+      <text x="462" y="222" font-size="16" font-weight="800" fill="#0d4f44">-았어요 / -었어요</text>
+      <text x="462" y="250" font-size="13" fill="#4b5562">past tense</text>
+      <text x="462" y="268" font-size="12" fill="#6b7684">갔어요 · 먹었어요</text>
+    </g>
+    <g>
+      <rect x="660" y="190" width="196" height="92" rx="12" fill="#fff" stroke="#e2e6eb"/>
+      <text x="674" y="222" font-size="16" font-weight="800" fill="#0d4f44">-(으)ㄹ 거예요</text>
+      <text x="674" y="250" font-size="13" fill="#4b5562">future plan</text>
+      <text x="674" y="268" font-size="12" fill="#6b7684">갈 거예요</text>
+    </g>
+
+    <g>
+      <rect x="24" y="290" width="204" height="92" rx="12" fill="#fff" stroke="#e2e6eb"/>
+      <text x="38" y="324" font-size="19" font-weight="800" fill="#0d4f44">안 / -지 않다</text>
+      <text x="38" y="350" font-size="13" fill="#4b5562">not</text>
+      <text x="38" y="368" font-size="12" fill="#6b7684">안 가요 · 가지 않아요</text>
+    </g>
+    <g>
+      <rect x="236" y="290" width="204" height="92" rx="12" fill="#fff" stroke="#e2e6eb"/>
+      <text x="250" y="324" font-size="19" font-weight="800" fill="#0d4f44">-고 싶다</text>
+      <text x="250" y="350" font-size="13" fill="#4b5562">want to</text>
+      <text x="250" y="368" font-size="12" fill="#6b7684">먹고 싶어요</text>
+    </g>
+    <g>
+      <rect x="448" y="290" width="204" height="92" rx="12" fill="#fff" stroke="#e2e6eb"/>
+      <text x="462" y="324" font-size="19" font-weight="800" fill="#0d4f44">-(으)세요</text>
+      <text x="462" y="350" font-size="13" fill="#4b5562">polite request</text>
+      <text x="462" y="368" font-size="12" fill="#6b7684">가세요 · 읽으세요</text>
+    </g>
+    <g>
+      <rect x="660" y="290" width="196" height="92" rx="12" fill="#fff" stroke="#e2e6eb"/>
+      <text x="674" y="324" font-size="19" font-weight="800" fill="#0d4f44">-(으)면</text>
+      <text x="674" y="350" font-size="13" fill="#4b5562">if / when</text>
+      <text x="674" y="368" font-size="12" fill="#6b7684">가면 · 먹으면</text>
+    </g>
+  </g>
+
+  <text x="28" y="418" font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',Arial,sans-serif" font-size="12" fill="#6b7684">TOPIK I (Levels 1–2) · Listening 30 questions + Reading 40 questions · 200 points · no writing section</text>
+</svg>

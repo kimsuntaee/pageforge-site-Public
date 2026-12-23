@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" width="720" height="350" role="img" aria-label="와 왜 외 구분 도표 — 와(ㅘ=ㅗ+ㅏ), 왜(ㅙ=ㅗ+ㅐ), 외(ㅚ=ㅗ+ㅣ) 완성형 음절과 대표 낱말, 그리고 ㅞ(웨=ㅜ+ㅔ)">
+  <rect width="720" height="350" fill="#f6f8fa"/>
+  <g font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif">
+    <text x="360" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#14181d">와 왜 외 구분 — ㅘ는 ㅗ+ㅏ, ㅙ는 ㅗ+ㅐ, ㅚ는 ㅗ+ㅣ</text>
+
+    <rect x="24" y="54" width="216" height="214" rx="14" fill="#ffffff" stroke="#e2e6eb"/>
+    <text x="132" y="134" text-anchor="middle" font-size="74" font-weight="700" fill="#14181d">와</text>
+    <text x="132" y="168" text-anchor="middle" font-size="18" font-weight="700" fill="#12695b">ㅘ = ㅗ + ㅏ</text>
+    <text x="132" y="198" text-anchor="middle" font-size="17" font-weight="700" fill="#2a323c">와 · 과 · 화</text>
+    <text x="132" y="230" text-anchor="middle" font-size="14" fill="#4b5562">과자 · 화요일 · 왕</text>
+
+    <rect x="252" y="54" width="216" height="214" rx="14" fill="#ffffff" stroke="#e2e6eb"/>
+    <text x="360" y="134" text-anchor="middle" font-size="74" font-weight="700" fill="#14181d">왜</text>
+    <text x="360" y="168" text-anchor="middle" font-size="18" font-weight="700" fill="#12695b">ㅙ = ㅗ + ㅐ</text>
+    <text x="360" y="198" text-anchor="middle" font-size="17" font-weight="700" fill="#2a323c">왜 · 괜 · 쾌</text>
+    <text x="360" y="230" text-anchor="middle" font-size="14" fill="#4b5562">왜 · 괜찮다 · 쾌활</text>
+
+    <rect x="480" y="54" width="216" height="214" rx="14" fill="#ffffff" stroke="#e2e6eb"/>
+    <text x="588" y="134" text-anchor="middle" font-size="74" font-weight="700" fill="#14181d">외</text>
+    <text x="588" y="168" text-anchor="middle" font-size="18" font-weight="700" fill="#12695b">ㅚ = ㅗ + ㅣ</text>
+    <text x="588" y="198" text-anchor="middle" font-size="17" font-weight="700" fill="#2a323c">외 · 회 · 최</text>
+    <text x="588" y="230" text-anchor="middle" font-size="14" fill="#4b5562">외국 · 회사 · 최고</text>
+
+    <rect x="24" y="282" width="672" height="50" rx="12" fill="#ffffff" stroke="#e2e6eb"/>
+    <text x="360" y="313" text-anchor="middle" font-size="14.5" fill="#4b5562"><tspan font-weight="700" fill="#12695b">ㅞ(웨) = ㅜ + ㅔ</tspan> — 웬일 · 궤도 · 훼손 · 웨딩 (쓰는 낱말이 적습니다)</text>
+  </g>
+</svg>

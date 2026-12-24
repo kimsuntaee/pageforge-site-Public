@@ -8,42 +8,42 @@
     <line x1="24" y1="88" x2="696" y2="88" stroke="#cfe3dd" stroke-width="2"/>
 
     <rect x="24" y="98" width="159" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
-    <rect x="38" y="102" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="56" y="122" text-anchor="middle" font-size="20" font-weight="800" fill="#12695b">ㄳ</text>
+    <rect x="38" y="102" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="56" y="122" text-anchor="middle" font-size="24" font-weight="800" fill="#12695b">ㄳ</text>
     <text x="103" y="160" text-anchor="middle" font-size="40" font-weight="700" fill="#14181d">몫</text>
     <text x="103" y="184" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[목]</text>
 
     <rect x="195" y="98" width="159" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
-    <rect x="209" y="102" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="227" y="122" text-anchor="middle" font-size="20" font-weight="800" fill="#12695b">ㄵ</text>
+    <rect x="209" y="102" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="227" y="122" text-anchor="middle" font-size="24" font-weight="800" fill="#12695b">ㄵ</text>
     <text x="274" y="159" text-anchor="middle" font-size="36" font-weight="700" fill="#14181d">앉다</text>
     <text x="274" y="184" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[안따]</text>
 
     <rect x="366" y="98" width="159" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
-    <rect x="380" y="102" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="398" y="122" text-anchor="middle" font-size="20" font-weight="800" fill="#12695b">ㄶ</text>
+    <rect x="380" y="102" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="398" y="122" text-anchor="middle" font-size="24" font-weight="800" fill="#12695b">ㄶ</text>
     <text x="445" y="159" text-anchor="middle" font-size="36" font-weight="700" fill="#14181d">많다</text>
     <text x="445" y="184" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[만타]</text>
 
     <rect x="537" y="98" width="159" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
-    <rect x="551" y="102" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="569" y="122" text-anchor="middle" font-size="20" font-weight="800" fill="#12695b">ㄼ</text>
+    <rect x="551" y="102" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="569" y="122" text-anchor="middle" font-size="24" font-weight="800" fill="#12695b">ㄼ</text>
     <text x="616" y="159" text-anchor="middle" font-size="36" font-weight="700" fill="#14181d">여덟</text>
     <text x="616" y="184" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[여덜]</text>
 
     <rect x="24" y="206" width="159" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
-    <rect x="38" y="210" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="56" y="230" text-anchor="middle" font-size="20" font-weight="800" fill="#12695b">ㄽ</text>
+    <rect x="38" y="210" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="56" y="230" text-anchor="middle" font-size="24" font-weight="800" fill="#12695b">ㄽ</text>
     <text x="103" y="267" text-anchor="middle" font-size="36" font-weight="700" fill="#14181d">외곬</text>
     <text x="103" y="292" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[외골]</text>
 
     <rect x="195" y="206" width="159" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
-    <rect x="209" y="210" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="227" y="230" text-anchor="middle" font-size="20" font-weight="800" fill="#12695b">ㄾ</text>
+    <rect x="209" y="210" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="227" y="230" text-anchor="middle" font-size="24" font-weight="800" fill="#12695b">ㄾ</text>
     <text x="274" y="267" text-anchor="middle" font-size="36" font-weight="700" fill="#14181d">핥다</text>
     <text x="274" y="292" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[할따]</text>
 
     <rect x="366" y="206" width="159" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
-    <rect x="380" y="210" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="398" y="230" text-anchor="middle" font-size="20" font-weight="800" fill="#12695b">ㅀ</text>
+    <rect x="380" y="210" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="398" y="230" text-anchor="middle" font-size="24" font-weight="800" fill="#12695b">ㅀ</text>
     <text x="445" y="267" text-anchor="middle" font-size="36" font-weight="700" fill="#14181d">싫다</text>
     <text x="445" y="292" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[실타]</text>
 
     <rect x="537" y="206" width="159" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
-    <rect x="551" y="210" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="569" y="230" text-anchor="middle" font-size="20" font-weight="800" fill="#12695b">ㅄ</text>
+    <rect x="551" y="210" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="569" y="230" text-anchor="middle" font-size="24" font-weight="800" fill="#12695b">ㅄ</text>
     <text x="616" y="267" text-anchor="middle" font-size="40" font-weight="700" fill="#14181d">값</text>
     <text x="616" y="292" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[갑]</text>
 
@@ -51,17 +51,17 @@
     <line x1="24" y1="340" x2="696" y2="340" stroke="#cfe3dd" stroke-width="2"/>
 
     <rect x="24" y="350" width="216" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
-    <rect x="38" y="354" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="56" y="374" text-anchor="middle" font-size="20" font-weight="800" fill="#12695b">ㄺ</text>
+    <rect x="38" y="354" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="56" y="374" text-anchor="middle" font-size="24" font-weight="800" fill="#12695b">ㄺ</text>
     <text x="132" y="411" text-anchor="middle" font-size="40" font-weight="700" fill="#14181d">닭</text>
     <text x="132" y="436" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[닥]</text>
 
     <rect x="252" y="350" width="216" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
-    <rect x="266" y="354" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="284" y="374" text-anchor="middle" font-size="20" font-weight="800" fill="#12695b">ㄻ</text>
+    <rect x="266" y="354" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="284" y="374" text-anchor="middle" font-size="24" font-weight="800" fill="#12695b">ㄻ</text>
     <text x="360" y="411" text-anchor="middle" font-size="40" font-weight="700" fill="#14181d">삶</text>
     <text x="360" y="436" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[삼]</text>
 
     <rect x="480" y="350" width="216" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
-    <rect x="494" y="354" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="512" y="374" text-anchor="middle" font-size="20" font-weight="800" fill="#12695b">ㄿ</text>
+    <rect x="494" y="354" width="36" height="27" rx="9" fill="#eaf3f0"/><text x="512" y="374" text-anchor="middle" font-size="24" font-weight="800" fill="#12695b">ㄿ</text>
     <text x="588" y="411" text-anchor="middle" font-size="36" font-weight="700" fill="#14181d">읊다</text>
     <text x="588" y="436" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[읍따]</text>
 

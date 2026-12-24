@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" role="img" aria-label="겹받침 읽기 도표 — 앞소리 나는 겹받침 8개(ㄳ 몫 [목], ㄵ 앉다 [안따], ㄶ 많다 [만타], ㄼ 여덟 [여덜], ㄽ 외곬 [외골], ㄾ 핥다 [할따], ㅀ 싫다 [실타], ㅄ 값 [갑])와 뒷소리 나는 겹받침 3개(ㄺ 닭 [닥], ㄻ 삶 [삼], ㄿ 읊다 [읍따])">
+  <rect width="720" height="520" fill="#f6f8fa"/>
+  <g font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif">
+    <text x="360" y="32" text-anchor="middle" font-size="17" font-weight="800" fill="#14181d">겹받침 읽기 — 앞소리 8개, 뒷소리 3개</text>
+    <text x="360" y="53" text-anchor="middle" font-size="13" font-weight="600" fill="#4b5562">어말이나 자음 앞에서 두 자음 중 하나만 남아 소리 납니다 (표준 발음법 제10~11항)</text>
+
+    <text x="24" y="80" font-size="15" font-weight="800" fill="#12695b">앞소리 — 첫 번째 자음이 남는 겹받침 8개</text>
+    <line x1="24" y1="88" x2="696" y2="88" stroke="#cfe3dd" stroke-width="2"/>
+
+    <rect x="24" y="98" width="159" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="38" y="122" font-size="16" font-weight="800" fill="#12695b">ㄳ</text>
+    <text x="103" y="160" text-anchor="middle" font-size="40" font-weight="700" fill="#14181d">몫</text>
+    <text x="103" y="184" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[목]</text>
+
+    <rect x="195" y="98" width="159" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="209" y="122" font-size="16" font-weight="800" fill="#12695b">ㄵ</text>
+    <text x="274" y="159" text-anchor="middle" font-size="36" font-weight="700" fill="#14181d">앉다</text>
+    <text x="274" y="184" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[안따]</text>
+
+    <rect x="366" y="98" width="159" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="380" y="122" font-size="16" font-weight="800" fill="#12695b">ㄶ</text>
+    <text x="445" y="159" text-anchor="middle" font-size="36" font-weight="700" fill="#14181d">많다</text>
+    <text x="445" y="184" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[만타]</text>
+
+    <rect x="537" y="98" width="159" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="551" y="122" font-size="16" font-weight="800" fill="#12695b">ㄼ</text>
+    <text x="616" y="159" text-anchor="middle" font-size="36" font-weight="700" fill="#14181d">여덟</text>
+    <text x="616" y="184" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[여덜]</text>
+
+    <rect x="24" y="206" width="159" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="38" y="230" font-size="16" font-weight="800" fill="#12695b">ㄽ</text>
+    <text x="103" y="267" text-anchor="middle" font-size="36" font-weight="700" fill="#14181d">외곬</text>
+    <text x="103" y="292" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[외골]</text>
+
+    <rect x="195" y="206" width="159" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="209" y="230" font-size="16" font-weight="800" fill="#12695b">ㄾ</text>
+    <text x="274" y="267" text-anchor="middle" font-size="36" font-weight="700" fill="#14181d">핥다</text>
+    <text x="274" y="292" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[할따]</text>
+
+    <rect x="366" y="206" width="159" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="380" y="230" font-size="16" font-weight="800" fill="#12695b">ㅀ</text>
+    <text x="445" y="267" text-anchor="middle" font-size="36" font-weight="700" fill="#14181d">싫다</text>
+    <text x="445" y="292" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[실타]</text>
+
+    <rect x="537" y="206" width="159" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="551" y="230" font-size="16" font-weight="800" fill="#12695b">ㅄ</text>
+    <text x="616" y="267" text-anchor="middle" font-size="40" font-weight="700" fill="#14181d">값</text>
+    <text x="616" y="292" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[갑]</text>
+
+    <text x="24" y="332" font-size="15" font-weight="800" fill="#12695b">뒷소리 — 두 번째 자음이 남는 겹받침 3개</text>
+    <line x1="24" y1="340" x2="696" y2="340" stroke="#cfe3dd" stroke-width="2"/>
+
+    <rect x="24" y="350" width="216" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="38" y="374" font-size="16" font-weight="800" fill="#12695b">ㄺ</text>
+    <text x="132" y="411" text-anchor="middle" font-size="40" font-weight="700" fill="#14181d">닭</text>
+    <text x="132" y="436" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[닥]</text>
+
+    <rect x="252" y="350" width="216" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="266" y="374" font-size="16" font-weight="800" fill="#12695b">ㄻ</text>
+    <text x="360" y="411" text-anchor="middle" font-size="40" font-weight="700" fill="#14181d">삶</text>
+    <text x="360" y="436" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[삼]</text>
+
+    <rect x="480" y="350" width="216" height="98" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="494" y="374" font-size="16" font-weight="800" fill="#12695b">ㄿ</text>
+    <text x="588" y="411" text-anchor="middle" font-size="36" font-weight="700" fill="#14181d">읊다</text>
+    <text x="588" y="436" text-anchor="middle" font-size="20" font-weight="800" fill="#0d4f44">[읍따]</text>
+
+    <rect x="24" y="458" width="672" height="52" rx="12" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="360" y="479" text-anchor="middle" font-size="13.5" font-weight="600" fill="#4b5562"><tspan font-weight="800" fill="#12695b">예외</tspan> — 밟다 [밥따] · 넓적하다 [넙쩌카다] · 넓둥글다 [넙뚱글다] · 맑게 [말께]</text>
+    <text x="360" y="499" text-anchor="middle" font-size="13.5" font-weight="600" fill="#4b5562"><tspan font-weight="800" fill="#12695b">ㄶ·ㅀ</tspan> — ㅎ은 뒤 자음과 합쳐집니다: 많고 [만코] · 싫다 [실타] · 많아 [마나]</text>
+  </g>
+</svg>

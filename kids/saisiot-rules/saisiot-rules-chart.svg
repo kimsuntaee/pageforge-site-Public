@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 586" width="720" height="586" role="img" aria-label="사이시옷 규칙 도표 — ㅅ을 넣는 세 가지 조건(뒷말 첫소리가 된소리: 냇가 [내까], 콧등 [코뜽], 바닷가 [바다까] / ㄴ·ㅁ 앞에서 ㄴ 소리 덧남: 콧날 [콘날], 아랫니 [아랜니], 냇물 [낸물] / 모음 앞에서 ㄴㄴ 소리 덧남: 나뭇잎 [나문닙], 깻잎 [깬닙], 뒷일 [뒨닐])과 한자어 예외 여섯 단어(곳간·셋방·숫자·찻간·툇간·횟수)">
+  <rect width="720" height="586" fill="#f6f8fa"/>
+  <g font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif">
+    <text x="360" y="32" text-anchor="middle" font-size="17" font-weight="800" fill="#14181d">사이시옷 규칙 — ㅅ을 넣는 세 가지 조건과 예외 여섯 단어</text>
+    <text x="360" y="53" text-anchor="middle" font-size="13" font-weight="600" fill="#4b5562">앞말이 모음으로 끝나고, 두 말 중 하나가 순우리말일 때 (한글 맞춤법 제30항)</text>
+
+    <text x="24" y="86" font-size="15" font-weight="800" fill="#12695b">ㅅ을 넣는 세 가지 조건 — 뒤 말의 첫소리에서 소리가 바뀔 때 (제30항 1·2)</text>
+    <line x1="24" y1="94" x2="696" y2="94" stroke="#cfe3dd" stroke-width="2"/>
+
+    <rect x="24" y="104" width="214" height="224" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <rect x="34" y="112" width="58" height="24" rx="9" fill="#eaf3f0"/>
+    <text x="63" y="128" text-anchor="middle" font-size="12" font-weight="800" fill="#12695b">조건 1</text>
+    <text x="131" y="158" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">뒷말 첫소리가</text>
+    <text x="131" y="176" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">된소리로 날 때</text>
+    <text x="38" y="214" font-size="26" font-weight="800" fill="#14181d">냇가</text>
+    <text x="224" y="214" text-anchor="end" font-size="17" font-weight="800" fill="#0d4f44">[내까/낻까]</text>
+    <text x="38" y="248" font-size="26" font-weight="800" fill="#14181d">콧등</text>
+    <text x="224" y="248" text-anchor="end" font-size="17" font-weight="800" fill="#0d4f44">[코뜽/콛뜽]</text>
+    <text x="38" y="282" font-size="26" font-weight="800" fill="#14181d">바닷가</text>
+    <text x="224" y="282" text-anchor="end" font-size="17" font-weight="800" fill="#0d4f44">[바다까]</text>
+    <text x="131" y="314" text-anchor="middle" font-size="11.5" font-weight="600" fill="#6b7684">나뭇가지 · 뱃길 · 아랫집 · 전셋집</text>
+
+    <rect x="253" y="104" width="214" height="224" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <rect x="263" y="112" width="58" height="24" rx="9" fill="#eaf3f0"/>
+    <text x="292" y="128" text-anchor="middle" font-size="12" font-weight="800" fill="#12695b">조건 2</text>
+    <text x="360" y="158" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">뒷말 첫소리 ㄴ·ㅁ 앞에서</text>
+    <text x="360" y="176" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">ㄴ 소리가 덧날 때</text>
+    <text x="267" y="214" font-size="26" font-weight="800" fill="#14181d">콧날</text>
+    <text x="453" y="214" text-anchor="end" font-size="17" font-weight="800" fill="#0d4f44">[콘날]</text>
+    <text x="267" y="248" font-size="26" font-weight="800" fill="#14181d">아랫니</text>
+    <text x="453" y="248" text-anchor="end" font-size="17" font-weight="800" fill="#0d4f44">[아랜니]</text>
+    <text x="267" y="282" font-size="26" font-weight="800" fill="#14181d">냇물</text>
+    <text x="453" y="282" text-anchor="end" font-size="17" font-weight="800" fill="#0d4f44">[낸물]</text>
+    <text x="360" y="314" text-anchor="middle" font-size="11.5" font-weight="600" fill="#6b7684">잇몸 · 깻묵 · 텃마당 · 뒷머리</text>
+
+    <rect x="482" y="104" width="214" height="224" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <rect x="492" y="112" width="58" height="24" rx="9" fill="#eaf3f0"/>
+    <text x="521" y="128" text-anchor="middle" font-size="12" font-weight="800" fill="#12695b">조건 3</text>
+    <text x="589" y="158" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">뒷말이 모음으로 시작할 때</text>
+    <text x="589" y="176" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">ㄴㄴ 소리가 덧날 때</text>
+    <text x="496" y="214" font-size="26" font-weight="800" fill="#14181d">나뭇잎</text>
+    <text x="682" y="214" text-anchor="end" font-size="17" font-weight="800" fill="#0d4f44">[나문닙]</text>
+    <text x="496" y="248" font-size="26" font-weight="800" fill="#14181d">깻잎</text>
+    <text x="682" y="248" text-anchor="end" font-size="17" font-weight="800" fill="#0d4f44">[깬닙]</text>
+    <text x="496" y="282" font-size="26" font-weight="800" fill="#14181d">뒷일</text>
+    <text x="682" y="282" text-anchor="end" font-size="17" font-weight="800" fill="#0d4f44">[뒨닐]</text>
+    <text x="589" y="314" text-anchor="middle" font-size="11.5" font-weight="600" fill="#6b7684">베갯잇 · 예삿일 · 훗일 · 댓잎</text>
+
+    <text x="24" y="358" font-size="15" font-weight="800" fill="#12695b">한자어 + 한자어 예외 — 딱 여섯 단어만 ㅅ을 적습니다 (제30항 3)</text>
+    <line x1="24" y1="366" x2="696" y2="366" stroke="#cfe3dd" stroke-width="2"/>
+
+    <rect x="24" y="376" width="105" height="94" rx="12" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="76.5" y="416" text-anchor="middle" font-size="24" font-weight="800" fill="#14181d">곳간</text>
+    <text x="76.5" y="437" text-anchor="middle" font-size="12" font-weight="600" fill="#6b7684">庫間</text>
+    <text x="76.5" y="459" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0d4f44">[곧깐]</text>
+
+    <rect x="137.4" y="376" width="105" height="94" rx="12" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="189.9" y="416" text-anchor="middle" font-size="24" font-weight="800" fill="#14181d">셋방</text>
+    <text x="189.9" y="437" text-anchor="middle" font-size="12" font-weight="600" fill="#6b7684">貰房</text>
+    <text x="189.9" y="459" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0d4f44">[세빵]</text>
+
+    <rect x="250.8" y="376" width="105" height="94" rx="12" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="303.3" y="416" text-anchor="middle" font-size="24" font-weight="800" fill="#14181d">숫자</text>
+    <text x="303.3" y="437" text-anchor="middle" font-size="12" font-weight="600" fill="#6b7684">數字</text>
+    <text x="303.3" y="459" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0d4f44">[수짜]</text>
+
+    <rect x="364.2" y="376" width="105" height="94" rx="12" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="416.7" y="416" text-anchor="middle" font-size="24" font-weight="800" fill="#14181d">찻간</text>
+    <text x="416.7" y="437" text-anchor="middle" font-size="12" font-weight="600" fill="#6b7684">車間</text>
+    <text x="416.7" y="459" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0d4f44">[차깐]</text>
+
+    <rect x="477.6" y="376" width="105" height="94" rx="12" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="530.1" y="416" text-anchor="middle" font-size="24" font-weight="800" fill="#14181d">툇간</text>
+    <text x="530.1" y="437" text-anchor="middle" font-size="12" font-weight="600" fill="#6b7684">退間</text>
+    <text x="530.1" y="459" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0d4f44">[퇴깐]</text>
+
+    <rect x="591" y="376" width="105" height="94" rx="12" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="643.5" y="416" text-anchor="middle" font-size="24" font-weight="800" fill="#14181d">횟수</text>
+    <text x="643.5" y="437" text-anchor="middle" font-size="12" font-weight="600" fill="#6b7684">回數</text>
+    <text x="643.5" y="459" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0d4f44">[회쑤]</text>
+
+    <rect x="24" y="482" width="672" height="82" rx="12" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="360" y="507" text-anchor="middle" font-size="12" font-weight="600" fill="#4b5562"><tspan font-weight="800" fill="#12695b">한자어+한자어</tspan> — 적지 않음: 초점 · 대가 · 개수 · 전세방 (× 촛점·댓가·갯수·전셋방)</text>
+    <text x="360" y="528" text-anchor="middle" font-size="12" font-weight="600" fill="#4b5562"><tspan font-weight="800" fill="#12695b">적지 않는 경우</tspan> — 외래어 포함: 피자집 · 핑크빛 / 앞말이 자음: 길가 · 강가 / 변화 없음: 나무다리</text>
+    <text x="360" y="549" text-anchor="middle" font-size="12" font-weight="600" fill="#4b5562"><tspan font-weight="800" fill="#12695b">반대로 ㅅ이 맞는 말</tspan> — 핏자국 ○ [피짜국] · 피자국 ✗ / 순두부찌개 ○ · 순두붓찌개 ✗</text>
+  </g>
+</svg>

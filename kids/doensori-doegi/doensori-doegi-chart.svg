@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 710" width="720" height="710" role="img" aria-label="된소리되기 규칙 도표 — 표준 발음법 제23항 받침 ㄱ·ㄷ·ㅂ 뒤(국밥 [국빱], 옷고름 [옫꼬름], 꽃다발 [꼳따발], 값지다 [갑찌다]), 제24·25항 어간 받침 ㄴ·ㅁ·ㄼ·ㄾ 뒤(앉고 [안꼬], 젊지 [점찌], 넓게 [널께], 핥다 [할따]), 제26항 한자어 ㄹ 받침 뒤(갈등 [갈뜽], 발전 [발쩐], 물질 [물찔], 일시 [일씨]), 제27항 관형사형 -(으)ㄹ 뒤(할 것을 [할꺼슬], 갈 데가 [갈떼가]), 제28항 사이시옷 없는 합성어(문고리 [문꼬리], 아침밥 [아침빱]), 그리고 예외(안기다 [안기다], 결과 [결과], 할게 [할께], 밟다 [밥따])">
+  <rect width="720" height="710" fill="#f6f8fa"/>
+  <g font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif">
+    <text x="360" y="32" text-anchor="middle" font-size="17" font-weight="800" fill="#14181d">된소리되기 — 받침 뒤에서 된소리로 읽는 여섯 가지 규칙</text>
+    <text x="360" y="53" text-anchor="middle" font-size="13" font-weight="600" fill="#4b5562">국립국어원 표준 발음법 제6장 제23~28항 · 예는 모두 표준 발음법 원문</text>
+
+    <text x="24" y="86" font-size="15" font-weight="800" fill="#12695b">① ② ③ ④ 받침 뒤에서 된소리로 읽습니다 — 제23 · 24 · 25 · 26항</text>
+    <line x1="24" y1="94" x2="696" y2="94" stroke="#cfe3dd" stroke-width="2"/>
+
+    <rect x="24" y="104" width="214" height="250" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <rect x="34" y="112" width="58" height="24" rx="9" fill="#eaf3f0"/>
+    <text x="63" y="128" text-anchor="middle" font-size="12" font-weight="800" fill="#12695b">제23항</text>
+    <text x="131" y="160" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">받침 ㄱ·ㄷ·ㅂ 뒤</text>
+    <text x="131" y="178" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">ㄱ·ㄷ·ㅂ·ㅅ·ㅈ → 된소리</text>
+    <text x="38" y="214" font-size="22" font-weight="800" fill="#14181d">국밥</text>
+    <text x="224" y="214" text-anchor="end" font-size="15" font-weight="800" fill="#0d4f44">[국빱]</text>
+    <text x="38" y="248" font-size="22" font-weight="800" fill="#14181d">옷고름</text>
+    <text x="224" y="248" text-anchor="end" font-size="15" font-weight="800" fill="#0d4f44">[옫꼬름]</text>
+    <text x="38" y="282" font-size="22" font-weight="800" fill="#14181d">꽃다발</text>
+    <text x="224" y="282" text-anchor="end" font-size="15" font-weight="800" fill="#0d4f44">[꼳따발]</text>
+    <text x="38" y="316" font-size="22" font-weight="800" fill="#14181d">값지다</text>
+    <text x="224" y="316" text-anchor="end" font-size="15" font-weight="800" fill="#0d4f44">[갑찌다]</text>
+    <text x="131" y="340" text-anchor="middle" font-size="11.5" font-weight="600" fill="#6b7684">깎다 · 낯설다 · 덮개 · 옆집</text>
+
+    <rect x="253" y="104" width="214" height="250" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <rect x="263" y="112" width="72" height="24" rx="9" fill="#eaf3f0"/>
+    <text x="299" y="128" text-anchor="middle" font-size="12" font-weight="800" fill="#12695b">제24·25항</text>
+    <text x="360" y="160" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">어간 ㄴ·ㅁ·ㄼ·ㄾ 뒤</text>
+    <text x="360" y="178" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">어미 첫소리 → 된소리</text>
+    <text x="267" y="214" font-size="22" font-weight="800" fill="#14181d">앉고</text>
+    <text x="453" y="214" text-anchor="end" font-size="15" font-weight="800" fill="#0d4f44">[안꼬]</text>
+    <text x="267" y="248" font-size="22" font-weight="800" fill="#14181d">젊지</text>
+    <text x="453" y="248" text-anchor="end" font-size="15" font-weight="800" fill="#0d4f44">[점찌]</text>
+    <text x="267" y="282" font-size="22" font-weight="800" fill="#14181d">넓게</text>
+    <text x="453" y="282" text-anchor="end" font-size="15" font-weight="800" fill="#0d4f44">[널께]</text>
+    <text x="267" y="316" font-size="22" font-weight="800" fill="#14181d">핥다</text>
+    <text x="453" y="316" text-anchor="end" font-size="15" font-weight="800" fill="#0d4f44">[할따]</text>
+    <text x="360" y="340" text-anchor="middle" font-size="11.5" font-weight="600" fill="#6b7684">얹다 · 삼고 · 닮고 · 더듬지</text>
+
+    <rect x="482" y="104" width="214" height="250" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <rect x="492" y="112" width="58" height="24" rx="9" fill="#eaf3f0"/>
+    <text x="521" y="128" text-anchor="middle" font-size="12" font-weight="800" fill="#12695b">제26항</text>
+    <text x="589" y="160" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">한자어 ㄹ 받침 뒤</text>
+    <text x="589" y="178" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">ㄷ·ㅅ·ㅈ → 된소리</text>
+    <text x="496" y="214" font-size="22" font-weight="800" fill="#14181d">갈등</text>
+    <text x="682" y="214" text-anchor="end" font-size="15" font-weight="800" fill="#0d4f44">[갈뜽]</text>
+    <text x="496" y="248" font-size="22" font-weight="800" fill="#14181d">발전</text>
+    <text x="682" y="248" text-anchor="end" font-size="15" font-weight="800" fill="#0d4f44">[발쩐]</text>
+    <text x="496" y="282" font-size="22" font-weight="800" fill="#14181d">물질</text>
+    <text x="682" y="282" text-anchor="end" font-size="15" font-weight="800" fill="#0d4f44">[물찔]</text>
+    <text x="496" y="316" font-size="22" font-weight="800" fill="#14181d">일시</text>
+    <text x="682" y="316" text-anchor="end" font-size="15" font-weight="800" fill="#0d4f44">[일씨]</text>
+    <text x="589" y="340" text-anchor="middle" font-size="11.5" font-weight="600" fill="#6b7684">발동 · 절도 · 말살 · 갈증</text>
+
+    <text x="24" y="388" font-size="15" font-weight="800" fill="#12695b">⑤ ⑥ 관형사형 · 합성어에서도 된소리로 읽습니다 — 제27 · 28항</text>
+    <line x1="24" y1="396" x2="696" y2="396" stroke="#cfe3dd" stroke-width="2"/>
+
+    <rect x="24" y="406" width="672" height="86" rx="12" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <rect x="34" y="414" width="54" height="24" rx="9" fill="#eaf3f0"/>
+    <text x="61" y="430" text-anchor="middle" font-size="12" font-weight="800" fill="#12695b">제27항</text>
+    <text x="98" y="430" font-size="13.5" font-weight="800" fill="#14181d">관형사형 ‘-(으)ㄹ’ 뒤의 ㄱ·ㄷ·ㅂ·ㅅ·ㅈ → 된소리</text>
+    <text x="36" y="460" font-size="12" font-weight="600" fill="#2a323c">할 것을 [할꺼슬] · 갈 데가 [갈떼가] · 할 바를 [할빠를] · 할 수는 [할쑤는] · 갈 곳 [갈꼳]</text>
+    <text x="36" y="482" font-size="12" font-weight="600" fill="#4b5562">붙임 — 할걸 [할껄] · 할수록 [할쑤록] · 할지라도 [할찌라도] / ‘-(으)ㄴ·는·던’ 뒤는 예사소리: 간 사람 [간 사람]</text>
+
+    <rect x="24" y="500" width="672" height="86" rx="12" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <rect x="34" y="508" width="54" height="24" rx="9" fill="#eaf3f0"/>
+    <text x="61" y="524" text-anchor="middle" font-size="12" font-weight="800" fill="#12695b">제28항</text>
+    <text x="98" y="524" font-size="13.5" font-weight="800" fill="#14181d">사이시옷 없는 합성어 — 관형격 사이시옷이 있을 자리의 된소리</text>
+    <text x="36" y="554" font-size="12" font-weight="600" fill="#2a323c">문고리 [문꼬리] · 눈동자 [눈똥자] · 신바람 [신빠람] · 산새 [산쌔] · 손재주 [손째주]</text>
+    <text x="36" y="576" font-size="12" font-weight="600" fill="#4b5562">길가 [길까] · 물동이 [물똥이] · 발바닥 [발빠닥] · 아침밥 [아침빱] · 잠자리 [잠짜리] · 초승달 [초승딸]</text>
+
+    <rect x="24" y="596" width="672" height="100" rx="12" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="360" y="620" text-anchor="middle" font-size="12" font-weight="600" fill="#4b5562"><tspan font-weight="800" fill="#12695b">예외 1 · 피동·사동 -기-</tspan> — 안기다 [안기다] · 굶기다 [굼기다] · 옮기다 [옴기다] (제24항 다만)</text>
+    <text x="360" y="642" text-anchor="middle" font-size="12" font-weight="600" fill="#4b5562"><tspan font-weight="800" fill="#12695b">예외 2 · 한자어 ㄹ+ㄱ·ㅂ</tspan> — 결과 [결과] · 물건 [물건] / 체언: 바람도 [바람도] · 여덟도 [여덜도]</text>
+    <text x="360" y="664" text-anchor="middle" font-size="12" font-weight="600" fill="#4b5562"><tspan font-weight="800" fill="#12695b">표기는 예사소리</tspan> — 할게 [할께] · 할수록 [할쑤록] · 할걸 [할껄] (한글 맞춤법 제53항)</text>
+    <text x="360" y="686" text-anchor="middle" font-size="12" font-weight="600" fill="#4b5562"><tspan font-weight="800" fill="#12695b">‘밟-’은 [밥]</tspan> — 밟다 [밥따] · 밟고 [밥꼬] / 겹친 한자어: 허허실실 [허허실실] (제26항 다만)</text>
+  </g>
+</svg>

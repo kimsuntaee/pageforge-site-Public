@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 680" width="720" height="680" role="img" aria-label="ㅎ 받침 발음 규칙 도표 — 표준 발음법 제12항: 제1항 ㅎ(ㄶ, ㅀ) 뒤 ㄱ·ㄷ·ㅈ이 오면 [ㅋ·ㅌ·ㅊ](좋다 [조타], 놓고 [노코], 쌓지 [싸치], 많고 [만코], 않던 [안턴], 닳지 [달치]), 제2항 ㅅ이 오면 [ㅆ](닿소 [다쏘], 많소 [만쏘], 싫소 [실쏘]), 제3항 ㄴ이 오면 [ㄴ](놓는 [논는], 쌓네 [싼네], 않네 [안네], 않는 [안는], 뚫네 [뚤레], 뚫는 [뚤른]), 제4항 모음이 오면 ㅎ 탈락(낳은 [나은], 놓아 [노아], 쌓이다 [싸이다], 많아 [마나], 않은 [아는], 닳아 [다라], 싫어 [시러], 싫어도 [시러도]), 붙임(먹히다 [머키다], 밝히다 [발키다], 맏형 [마텽], 꽂히다 [꼬치다], 앉히다 [안치다], 넓히다 [널피다], 옷 한 벌 [오탄벌], 꽃 한 송이 [꼬탄송이], 숱하다 [수타다]), 예외 싫증 [실쯩]">
+  <rect width="720" height="680" fill="#f6f8fa"/>
+  <g font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif">
+    <text x="360" y="32" text-anchor="middle" font-size="17" font-weight="800" fill="#14181d">ㅎ 받침 발음 — 좋다 [조타]·놓고 [노코]·싫어 [시러]</text>
+    <text x="360" y="53" text-anchor="middle" font-size="13" font-weight="600" fill="#4b5562">국립국어원 표준 발음법 제12항 — ㅎ은 뒤 소리에 따라 ㅋ·ㅌ·ㅊ, ㅆ, ㄴ이 되거나 사라집니다</text>
+
+    <text x="24" y="88" font-size="15" font-weight="800" fill="#12695b">① ② ㅎ(ㄶ, ㅀ) 뒤에 ㄱ·ㄷ·ㅈ이나 ㅅ이 오면 소리가 바뀝니다 — 제12항 1 · 2</text>
+    <line x1="24" y1="96" x2="696" y2="96" stroke="#cfe3dd" stroke-width="2"/>
+
+    <rect x="24" y="106" width="330" height="180" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <rect x="34" y="114" width="58" height="24" rx="9" fill="#eaf3f0"/>
+    <text x="63" y="130" text-anchor="middle" font-size="12" font-weight="800" fill="#12695b">제12항 1</text>
+    <text x="189" y="156" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">ㅎ(ㄶ, ㅀ) + ㄱ · ㄷ · ㅈ</text>
+    <text x="189" y="175" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">→ 합쳐서 [ㅋ · ㅌ · ㅊ]</text>
+    <text x="40" y="210" font-size="20" font-weight="800" fill="#14181d">좋다</text>
+    <text x="172" y="210" text-anchor="end" font-size="14.5" font-weight="800" fill="#0d4f44">[조타]</text>
+    <text x="196" y="210" font-size="20" font-weight="800" fill="#14181d">놓고</text>
+    <text x="340" y="210" text-anchor="end" font-size="14.5" font-weight="800" fill="#0d4f44">[노코]</text>
+    <text x="40" y="242" font-size="20" font-weight="800" fill="#14181d">쌓지</text>
+    <text x="172" y="242" text-anchor="end" font-size="14.5" font-weight="800" fill="#0d4f44">[싸치]</text>
+    <text x="196" y="242" font-size="20" font-weight="800" fill="#14181d">많고</text>
+    <text x="340" y="242" text-anchor="end" font-size="14.5" font-weight="800" fill="#0d4f44">[만코]</text>
+    <text x="40" y="274" font-size="20" font-weight="800" fill="#14181d">않던</text>
+    <text x="172" y="274" text-anchor="end" font-size="14.5" font-weight="800" fill="#0d4f44">[안턴]</text>
+    <text x="196" y="274" font-size="20" font-weight="800" fill="#14181d">닳지</text>
+    <text x="340" y="274" text-anchor="end" font-size="14.5" font-weight="800" fill="#0d4f44">[달치]</text>
+
+    <rect x="366" y="106" width="330" height="180" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <rect x="376" y="114" width="58" height="24" rx="9" fill="#eaf3f0"/>
+    <text x="405" y="130" text-anchor="middle" font-size="12" font-weight="800" fill="#12695b">제12항 2</text>
+    <text x="531" y="156" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">ㅎ(ㄶ, ㅀ) + ㅅ</text>
+    <text x="531" y="175" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">→ ㅅ을 [ㅆ]으로</text>
+    <text x="392" y="210" font-size="22" font-weight="800" fill="#14181d">닿소</text>
+    <text x="668" y="210" text-anchor="end" font-size="15" font-weight="800" fill="#0d4f44">[다쏘]</text>
+    <text x="392" y="244" font-size="22" font-weight="800" fill="#14181d">많소</text>
+    <text x="668" y="244" text-anchor="end" font-size="15" font-weight="800" fill="#0d4f44">[만쏘]</text>
+    <text x="392" y="278" font-size="22" font-weight="800" fill="#14181d">싫소</text>
+    <text x="668" y="278" text-anchor="end" font-size="15" font-weight="800" fill="#0d4f44">[실쏘]</text>
+
+    <text x="24" y="318" font-size="15" font-weight="800" fill="#12695b">③ ④ ㅎ이 ㄴ을 만나면 [ㄴ], 모음을 만나면 사라집니다 — 제12항 3 · 4</text>
+    <line x1="24" y1="326" x2="696" y2="326" stroke="#cfe3dd" stroke-width="2"/>
+
+    <rect x="24" y="336" width="330" height="196" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <rect x="34" y="344" width="58" height="24" rx="9" fill="#eaf3f0"/>
+    <text x="63" y="360" text-anchor="middle" font-size="12" font-weight="800" fill="#12695b">제12항 3</text>
+    <text x="189" y="388" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">ㅎ + ㄴ → [ㄴ]</text>
+    <text x="189" y="406" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">ㄶ · ㅀ + ㄴ → ㅎ을 발음하지 않음</text>
+    <text x="40" y="440" font-size="22" font-weight="800" fill="#14181d">놓는</text>
+    <text x="172" y="440" text-anchor="end" font-size="15" font-weight="800" fill="#0d4f44">[논는]</text>
+    <text x="196" y="440" font-size="22" font-weight="800" fill="#14181d">쌓네</text>
+    <text x="340" y="440" text-anchor="end" font-size="15" font-weight="800" fill="#0d4f44">[싼네]</text>
+    <text x="40" y="478" font-size="13.5" font-weight="700" fill="#14181d">않네 <tspan font-weight="800" fill="#0d4f44">[안네]</tspan> · 않는 <tspan font-weight="800" fill="#0d4f44">[안는]</tspan></text>
+    <text x="40" y="502" font-size="13.5" font-weight="700" fill="#14181d">뚫네 <tspan font-weight="800" fill="#0d4f44">[뚤레]</tspan> · 뚫는 <tspan font-weight="800" fill="#0d4f44">[뚤른]</tspan></text>
+    <text x="189" y="522" text-anchor="middle" font-size="11.5" font-weight="600" fill="#6b7684">뚫네·뚫는의 ㄹㄹ은 제20항(ㄹ 뒤 ㄴ→ㄹ)에 따른 발음</text>
+
+    <rect x="366" y="336" width="330" height="196" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <rect x="376" y="344" width="58" height="24" rx="9" fill="#eaf3f0"/>
+    <text x="405" y="360" text-anchor="middle" font-size="12" font-weight="800" fill="#12695b">제12항 4</text>
+    <text x="531" y="388" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">ㅎ(ㄶ, ㅀ) + 모음 → ㅎ 탈락</text>
+    <text x="531" y="406" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">어미·접미사가 모음으로 시작할 때</text>
+    <text x="382" y="440" font-size="20" font-weight="800" fill="#14181d">낳은</text>
+    <text x="524" y="440" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[나은]</text>
+    <text x="546" y="440" font-size="20" font-weight="800" fill="#14181d">놓아</text>
+    <text x="686" y="440" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[노아]</text>
+    <text x="382" y="470" font-size="20" font-weight="800" fill="#14181d">쌓이다</text>
+    <text x="524" y="470" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[싸이다]</text>
+    <text x="546" y="470" font-size="20" font-weight="800" fill="#14181d">많아</text>
+    <text x="686" y="470" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[마나]</text>
+    <text x="382" y="500" font-size="20" font-weight="800" fill="#14181d">않은</text>
+    <text x="524" y="500" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[아는]</text>
+    <text x="546" y="500" font-size="20" font-weight="800" fill="#14181d">닳아</text>
+    <text x="686" y="500" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[다라]</text>
+    <text x="382" y="524" font-size="20" font-weight="800" fill="#14181d">싫어</text>
+    <text x="524" y="524" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[시러]</text>
+    <text x="546" y="524" font-size="20" font-weight="800" fill="#14181d">싫어도</text>
+    <text x="686" y="524" text-anchor="end" font-size="13.5" font-weight="800" fill="#0d4f44">[시러도]</text>
+
+    <rect x="24" y="548" width="672" height="110" rx="12" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="360" y="574" text-anchor="middle" font-size="12.5" font-weight="600" fill="#4b5562"><tspan font-weight="800" fill="#12695b">붙임 1 · 받침 ㄱ·ㄷ·ㅂ·ㅈ + ㅎ → 거센소리</tspan> — 각하 [가카] · 먹히다 [머키다] · 밝히다 [발키다] · 맏형 [마텽]</text>
+    <text x="360" y="597" text-anchor="middle" font-size="12" font-weight="600" fill="#4b5562">좁히다 [조피다] · 넓히다 [널피다] · 꽂히다 [꼬치다] · 앉히다 [안치다]</text>
+    <text x="360" y="622" text-anchor="middle" font-size="12" font-weight="600" fill="#4b5562"><tspan font-weight="800" fill="#12695b">붙임 2 · ㄷ으로 발음되는 ㅅ·ㅈ·ㅊ·ㅌ + ㅎ → [ㅌ]</tspan> — 옷 한 벌 [오탄벌] · 꽃 한 송이 [꼬탄송이] · 숱하다 [수타다]</text>
+    <text x="360" y="646" text-anchor="middle" font-size="12" font-weight="600" fill="#4b5562"><tspan font-weight="800" fill="#12695b">예외 · 싫증 [실쯩]</tspan> (ㅎ+ㅈ이 [ㅊ]으로 줄지 않음) · 받침 ㅎ은 현대어에서 용언 어간에만 쓰임</text>
+  </g>
+</svg>

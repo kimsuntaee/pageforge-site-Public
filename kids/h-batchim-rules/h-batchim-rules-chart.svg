@@ -51,7 +51,7 @@
     <text x="340" y="440" text-anchor="end" font-size="15" font-weight="800" fill="#0d4f44">[싼네]</text>
     <text x="40" y="478" font-size="13.5" font-weight="700" fill="#14181d">않네 <tspan font-weight="800" fill="#0d4f44">[안네]</tspan> · 않는 <tspan font-weight="800" fill="#0d4f44">[안는]</tspan></text>
     <text x="40" y="502" font-size="13.5" font-weight="700" fill="#14181d">뚫네 <tspan font-weight="800" fill="#0d4f44">[뚤레]</tspan> · 뚫는 <tspan font-weight="800" fill="#0d4f44">[뚤른]</tspan></text>
-    <text x="189" y="522" text-anchor="middle" font-size="11.5" font-weight="600" fill="#6b7684">뚫네·뚫는의 ㄹㄹ은 제20항(ㄹ 뒤 ㄴ→ㄹ)에 따른 발음</text>
+    <text x="189" y="520" text-anchor="middle" font-size="11.5" font-weight="600" fill="#6b7684">뚫네·뚫는의 ㄹㄹ은 제20항에 따른 발음</text>
 
     <rect x="366" y="336" width="330" height="196" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
     <rect x="376" y="344" width="58" height="24" rx="9" fill="#eaf3f0"/>

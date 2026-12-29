@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" width="720" height="720" role="img" aria-label="ㄴ 첨가 규칙 도표 — 표준 발음법 제29항: 합성어·파생어에서 앞말 받침 + 뒷말 이·야·여·요·유 → ㄴ을 첨가해 [니·냐·녀·뇨·뉴]. 받침 ㄴ·ㅁ(솜이불 [솜니불], 한여름 [한녀름], 맨입 [맨닙], 담요 [담뇨], 눈요기 [눈뇨기]), 받침 ㄱ·ㄷ·ㅂ + 비음화 제18항(꽃잎 [꼰닙], 색연필 [생년필], 막일 [망닐], 내복약 [내봉냑], 영업용 [영엄뇽]), 받침 ㄹ + 유음화 붙임 1·제20항(서울역 [서울력], 들일 [들릴], 솔잎 [솔립], 물약 [물략], 불여우 [불려우]). 붙임 2 두 단어 사이(한 일 [한닐], 할 일 [할릴], 옷 입다 [온닙따], 잘 입다 [잘립따], 서른여섯 [서른녀섣], 스물여섯 [스물려섣]). 다만 첨가하지 않는 말(6·25 [유기오], 3·1절 [사밀쩔], 송별연 [송벼련], 등용문 [등용문]). 둘 다 허용(이죽이죽 [이중니죽/이주기죽], 야금야금 [야금냐금/야그먀금], 검열 [검녈/거멸], 금융 [금늉/그뮹], 욜랑욜랑 [욜랑뇰랑/욜랑욜랑]). 해설(독약, 그림일기, 한국인, 경축일, 몰인정, 불일치에는 ㄴ 첨가가 일어나지 않음), 슬픈 얘기 [슬픈냬기], 먼 옛날 [먼녠날]">
+  <rect width="720" height="720" fill="#f6f8fa"/>
+  <g font-family="'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Segoe UI',sans-serif">
+    <text x="360" y="32" text-anchor="middle" font-size="17" font-weight="800" fill="#14181d">ㄴ 첨가 규칙 — 꽃잎 [꼰닙]·솜이불 [솜니불]·한여름 [한녀름]</text>
+    <text x="360" y="53" text-anchor="middle" font-size="13" font-weight="600" fill="#4b5562">국립국어원 표준 발음법 제29항 — 앞말 받침 + 뒷말 ‘이·야·여·요·유’ → ㄴ이 덧납니다</text>
+
+    <text x="24" y="88" font-size="15" font-weight="800" fill="#12695b">① 조건 — 합성어·파생어 + 앞말 받침 + 뒷말 ‘이 · 야 · 여 · 요 · 유’</text>
+    <line x1="24" y1="96" x2="696" y2="96" stroke="#cfe3dd" stroke-width="2"/>
+
+    <rect x="24" y="106" width="672" height="78" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="360" y="138" text-anchor="middle" font-size="16" font-weight="800" fill="#14181d">앞말 받침 + 이·야·여·요·유 → ㄴ을 첨가해 [니 · 냐 · 녀 · 뇨 · 뉴]</text>
+    <text x="360" y="166" text-anchor="middle" font-size="12.5" font-weight="600" fill="#4b5562">솜-이불 → 솜닙 → [솜니불] · 꽃-잎 → 꽃닙 → [꼰닙] · 색-연필 → 색년필 → [생년필]</text>
+
+    <text x="24" y="210" font-size="15" font-weight="800" fill="#12695b">② 앞말 받침에 따라 결과가 달라집니다 — ㄴ·ㅁ는 ㄴ만, ㄱ·ㄷ·ㅂ는 비음화, ㄹ은 [ㄹㄹ]</text>
+    <line x1="24" y1="218" x2="696" y2="218" stroke="#cfe3dd" stroke-width="2"/>
+
+    <rect x="24" y="228" width="216" height="252" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <rect x="34" y="236" width="86" height="24" rx="9" fill="#eaf3f0"/>
+    <text x="77" y="252" text-anchor="middle" font-size="12" font-weight="800" fill="#12695b">받침 ㄴ · ㅁ</text>
+    <text x="132" y="282" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">ㄴ만 덧납니다</text>
+    <text x="132" y="300" text-anchor="middle" font-size="12" font-weight="600" fill="#6b7684">비음 받침은 그대로</text>
+    <text x="40" y="340" font-size="19" font-weight="800" fill="#14181d">솜이불</text>
+    <text x="228" y="340" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[솜니불]</text>
+    <text x="40" y="372" font-size="19" font-weight="800" fill="#14181d">한여름</text>
+    <text x="228" y="372" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[한녀름]</text>
+    <text x="40" y="404" font-size="19" font-weight="800" fill="#14181d">맨입</text>
+    <text x="228" y="404" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[맨닙]</text>
+    <text x="40" y="436" font-size="19" font-weight="800" fill="#14181d">담요</text>
+    <text x="228" y="436" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[담뇨]</text>
+    <text x="40" y="468" font-size="19" font-weight="800" fill="#14181d">눈요기</text>
+    <text x="228" y="468" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[눈뇨기]</text>
+
+    <rect x="252" y="228" width="216" height="252" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <rect x="262" y="236" width="94" height="24" rx="9" fill="#eaf3f0"/>
+    <text x="309" y="252" text-anchor="middle" font-size="12" font-weight="800" fill="#12695b">받침 ㄱ·ㄷ·ㅂ</text>
+    <text x="360" y="282" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">ㄴ 첨가 + 비음화 (제18항)</text>
+    <text x="360" y="300" text-anchor="middle" font-size="12" font-weight="600" fill="#6b7684">ㄱ→ㅇ · ㄷ→ㄴ · ㅂ→ㅁ</text>
+    <text x="268" y="340" font-size="19" font-weight="800" fill="#14181d">꽃잎</text>
+    <text x="456" y="340" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[꼰닙]</text>
+    <text x="268" y="372" font-size="19" font-weight="800" fill="#14181d">색연필</text>
+    <text x="456" y="372" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[생년필]</text>
+    <text x="268" y="404" font-size="19" font-weight="800" fill="#14181d">막일</text>
+    <text x="456" y="404" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[망닐]</text>
+    <text x="268" y="436" font-size="19" font-weight="800" fill="#14181d">내복약</text>
+    <text x="456" y="436" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[내봉냑]</text>
+    <text x="268" y="468" font-size="19" font-weight="800" fill="#14181d">영업용</text>
+    <text x="456" y="468" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[영엄뇽]</text>
+
+    <rect x="480" y="228" width="216" height="252" rx="14" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <rect x="490" y="236" width="62" height="24" rx="9" fill="#eaf3f0"/>
+    <text x="521" y="252" text-anchor="middle" font-size="12" font-weight="800" fill="#12695b">받침 ㄹ</text>
+    <text x="588" y="282" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14181d">ㄴ이 [ㄹ]로 (붙임 1 · 제20항)</text>
+    <text x="588" y="300" text-anchor="middle" font-size="12" font-weight="600" fill="#6b7684">유음화로 [ㄹㄹ]</text>
+    <text x="496" y="340" font-size="19" font-weight="800" fill="#14181d">서울역</text>
+    <text x="684" y="340" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[서울력]</text>
+    <text x="496" y="372" font-size="19" font-weight="800" fill="#14181d">들일</text>
+    <text x="684" y="372" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[들릴]</text>
+    <text x="496" y="404" font-size="19" font-weight="800" fill="#14181d">솔잎</text>
+    <text x="684" y="404" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[솔립]</text>
+    <text x="496" y="436" font-size="19" font-weight="800" fill="#14181d">물약</text>
+    <text x="684" y="436" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[물략]</text>
+    <text x="496" y="468" font-size="19" font-weight="800" fill="#14181d">불여우</text>
+    <text x="684" y="468" text-anchor="end" font-size="14" font-weight="800" fill="#0d4f44">[불려우]</text>
+
+    <rect x="24" y="490" width="672" height="204" rx="12" fill="#ffffff" stroke="#e2e6eb" stroke-width="1.5"/>
+    <text x="360" y="514" text-anchor="middle" font-size="12.5" font-weight="800" fill="#12695b">붙임 2 · 두 단어를 이어서 한마디로 발음할 때도 같습니다</text>
+    <text x="360" y="538" text-anchor="middle" font-size="12" font-weight="600" fill="#4b5562">한 일 [한닐] · 할 일 [할릴] · 옷 입다 [온닙따] · 잘 입다 [잘립따] · 서른여섯 [서른녀섣] · 스물여섯 [스물려섣]</text>
+    <text x="360" y="564" text-anchor="middle" font-size="12" font-weight="600" fill="#4b5562"><tspan font-weight="800" fill="#12695b">다만 · 첨가하지 않는 말</tspan> — 6·25 [유기오] · 3·1절 [사밀쩔] · 송별연 [송벼련] · 등용문 [등용문]</text>
+    <text x="360" y="590" text-anchor="middle" font-size="12" font-weight="600" fill="#4b5562"><tspan font-weight="800" fill="#12695b">다만 · 둘 다 허용</tspan> — 이죽이죽 [이중니죽/이주기죽] · 야금야금 [야금냐금/야그먀금] · 검열 [검녈/거멸]</text>
+    <text x="360" y="614" text-anchor="middle" font-size="12" font-weight="600" fill="#4b5562">금융 [금늉/그뮹] · 욜랑욜랑 [욜랑뇰랑/욜랑욜랑] — ㄴ을 첨가해도, 표기대로 발음해도 됩니다</text>
+    <text x="360" y="640" text-anchor="middle" font-size="11.5" font-weight="600" fill="#4b5562"><tspan font-weight="800" fill="#12695b">알아 두기</tspan> — ㄴ 첨가가 늘 일어나는 것은 아닙니다(해설): 독약 · 그림일기 · 한국인 · 경축일 · 몰인정 · 불일치</text>
+    <text x="360" y="662" text-anchor="middle" font-size="11.5" font-weight="600" fill="#4b5562"><tspan font-weight="800" fill="#12695b">해설</tspan> — ‘얘·예’ 앞에서도: 슬픈 얘기 [슬픈냬기] · 먼 옛날 [먼녠날] (ㄴ 첨가가 일어날 수 있음)</text>
+    <text x="360" y="684" text-anchor="middle" font-size="11.5" font-weight="600" fill="#6b7684">국립국어원 표준 발음법 제29항 원문·해설 기준 · 페이지포지</text>
+  </g>
+</svg>

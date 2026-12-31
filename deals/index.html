@@ -7772,5 +7772,41 @@
   </div>
 </footer>
 
+<script>
+(function () {
+  var pageGroup = 'deals';
+  var hostMap = {
+    'bitl.bz': 'adpick',
+    'click.gl': 'adpick',
+    'poery.me': 'tenping',
+    '3ha.in': 'threehours',
+    'gyg.me': 'getyourguide',
+    'www.getyourguide.com': 'getyourguide',
+    'www.italki.com': 'italki',
+    'payhip.com': 'payhip',
+    '12go.asia': '12go',
+    'systeme.io': 'systeme'
+  };
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.href || '';
+    if (href.indexOf('http') !== 0) return;
+    if (href.indexOf(location.origin) === 0) return;
+    if (typeof gtag !== 'function') return;
+    var host = '';
+    try { host = new URL(href).hostname; } catch (err) {}
+    var card = a.closest ? (a.closest('article.card') || a.closest('.pick-card')) : null;
+    gtag('event', 'affiliate_click', {
+      affiliate: a.getAttribute('data-affiliate') || hostMap[host] || 'outbound',
+      item_id: a.getAttribute('data-item') || (card && card.id) || '',
+      link_url: href,
+      link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 80),
+      page_group: pageGroup
+    });
+  });
+})();
+</script>
+
 </body>
 </html>

@@ -162,7 +162,7 @@
   .cmp-row .c-item a:hover{color:var(--brand)}
   .cmp-row .c-price{font-weight:800; letter-spacing:-.01em}
   .cmp-row .c-for{color:var(--ink-soft)}
-  .rate-badge{display:inline-block; margin-left:4px; font-size:11px; font-weight:800; color:#7a4d00; background:#fff3d6; border-radius:999px; padding:1px 7px; white-space:nowrap}
+  .cmp-badge{display:inline-block; margin-left:4px; font-size:11px; font-weight:800; color:#7a4d00; background:#fff3d6; border-radius:999px; padding:1px 7px; white-space:nowrap}
   .cmp-btn{display:inline-flex; align-items:center; justify-content:center; padding:9px 12px; border-radius:8px; background:var(--brand); color:#fff; font-size:13px; font-weight:800; min-height:40px; white-space:nowrap}
   .cmp-btn:hover{background:var(--brand-2); text-decoration:none}
   .cmp-btn.cjon{background:#d6001c}
@@ -184,7 +184,6 @@
   .picking-pick{margin:0; padding-top:8px; border-top:1px dashed #e2d6b4; font-size:13.5px; line-height:1.6}
   .picking-pick .pk-label{display:block; font-size:12px; font-weight:800; color:#8a6a18; margin:0 0 2px}
   .picking-pick a{font-weight:800; color:var(--brand-2); text-decoration:underline; text-underline-offset:2px}
-  .picking-pick .pk-rate{display:inline-block; margin-left:4px; font-size:11px; font-weight:800; color:#7a4d00; background:#fff3d6; border-radius:999px; padding:1px 7px; white-space:nowrap}
 
 </style>
 </head>
@@ -213,7 +212,7 @@
 
   <section class="quick-pick" id="quick-pick" aria-label="상황별 빠른 추천">
     <h2>상황별 빠른 추천 — 3분 선택 가이드</h2>
-    <p class="qp-lead">무엇을 사야 할지 고민될 때는 상황부터 고르세요. 각 상황에서 가장 먼저 볼 만한 <strong>3개</strong>를 용도·가격대·추천 대상으로 비교했습니다. 표의 버튼은 쿠팡·오늘의집·CJ온스타일의 제휴 링크로 바로 이동하며, 맨 위에는 온트너 수수료가 높은(10~20%) CJ온스타일 겨울 특가를 배치했습니다.</p>
+    <p class="qp-lead">무엇을 사야 할지 고민될 때는 상황부터 고르세요. 각 상황에서 가장 먼저 볼 만한 <strong>3개</strong>를 용도·가격대·추천 대상으로 비교했습니다. 표의 버튼은 쿠팡·오늘의집·CJ온스타일의 제휴 링크로 바로 이동합니다. 맨 위에는 CJ온스타일 겨울 특가를 먼저 두었습니다.</p>
     <nav class="pick-jump" aria-label="상황 바로가기">
       <a href="#pick-coupang-cjon">🛍️ CJ온스타일 온트너</a>
       <a href="#pick-coupang-home">🏠 집안 정리·수납</a>
@@ -223,27 +222,27 @@
       <a href="#pick-coupang-daily">🎧 매일 잡화·가전</a>
     </nav>
     <div class="pick-card" id="pick-coupang-cjon">
-      <h3>🛍️ CJ온스타일 온트너 — 겨울 특가 Best 3 (수수료 10~20%)</h3>
-      <p class="pc-sub">온트너 리워드링크 수수료가 10~20%로 높은 구간입니다. 할인 전후 가격과 사이즈표는 CJ온스타일 상품 페이지에서 확인하세요.</p>
+      <h3>🛍️ CJ온스타일 — 겨울 특가 Best 3</h3>
+      <p class="pc-sub">할인 전후 가격과 사이즈표는 CJ온스타일 상품 페이지에서 확인하세요.</p>
       <div class="cmp">
         <div class="cmp-head"><span>용도</span><span>추천 상품</span><span>가격대</span><span>이런 분께 추천</span><span>바로 보기</span></div>
         <div class="cmp-row">
           <span class="c-use" data-label="용도">겨울 아우터</span>
-          <span class="c-item" data-label="추천 상품"><a href="https://cjon.style/TwI3ej7xWi" target="_blank" rel="sponsored nofollow noopener">더엣지 [최초가 69,900원] 26FW 시어링 후드 베스트</a><span class="rate-badge">수수료 20%</span></span>
+          <span class="c-item" data-label="추천 상품"><a href="https://cjon.style/TwI3ej7xWi" target="_blank" rel="sponsored nofollow noopener">더엣지 [최초가 69,900원] 26FW 시어링 후드 베스트</a></span>
           <span class="c-price" data-label="가격대">35,910원</span>
           <span class="c-for" data-label="이런 분께 추천">겨울 아우터를 한 벌 장만하려는 분</span>
           <a class="cmp-btn cjon" href="https://cjon.style/TwI3ej7xWi" target="_blank" rel="sponsored nofollow noopener" aria-label="더엣지 26FW 시어링 후드 베스트 보기">바로 보기</a>
         </div>
         <div class="cmp-row">
           <span class="c-use" data-label="용도">메리노울 니트 세트</span>
-          <span class="c-item" data-label="추천 상품"><a href="https://cjon.style/lsrmcwAXto" target="_blank" rel="sponsored nofollow noopener">르네디피 26FW 메리노울100 V넥 풀오버 + 워머 세트</a><span class="rate-badge">수수료 15%</span></span>
+          <span class="c-item" data-label="추천 상품"><a href="https://cjon.style/lsrmcwAXto" target="_blank" rel="sponsored nofollow noopener">르네디피 26FW 메리노울100 V넥 풀오버 + 워머 세트</a></span>
           <span class="c-price" data-label="가격대">79,920원</span>
           <span class="c-for" data-label="이런 분께 추천">99,900원에서 20% 내려온 메리노울 니트를 찾는 분</span>
           <a class="cmp-btn cjon" href="https://cjon.style/lsrmcwAXto" target="_blank" rel="sponsored nofollow noopener" aria-label="르네디피 26FW 메리노울100 V넥 풀오버 + 워머 세트 보기">바로 보기</a>
         </div>
         <div class="cmp-row">
           <span class="c-use" data-label="용도">홀리데이 식품</span>
-          <span class="c-item" data-label="추천 상품"><a href="https://cjon.style/MiO2CrKkta" target="_blank" rel="sponsored nofollow noopener">소금집 샤퀴테리 홀리데이 패키지 (5종)</a><span class="rate-badge">수수료 10%</span></span>
+          <span class="c-item" data-label="추천 상품"><a href="https://cjon.style/MiO2CrKkta" target="_blank" rel="sponsored nofollow noopener">소금집 샤퀴테리 홀리데이 패키지 (5종)</a></span>
           <span class="c-price" data-label="가격대">47,880원</span>
           <span class="c-for" data-label="이런 분께 추천">연말 손님상·선물용을 찾는 분</span>
           <a class="cmp-btn cjon" href="https://cjon.style/MiO2CrKkta" target="_blank" rel="sponsored nofollow noopener" aria-label="소금집 샤퀴테리 홀리데이 패키지 (5종) 보기">바로 보기</a>
@@ -253,26 +252,26 @@
     </div>
     <div class="pick-card" id="pick-coupang-home">
       <h3>🏠 집안 정리·수납 — 옷장·주방을 한 번에</h3>
-      <p class="pc-sub">쿠팡 로켓배송·판매자배송과 오늘의집(수수료 3%) 제휴 링크입니다. 지금 가장 답답한 자리 하나부터 채워 보세요.</p>
+      <p class="pc-sub">쿠팡 로켓배송·판매자배송과 오늘의집 제휴 링크입니다. 지금 가장 답답한 자리 하나부터 채워 보세요.</p>
       <div class="cmp">
         <div class="cmp-head"><span>용도</span><span>추천 상품</span><span>가격대</span><span>이런 분께 추천</span><span>바로 보기</span></div>
         <div class="cmp-row">
           <span class="c-use" data-label="용도">옷장 계절 정리</span>
-          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwirUAA8xU" target="_blank" rel="sponsored nofollow noopener">할로글로리 3D 입체 진공 압축팩 대용량 (3개입)</a><span class="rate-badge">쿠팡</span></span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwirUAA8xU" target="_blank" rel="sponsored nofollow noopener">할로글로리 3D 입체 진공 압축팩 대용량 (3개입)</a><span class="cmp-badge">쿠팡</span></span>
           <span class="c-price" data-label="가격대">8,700원</span>
           <span class="c-for" data-label="이런 분께 추천">이불·패딩처럼 부피만 큰 옷을 눌러 담으려는 분</span>
           <a class="cmp-btn" href="https://link.coupang.com/a/jwirUAA8xU" target="_blank" rel="sponsored nofollow noopener" aria-label="할로글로리 3D 입체 진공 압축팩 대용량 (3개입) 보기">바로 보기</a>
         </div>
         <div class="cmp-row">
           <span class="c-use" data-label="용도">주방 하부장 수납</span>
-          <span class="c-item" data-label="추천 상품"><a href="https://ozip.me/insdkEN?af" target="_blank" rel="sponsored nofollow noopener">무타공마켓 3단 높이조절 하부장 슬라이딩 선반 주방선반 (3size·2colors)</a><span class="rate-badge">오늘의집 수수료 3%</span></span>
+          <span class="c-item" data-label="추천 상품"><a href="https://ozip.me/insdkEN?af" target="_blank" rel="sponsored nofollow noopener">무타공마켓 3단 높이조절 하부장 슬라이딩 선반 주방선반 (3size·2colors)</a></span>
           <span class="c-price" data-label="가격대">23,900원</span>
           <span class="c-for" data-label="이런 분께 추천">타공 없이 주방 수납을 늘이려는 분</span>
           <a class="cmp-btn ohou" href="https://ozip.me/insdkEN?af" target="_blank" rel="sponsored nofollow noopener" aria-label="무타공마켓 3단 높이조절 하부장 슬라이딩 선반 주방선반 (3size·2colors) 보기">바로 보기</a>
         </div>
         <div class="cmp-row">
           <span class="c-use" data-label="용도">입고 벗는 옷 자리</span>
-          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jzq8sjMC7M" target="_blank" rel="sponsored nofollow noopener">키루에 이동식 스탠드 행거 (화이트)</a><span class="rate-badge">쿠팡</span></span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jzq8sjMC7M" target="_blank" rel="sponsored nofollow noopener">키루에 이동식 스탠드 행거 (화이트)</a><span class="cmp-badge">쿠팡</span></span>
           <span class="c-price" data-label="가격대">23,000원</span>
           <span class="c-for" data-label="이런 분께 추천">설치 없이 옷을 걸 자리가 필요한 분</span>
           <a class="cmp-btn" href="https://link.coupang.com/a/jzq8sjMC7M" target="_blank" rel="sponsored nofollow noopener" aria-label="키루에 이동식 스탠드 행거 (화이트) 보기">바로 보기</a>
@@ -287,21 +286,21 @@
         <div class="cmp-head"><span>용도</span><span>추천 상품</span><span>가격대</span><span>이런 분께 추천</span><span>바로 보기</span></div>
         <div class="cmp-row">
           <span class="c-use" data-label="용도">한글 쓰기 시작</span>
-          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/ju3MroWW5Y" target="_blank" rel="sponsored nofollow noopener">펜피아 한글 쓰기 세트 1·2·3단계 배움노트 (1세트)</a><span class="rate-badge">쿠팡</span></span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/ju3MroWW5Y" target="_blank" rel="sponsored nofollow noopener">펜피아 한글 쓰기 세트 1·2·3단계 배움노트 (1세트)</a><span class="cmp-badge">쿠팡</span></span>
           <span class="c-price" data-label="가격대">14,000원</span>
           <span class="c-for" data-label="이런 분께 추천">획순 → 낱말 → 받아쓰기 순서로 이어 쓰고 싶을 때</span>
           <a class="cmp-btn" href="https://link.coupang.com/a/ju3MroWW5Y" target="_blank" rel="sponsored nofollow noopener" aria-label="펜피아 한글 쓰기 세트 1·2·3단계 배움노트 (1세트) 보기">바로 보기</a>
         </div>
         <div class="cmp-row">
           <span class="c-use" data-label="용도">놀이처럼 자음·모음</span>
-          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwbM2LBsLk" target="_blank" rel="sponsored nofollow noopener">플레이맥스 매일 꼭 자석글자 한글, 104피스</a><span class="rate-badge">쿠팡</span></span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwbM2LBsLk" target="_blank" rel="sponsored nofollow noopener">플레이맥스 매일 꼭 자석글자 한글, 104피스</a><span class="cmp-badge">쿠팡</span></span>
           <span class="c-price" data-label="가격대">11,900원</span>
           <span class="c-for" data-label="이런 분께 추천">글자에 관심을 보이는 아이 · 놀이처럼 익히고 싶을 때</span>
           <a class="cmp-btn" href="https://link.coupang.com/a/jwbM2LBsLk" target="_blank" rel="sponsored nofollow noopener" aria-label="플레이맥스 매일 꼭 자석글자 한글, 104피스 보기">바로 보기</a>
         </div>
         <div class="cmp-row">
           <span class="c-use" data-label="용도">벽에 붙여 매일 보기</span>
-          <span class="c-item" data-label="추천 상품"><a href="https://ozip.me/FjD8S6r?af" target="_blank" rel="sponsored nofollow noopener">승승노리 한글벽보 한글자석 58피스 세트 (자음모음 포스터)</a><span class="rate-badge">오늘의집 수수료 3%</span></span>
+          <span class="c-item" data-label="추천 상품"><a href="https://ozip.me/FjD8S6r?af" target="_blank" rel="sponsored nofollow noopener">승승노리 한글벽보 한글자석 58피스 세트 (자음모음 포스터)</a></span>
           <span class="c-price" data-label="가격대">25,500원</span>
           <span class="c-for" data-label="이런 분께 추천">벽에 붙여 두고 매일 한 글자 · 포스터와 자석 한 세트</span>
           <a class="cmp-btn ohou" href="https://ozip.me/FjD8S6r?af" target="_blank" rel="sponsored nofollow noopener" aria-label="승승노리 한글벽보 한글자석 58피스 세트 (자음모음 포스터) 보기">바로 보기</a>
@@ -316,21 +315,21 @@
         <div class="cmp-head"><span>용도</span><span>추천 상품</span><span>가격대</span><span>이런 분께 추천</span><span>바로 보기</span></div>
         <div class="cmp-row">
           <span class="c-use" data-label="용도">방한 필수품</span>
-          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwiBQnhbO0" target="_blank" rel="sponsored nofollow noopener">라세르 겨울 방한 기모 바라클라바</a><span class="rate-badge">85% 할인</span></span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwiBQnhbO0" target="_blank" rel="sponsored nofollow noopener">라세르 겨울 방한 기모 바라클라바</a><span class="cmp-badge">85% 할인</span></span>
           <span class="c-price" data-label="가격대">9,800원</span>
           <span class="c-for" data-label="이런 분께 추천">자전거·출퇴근·야외 활동에 목까지 덮고 싶은 분</span>
           <a class="cmp-btn" href="https://link.coupang.com/a/jwiBQnhbO0" target="_blank" rel="sponsored nofollow noopener" aria-label="라세르 겨울 방한 기모 바라클라바 보기">바로 보기</a>
         </div>
         <div class="cmp-row">
           <span class="c-use" data-label="용도">손난로 겸 보조배터리</span>
-          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jzq9Z2pgiW" target="_blank" rel="sponsored nofollow noopener">단미 고구마 듀얼 손난로 보조배터리 2p</a><span class="rate-badge">56% 할인</span></span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jzq9Z2pgiW" target="_blank" rel="sponsored nofollow noopener">단미 고구마 듀얼 손난로 보조배터리 2p</a><span class="cmp-badge">56% 할인</span></span>
           <span class="c-price" data-label="가격대">27,700원</span>
           <span class="c-for" data-label="이런 분께 추천">겨울 야외에서 손난로와 충전을 한 번에 하려는 분</span>
           <a class="cmp-btn" href="https://link.coupang.com/a/jzq9Z2pgiW" target="_blank" rel="sponsored nofollow noopener" aria-label="단미 고구마 듀얼 손난로 보조배터리 2p 보기">바로 보기</a>
         </div>
         <div class="cmp-row">
           <span class="c-use" data-label="용도">숙면 암막 안대</span>
-          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwiyObKTIG" target="_blank" rel="sponsored nofollow noopener">슬립핏 4D 고급 암막 수면안대</a><span class="rate-badge">83% 할인</span></span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwiyObKTIG" target="_blank" rel="sponsored nofollow noopener">슬립핏 4D 고급 암막 수면안대</a><span class="cmp-badge">83% 할인</span></span>
           <span class="c-price" data-label="가격대">5,900원</span>
           <span class="c-for" data-label="이런 분께 추천">빛 때문에 잠이 얕은 분</span>
           <a class="cmp-btn" href="https://link.coupang.com/a/jwiyObKTIG" target="_blank" rel="sponsored nofollow noopener" aria-label="슬립핏 4D 고급 암막 수면안대 보기">바로 보기</a>
@@ -345,21 +344,21 @@
         <div class="cmp-head"><span>용도</span><span>추천 상품</span><span>가격대</span><span>이런 분께 추천</span><span>바로 보기</span></div>
         <div class="cmp-row">
           <span class="c-use" data-label="용도">국·탕 간단히</span>
-          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwitLDxb88" target="_blank" rel="sponsored nofollow noopener">비비고 한우사골곰탕, 500g × 18개</a><span class="rate-badge">68% 할인</span></span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwitLDxb88" target="_blank" rel="sponsored nofollow noopener">비비고 한우사골곰탕, 500g × 18개</a><span class="cmp-badge">68% 할인</span></span>
           <span class="c-price" data-label="가격대">19,900원</span>
           <span class="c-for" data-label="이런 분께 추천">한 그릇 국물 요리를 간단히 해결하려는 분</span>
           <a class="cmp-btn" href="https://link.coupang.com/a/jwitLDxb88" target="_blank" rel="sponsored nofollow noopener" aria-label="비비고 한우사골곰탕, 500g × 18개 보기">바로 보기</a>
         </div>
         <div class="cmp-row">
           <span class="c-use" data-label="용도">쟁여 두는 계란</span>
-          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jxLoU8b4HQ" target="_blank" rel="sponsored nofollow noopener">곰곰 맥반석 구운란, 15구, 1개</a><span class="rate-badge">쿠팡</span></span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jxLoU8b4HQ" target="_blank" rel="sponsored nofollow noopener">곰곰 맥반석 구운란, 15구, 1개</a><span class="cmp-badge">쿠팡</span></span>
           <span class="c-price" data-label="가격대">8,970원</span>
           <span class="c-for" data-label="이런 분께 추천">매일 삶은 계란 대신 구운란을 쟁여 두려는 분</span>
           <a class="cmp-btn" href="https://link.coupang.com/a/jxLoU8b4HQ" target="_blank" rel="sponsored nofollow noopener" aria-label="곰곰 맥반석 구운란, 15구, 1개 보기">바로 보기</a>
         </div>
         <div class="cmp-row">
           <span class="c-use" data-label="용도">과일</span>
-          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwhgnWzEXs" target="_blank" rel="sponsored nofollow noopener">최대 15brix 세척사과 껍질째 먹는 햇사과 3kg</a><span class="rate-badge">64% 할인</span></span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwhgnWzEXs" target="_blank" rel="sponsored nofollow noopener">최대 15brix 세척사과 껍질째 먹는 햇사과 3kg</a><span class="cmp-badge">64% 할인</span></span>
           <span class="c-price" data-label="가격대">10,600원</span>
           <span class="c-for" data-label="이런 분께 추천">껍질째 먹는 세척사과를 찾는 분</span>
           <a class="cmp-btn" href="https://link.coupang.com/a/jwhgnWzEXs" target="_blank" rel="sponsored nofollow noopener" aria-label="최대 15brix 세척사과 껍질째 먹는 햇사과 3kg 보기">바로 보기</a>
@@ -374,21 +373,21 @@
         <div class="cmp-head"><span>용도</span><span>추천 상품</span><span>가격대</span><span>이런 분께 추천</span><span>바로 보기</span></div>
         <div class="cmp-row">
           <span class="c-use" data-label="용도">작은 소모품</span>
-          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwiAT7CAyy" target="_blank" rel="sponsored nofollow noopener">헤어센틱 무매듭 여성 머리끈 500개 + 파우치 5개</a><span class="rate-badge">82% 할인</span></span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwiAT7CAyy" target="_blank" rel="sponsored nofollow noopener">헤어센틱 무매듭 여성 머리끈 500개 + 파우치 5개</a><span class="cmp-badge">82% 할인</span></span>
           <span class="c-price" data-label="가격대">8,900원</span>
           <span class="c-for" data-label="이런 분께 추천">머리끈을 자주 잃어버려 넉넉히 쟁여 두려는 분</span>
           <a class="cmp-btn" href="https://link.coupang.com/a/jwiAT7CAyy" target="_blank" rel="sponsored nofollow noopener" aria-label="헤어센틱 무매듭 여성 머리끈 500개 + 파우치 5개 보기">바로 보기</a>
         </div>
         <div class="cmp-row">
           <span class="c-use" data-label="용도">집 안 지켜보기</span>
-          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jzrbFy7lnM" target="_blank" rel="sponsored nofollow noopener">티피링크 Tapo C100 실내 스마트 홈 카메라 (1080p)</a><span class="rate-badge">19% 할인</span></span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jzrbFy7lnM" target="_blank" rel="sponsored nofollow noopener">티피링크 Tapo C100 실내 스마트 홈 카메라 (1080p)</a><span class="cmp-badge">19% 할인</span></span>
           <span class="c-price" data-label="가격대">28,900원</span>
           <span class="c-for" data-label="이런 분께 추천">반려동물·아이·집 안을 폰으로 확인하려는 분</span>
           <a class="cmp-btn" href="https://link.coupang.com/a/jzrbFy7lnM" target="_blank" rel="sponsored nofollow noopener" aria-label="티피링크 Tapo C100 실내 스마트 홈 카메라 (1080p) 보기">바로 보기</a>
         </div>
         <div class="cmp-row">
           <span class="c-use" data-label="용도">물걸레 청소</span>
-          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwhhijpd0e" target="_blank" rel="sponsored nofollow noopener">틴도우 올인원 물걸레 로봇청소기 T11S</a><span class="rate-badge">15% 할인</span></span>
+          <span class="c-item" data-label="추천 상품"><a href="https://link.coupang.com/a/jwhhijpd0e" target="_blank" rel="sponsored nofollow noopener">틴도우 올인원 물걸레 로봇청소기 T11S</a><span class="cmp-badge">15% 할인</span></span>
           <span class="c-price" data-label="가격대">109,900원</span>
           <span class="c-for" data-label="이런 분께 추천">매일 물걸레 청소를 자동화하고 싶은 분</span>
           <a class="cmp-btn" href="https://link.coupang.com/a/jwhhijpd0e" target="_blank" rel="sponsored nofollow noopener" aria-label="틴도우 올인원 물걸레 로봇청소기 T11S 보기">바로 보기</a>
@@ -2957,32 +2956,32 @@
       <ol>
         <li><strong>아우터·니트는 소재부터</strong> — 구스 다운·캐시미어울100·메리노울100 등 소재와 세트 구성을 확인하세요.</li>
         <li><strong>할인 전후 가격·사이즈표</strong> — CJ온스타일 상품 페이지에서 최종 결제가와 사이즈를 확인하세요.</li>
-        <li><strong>수수료 10~20% 구간을 먼저</strong> — 구스 다운·코트·니트·부츠가 이번 달 높은 요율로 올라 있습니다.</li>
+        <li><strong>겨울 아우터부터</strong> — 구스 다운·코트·니트·부츠를 먼저 보세요.</li>
       </ol>
-      <p class="picking-pick"><span class="pk-label">이 기준에 맞는 대표 상품</span><a href="https://cjon.style/POS4goDjd2" target="_blank" rel="sponsored nofollow noopener">지스튜디오 26FW 카멜 실크 블렌디드 핸드메이드 케이프 · 134,100원 바로 보기 →</a> <span class="pk-rate">수수료 20%</span></p>
+      <p class="picking-pick"><span class="pk-label">이 기준에 맞는 대표 상품</span><a href="https://cjon.style/POS4goDjd2" target="_blank" rel="sponsored nofollow noopener">지스튜디오 26FW 카멜 실크 블렌디드 핸드메이드 케이프 · 134,100원 바로 보기 →</a></p>
     </aside>
     <div class="grid">
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">무스탕</span></div>
         <h3>로보 25FW 리버시블 넥벨트 더블 하프 무스탕</h3>
         <p class="reason">양면으로 입는 리버시블 하프 무스탕. 넥벨트가 들어간 25FW 상품으로 런칭가 139만 원, 판매가 1,120,000원입니다.</p>
-        <div class="price-row"><span class="price">1,120,000원</span><span class="was">1,140,000원</span><span class="off">1%</span><span class="ship">수수료 20%</span></div>
+        <div class="price-row"><span class="price">1,120,000원</span><span class="was">1,140,000원</span><span class="off">1%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/3amTsaPmfO" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">패딩 점퍼</span></div>
         <h3>더엣지 26FW 시어링카라 패딩 점퍼</h3>
-        <p class="reason">시어링 카라가 달린 패딩 점퍼. 79,900원, 수수료 20% 구간의 상품입니다.</p>
-        <div class="price-row"><span class="price">79,900원</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">시어링 카라가 달린 패딩 점퍼. 79,900원입니다.</p>
+        <div class="price-row"><span class="price">79,900원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/f6x7A0ujeH" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">패딩 코트</span></div>
         <h3>더엣지 26FW 올데이코어 울블렌드 체크 보이핏 패딩코트</h3>
-        <p class="reason">울 블렌드 체크 패턴의 보이핏 패딩코트. 99,900원, 수수료 20% 구간의 상품입니다.</p>
-        <div class="price-row"><span class="price">99,900원</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">울 블렌드 체크 패턴의 보이핏 패딩코트. 99,900원입니다.</p>
+        <div class="price-row"><span class="price">99,900원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/z7pEbOVZww" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
@@ -2990,7 +2989,7 @@
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">겨울 아우터</span></div>
         <h3>유로모피 아일랜드 울 100% 쿼터넥 하프코트</h3>
         <p class="reason">울 100% 소재 하프코트. 무스탕·구스다운보다 무겁지 않은 아우터가 필요할 때 비교해 볼 만합니다.</p>
-        <div class="price-row"><span class="price">95,200원</span><span class="was">119,000원</span><span class="off">20%</span><span class="ship">수수료 7%</span></div>
+        <div class="price-row"><span class="price">95,200원</span><span class="was">119,000원</span><span class="off">20%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/E8iwn7I98Q" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
@@ -2998,7 +2997,7 @@
         <div class="card-top"><span class="emoji" aria-hidden="true">🧶</span><span class="chip">겨울 코트</span></div>
         <h3>유로모피 아일랜드 100% 램스 울 롱코트</h3>
         <p class="reason">램스 울 100% 롱코트. 10만 원 아래에서 롱기장 울코트를 찾을 때 후보입니다.</p>
-        <div class="price-row"><span class="price">99,000원</span><span class="was">110,000원</span><span class="off">10%</span><span class="ship">수수료 5%</span></div>
+        <div class="price-row"><span class="price">99,000원</span><span class="was">110,000원</span><span class="off">10%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/JxbDkIYtR9" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
@@ -3030,7 +3029,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧶</span><span class="chip">메리노울 니트</span></div>
         <h3>르네디피 26FW 메리노울100 V넥 풀오버 + 워머 세트</h3>
-        <p class="reason">메리노울 100% V넥 풀오버에 워머를 더한 세트입니다. 99,900원에서 79,920원, 수수료 15%로 이번 달 본 상품 중 요율이 높은 편입니다.</p>
+        <p class="reason">메리노울 100% V넥 풀오버에 워머를 더한 세트입니다. 99,900원에서 79,920원입니다.</p>
         <div class="price-row"><span class="price">79,920원</span><span class="was">99,900원</span><span class="off">20%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/lsrmcwAXto" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3038,7 +3037,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🥓</span><span class="chip">홀리데이 식품</span></div>
         <h3>소금집 샤퀴테리 홀리데이 패키지 (5종)</h3>
-        <p class="reason">잠봉·모르타델라·로모·브레사올라·소시송을 한 번에 담은 홀리데이 패키지입니다. 53,200원에서 47,880원, 수수료 10%. 연말 손님상이나 선물용으로 볼 만합니다.</p>
+        <p class="reason">잠봉·모르타델라·로모·브레사올라·소시송을 한 번에 담은 홀리데이 패키지입니다. 53,200원에서 47,880원입니다. 연말 손님상이나 선물용으로 볼 만합니다.</p>
         <div class="price-row"><span class="price">47,880원</span><span class="was">53,200원</span><span class="off">10%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/MiO2CrKkta" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3046,7 +3045,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">겨울 아우터</span></div>
         <h3>베라왕 26FW 샤기 캐시미어울100 핸드메이드 코트 + 숄</h3>
-        <p class="reason">캐시미어울 소재 핸드메이드 코트에 숄을 더한 겨울 아우터입니다. 699,000원에서 559,200원, 수수료 20%입니다.</p>
+        <p class="reason">캐시미어울 소재 핸드메이드 코트에 숄을 더한 겨울 아우터입니다. 699,000원에서 559,200원입니다.</p>
         <div class="price-row"><span class="price">559,200원</span><span class="was">699,000원</span><span class="off">20%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/NJv6hLJuYT" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3054,7 +3053,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🥾</span><span class="chip">겨울 부츠</span></div>
         <h3>지스튜디오 26FW 스퀘어토 램스킨 스판부츠</h3>
-        <p class="reason">램스킨에 스판을 넣어 발목을 감싸는 스퀘어토 부츠입니다. 179,000원에서 159,000원, 수수료 19%입니다.</p>
+        <p class="reason">램스킨에 스판을 넣어 발목을 감싸는 스퀘어토 부츠입니다. 179,000원에서 159,000원입니다.</p>
         <div class="price-row"><span class="price">159,000원</span><span class="was">179,000원</span><span class="off">11%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/dCk5teyrzU" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3062,7 +3061,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧵</span><span class="chip">리넨 블루종</span></div>
         <h3>지스튜디오 26SS 프렌치린넨100 아틀리에 셔링 플리츠 블루종</h3>
-        <p class="reason">프렌치 린넨 100%에 셔링과 플리츠를 넣은 블루종입니다. 최초가 139,000원에서 39,900원, 수수료 20%입니다.</p>
+        <p class="reason">프렌치 린넨 100%에 셔링과 플리츠를 넣은 블루종입니다. 최초가 139,000원에서 39,900원입니다.</p>
         <div class="price-row"><span class="price">39,900원</span><span class="was">139,000원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/b2TBxorviM" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3070,7 +3069,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👖</span><span class="chip">기모 와이드팬츠</span></div>
         <h3>더엣지 26FW 기모 코듀로이 와이드팬츠 2종</h3>
-        <p class="reason">기모를 넣은 코듀로이 와이드팬츠 2종입니다. 89,900원에서 80,910원(10%), 온트너 수수료 20%입니다.</p>
+        <p class="reason">기모를 넣은 코듀로이 와이드팬츠 2종입니다. 89,900원에서 80,910원(10%)입니다.</p>
         <div class="price-row"><span class="price">80,910원</span><span class="was">89,900원</span><span class="off">10%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/47QceCGzzA" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3078,7 +3077,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧵</span><span class="chip">레더벨트</span></div>
         <h3>바니스뉴욕 26SS 쉐브론 위브 레더벨트</h3>
-        <p class="reason">쉐브론 패턴을 넣은 가죽 벨트입니다. 109,000원에서 54,500원(50%), 온트너 수수료 20%입니다.</p>
+        <p class="reason">쉐브론 패턴을 넣은 가죽 벨트입니다. 109,000원에서 54,500원(50%)입니다.</p>
         <div class="price-row"><span class="price">54,500원</span><span class="was">109,000원</span><span class="off">50%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/emkF2y6dAP" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3086,7 +3085,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">겨울 아우터</span></div>
         <h3>[최초가 259,000원] 바니스뉴욕 25FW 헤이즈 퀼팅 다운</h3>
-        <p class="reason">헤이즈 퀼팅 다운 점퍼입니다. 최초가 259,000원에서 99,000원, 온트너 수수료 20%입니다.</p>
+        <p class="reason">헤이즈 퀼팅 다운 점퍼입니다. 최초가 259,000원에서 99,000원입니다.</p>
         <div class="price-row"><span class="price">99,000원</span><span class="was">259,000원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/v2tkSPBFRy" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3095,7 +3094,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧦</span><span class="chip">스타킹 세트</span></div>
         <h3>비비안 26FW 레그핏 테리 스타킹 2종+매직 스타킹 1종</h3>
-        <p class="reason">비비안 26FW 레그핏 테리 스타킹 2종과 매직 스타킹 1종으로 구성된 세트입니다. 최초가 79,900원에서 39,900원이고, 온트너 수수료 15%입니다(2026-12-19 온트너 화면 확인).</p>
+        <p class="reason">비비안 26FW 레그핏 테리 스타킹 2종과 매직 스타킹 1종으로 구성된 세트입니다. 최초가 79,900원에서 39,900원입니다(2026-12-19 온트너 화면 확인).</p>
         <div class="price-row"><span class="price">39,900원</span><span class="was">79,900원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/ZL64Ma9w7d" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3103,7 +3102,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👙</span><span class="chip">브라팬티</span></div>
         <h3>비비안 26 퍼펙트실루엣 V컷 브라팬티</h3>
-        <p class="reason">비비안 26 퍼펙트실루엣 V컷 브라팬티입니다. 179,900원에서 89,900원(50%), 온트너 수수료 15%입니다(2026-12-19 온트너 화면 확인).</p>
+        <p class="reason">비비안 26 퍼펙트실루엣 V컷 브라팬티입니다. 179,900원에서 89,900원(50%)입니다(2026-12-19 온트너 화면 확인).</p>
         <div class="price-row"><span class="price">89,900원</span><span class="was">179,900원</span><span class="off">50%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/ygU7qhNvXY" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3111,7 +3110,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🩲</span><span class="chip">쉐이핑 팬티</span></div>
         <h3>비비안 스킨핏 힙미인 블랙라벨 쉐이핑 팬티패키지 8종</h3>
-        <p class="reason">비비안 스킨핏 힙미인 블랙라벨 쉐이핑 팬티패키지 8종입니다. 69,900원에서 34,950원(50%), 온트너 수수료 15%입니다(2026-12-19 온트너 화면 확인).</p>
+        <p class="reason">비비안 스킨핏 힙미인 블랙라벨 쉐이핑 팬티패키지 8종입니다. 69,900원에서 34,950원(50%)입니다(2026-12-19 온트너 화면 확인).</p>
         <div class="price-row"><span class="price">34,950원</span><span class="was">69,900원</span><span class="off">50%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/VRAYjKmmHx" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3119,7 +3118,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">무스탕</span></div>
         <h3>[런칭가 119만원] 로보 25FW 리버시블 후드 숏 무스탕</h3>
-        <p class="reason">양면으로 입는 리버시블 후드 숏 무스탕입니다. 940,000원에서 870,000원(7%), 온트너 수수료 20%입니다(2026-12-19 CJ온스타일 상품 페이지·온트너 화면 확인).</p>
+        <p class="reason">양면으로 입는 리버시블 후드 숏 무스탕입니다. 940,000원에서 870,000원(7%)입니다(2026-12-19 CJ온스타일 상품 페이지·온트너 화면 확인).</p>
         <div class="price-row"><span class="price">870,000원</span><span class="was">940,000원</span><span class="off">7%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/7KWJLBAmbi" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3127,7 +3126,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👙</span><span class="chip">브라팬티 세트</span></div>
         <h3>신영와코루 26FW 최신상 홀리데이 브라팬티 패키지 5세트</h3>
-        <p class="reason">신영와코루 26FW 홀리데이 브라팬티 패키지 5세트입니다. 179,900원에서 98,950원(45%), 온트너 수수료 15%입니다(2026-12-19 CJ온스타일 상품 페이지·온트너 화면 확인).</p>
+        <p class="reason">신영와코루 26FW 홀리데이 브라팬티 패키지 5세트입니다. 179,900원에서 98,950원(45%)입니다(2026-12-19 CJ온스타일 상품 페이지·온트너 화면 확인).</p>
         <div class="price-row"><span class="price">98,950원</span><span class="was">179,900원</span><span class="off">45%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/uvqKgHxquC" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3135,20 +3134,20 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👙</span><span class="chip">브라팬티 세트</span></div>
         <h3>비비안 26 스킨핏 레이스 실루엣 브라팬티 6세트</h3>
-        <p class="reason">비비안 26 스킨핏 레이스 실루엣 브라팬티 6세트입니다. 179,900원에서 89,900원(50%), 온트너 수수료 15%입니다(2026-12-19 CJ온스타일 상품 페이지·온트너 화면 확인).</p>
+        <p class="reason">비비안 26 스킨핏 레이스 실루엣 브라팬티 6세트입니다. 179,900원에서 89,900원(50%)입니다(2026-12-19 CJ온스타일 상품 페이지·온트너 화면 확인).</p>
         <div class="price-row"><span class="price">89,900원</span><span class="was">179,900원</span><span class="off">50%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/EpjhnvOEhi" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>      <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">양모 롱코트</span></div>
         <h3>바니스뉴욕 [최초가259,000원]25FW 호주산 양모 무스탕 롱코트</h3>
-        <p class="reason">바니스뉴욕 25FW 호주산 양모 무스탕 롱코트입니다. 최초가 259,000원에서 159,000원, 온트너 수수료 20%입니다(2026-12-19 온트너 화면 확인).</p>
+        <p class="reason">바니스뉴욕 25FW 호주산 양모 무스탕 롱코트입니다. 최초가 259,000원에서 159,000원입니다(2026-12-19 온트너 화면 확인).</p>
         <div class="price-row"><span class="price">159,000원</span><span class="was">259,000원</span><span class="off">39%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/eLLRfYZ72A" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">구스 다운</span></div>
         <h3>더엣지 [3만원인하] 26FW 헝가리 구스 셔링 푸퍼 다운</h3>
-        <p class="reason">더엣지 26FW 헝가리 구스 셔링 푸퍼 다운입니다. 판매가 119,000원, 온트너 수수료 20%입니다(2026-12-19 온트너 화면 확인).</p>
+        <p class="reason">더엣지 26FW 헝가리 구스 셔링 푸퍼 다운입니다. 판매가 119,000원입니다(2026-12-19 온트너 화면 확인).</p>
         <div class="price-row"><span class="price">119,000원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/oPmA4dxx6W" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3156,7 +3155,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">롱코트</span></div>
         <h3>베라왕 26FW FAUX밍크 후드 롱코트</h3>
-        <p class="reason">베라왕 26FW FAUX밍크 후드 롱코트입니다. 할인 전 129,000원에서 82,560원(36%), 온트너 수수료 20%입니다(2026-12-20 온트너 화면 확인).</p>
+        <p class="reason">베라왕 26FW FAUX밍크 후드 롱코트입니다. 할인 전 129,000원에서 82,560원(36%)입니다(2026-12-20 온트너 화면 확인).</p>
         <div class="price-row"><span class="price">82,560원</span><span class="was">129,000원</span><span class="off">36%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/i5krp2auTz" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3164,7 +3163,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">퀼팅 패딩</span></div>
         <h3>더엣지 [최초가89,900원] 코듀카라 퀼팅 패딩</h3>
-        <p class="reason">더엣지 코듀카라 퀼팅 패딩입니다. 39,900원에서 37,910원, 온트너 수수료 20%입니다(2026-12-20 온트너 화면 확인).</p>
+        <p class="reason">더엣지 코듀카라 퀼팅 패딩입니다. 39,900원에서 37,910원입니다(2026-12-20 온트너 화면 확인).</p>
         <div class="price-row"><span class="price">37,910원</span><span class="was">39,900원</span><span class="off">5%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/ng1mjm1eqF" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3172,7 +3171,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👗</span><span class="chip">뷔스티에</span></div>
         <h3>베라왕 26FW 슈슈 레이스 뷔스티에</h3>
-        <p class="reason">베라왕 26FW 슈슈 레이스 뷔스티에입니다. 69,900원에서 55,920원(20%), 온트너 수수료 20%입니다(2026-12-20 온트너 화면 확인).</p>
+        <p class="reason">베라왕 26FW 슈슈 레이스 뷔스티에입니다. 69,900원에서 55,920원(20%)입니다(2026-12-20 온트너 화면 확인).</p>
         <div class="price-row"><span class="price">55,920원</span><span class="was">69,900원</span><span class="off">20%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/9yFCAp9ooy" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3180,7 +3179,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👖</span><span class="chip">울 웜 팬츠 2종</span></div>
         <h3>지스튜디오 26FW 울블랜드 소프트 웜 팬츠 2종</h3>
-        <p class="reason">지스튜디오 26FW 울블랜드 소프트 웜 팬츠 2종입니다. 판매가 149,900원, 온트너 수수료 20%입니다(2026-12-20 온트너 화면 확인).</p>
+        <p class="reason">지스튜디오 26FW 울블랜드 소프트 웜 팬츠 2종입니다. 판매가 149,900원입니다(2026-12-20 온트너 화면 확인).</p>
         <div class="price-row"><span class="price">149,900원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/Tdxrroo83D" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3188,7 +3187,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧶</span><span class="chip">울 풀오버 3종</span></div>
         <h3>지스튜디오 26FW 뉴솜므 울 풀오버 3종</h3>
-        <p class="reason">지스튜디오 26FW 뉴솜므 울 풀오버 3종입니다. 할인 전 89,900원에서 59,900원(33%), 온트너 수수료 20%입니다(2026-12-20 온트너 화면 확인).</p>
+        <p class="reason">지스튜디오 26FW 뉴솜므 울 풀오버 3종입니다. 할인 전 89,900원에서 59,900원(33%)입니다(2026-12-20 온트너 화면 확인).</p>
         <div class="price-row"><span class="price">59,900원</span><span class="was">89,900원</span><span class="off">33%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/fUkXqYfq0Q" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3196,7 +3195,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧶</span><span class="chip">자수 풀오버</span></div>
         <h3>지스튜디오 26FW 캐시미어블렌드 기모 자수풀오버</h3>
-        <p class="reason">지스튜디오 26FW 캐시미어블렌드 기모 자수풀오버입니다. 판매가 59,900원, 온트너 수수료 20%입니다(2026-12-20 온트너 화면 확인).</p>
+        <p class="reason">지스튜디오 26FW 캐시미어블렌드 기모 자수풀오버입니다. 판매가 59,900원입니다(2026-12-20 온트너 화면 확인).</p>
         <div class="price-row"><span class="price">59,900원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/Z2JPWKauRm" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3204,7 +3203,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">알파카 하이넥 코트</span></div>
         <h3>베라왕 26FW 알파카 울 블렌드 하이넥 코트</h3>
-        <p class="reason">베라왕 26FW 알파카 울 블렌드 하이넥 코트입니다. 할인 전 299,000원에서 272,090원(9%), 온트너 수수료 20%입니다(2026-12-20 온트너 화면 확인·item 2095750039).</p>
+        <p class="reason">베라왕 26FW 알파카 울 블렌드 하이넥 코트입니다. 할인 전 299,000원에서 272,090원(9%)입니다(2026-12-20 온트너 화면 확인·item 2095750039).</p>
         <div class="price-row"><span class="price">272,090원</span><span class="was">299,000원</span><span class="off">9%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/sfzDZrKXjF" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3212,7 +3211,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧶</span><span class="chip">알파카 니트코트</span></div>
         <h3>[최초가 79,900원] 더엣지 26FW 알파카 울혼방 니트코트</h3>
-        <p class="reason">더엣지 26FW 알파카 울혼방 니트코트입니다. 최초가 79,900원에서 39,900원(50%), 온트너 수수료 20%입니다(2026-12-20 온트너 화면 확인·item 2093270327).</p>
+        <p class="reason">더엣지 26FW 알파카 울혼방 니트코트입니다. 최초가 79,900원에서 39,900원(50%)입니다(2026-12-20 온트너 화면 확인·item 2093270327).</p>
         <div class="price-row"><span class="price">39,900원</span><span class="was">79,900원</span><span class="off">50%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/jzp2YfqSxQ" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3220,14 +3219,14 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">폭스 맥시 코트</span></div>
         <h3>[최초가 199,000원] 애드아보아 26FW 폭스 블렌디드 코쿤핏 맥시 코트</h3>
-        <p class="reason">애드아보아 26FW 폭스 블렌디드 코쿤핏 맥시 코트입니다. 판매가 199,000원, 온트너 수수료 20%입니다(2026-12-20 온트너 화면 확인·item 2093379545).</p>
+        <p class="reason">애드아보아 26FW 폭스 블렌디드 코쿤핏 맥시 코트입니다. 판매가 199,000원입니다(2026-12-20 온트너 화면 확인·item 2093379545).</p>
         <div class="price-row"><span class="price">199,000원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/F5Akr0hcev" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👗</span><span class="chip">원피스</span></div>
         <h3>[최초가 99,000원] 지스튜디오 26SS 셔링 웨더프로텍션 원피스</h3>
-        <p class="reason">지스튜디오 26SS 셔링 웨더프로텍션 원피스입니다. 판매가 37,900원(최초가 99,000원), 온트너 수수료 20%입니다(2026-12-21 온트너 화면 확인·item 2080853559).</p>
+        <p class="reason">지스튜디오 26SS 셔링 웨더프로텍션 원피스입니다. 판매가 37,900원(최초가 99,000원)입니다(2026-12-21 온트너 화면 확인·item 2080853559).</p>
         <div class="price-row"><span class="price">37,900원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/SeWbmR5Zgo" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3235,7 +3234,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">셔링 사파리</span></div>
         <h3>[최초가 159,000원] 지스튜디오 26SS 웨더프로텍션 셔링 사파리</h3>
-        <p class="reason">지스튜디오 26SS 웨더프로텍션 셔링 사파리입니다. 판매가 55,900원(최초가 159,000원), 온트너 수수료 20%입니다(2026-12-21 온트너 화면 확인·item 2077109379).</p>
+        <p class="reason">지스튜디오 26SS 웨더프로텍션 셔링 사파리입니다. 판매가 55,900원(최초가 159,000원)입니다(2026-12-21 온트너 화면 확인·item 2077109379).</p>
         <div class="price-row"><span class="price">55,900원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/4cSTqLRNOb" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3243,7 +3242,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👚</span><span class="chip">린넨 니트탑</span></div>
         <h3>애드아보아 [최초가 59,000원] 25SS 프렌치린넨100 슬리브리스 니트탑 1종</h3>
-        <p class="reason">애드아보아 25SS 프렌치린넨100 슬리브리스 니트탑 1종입니다. 판매가 9,900원(최초가 59,000원), 온트너 수수료 20%입니다(2026-12-21 온트너 화면 확인·item 2087491652).</p>
+        <p class="reason">애드아보아 25SS 프렌치린넨100 슬리브리스 니트탑 1종입니다. 판매가 9,900원(최초가 59,000원)입니다(2026-12-21 온트너 화면 확인·item 2087491652).</p>
         <div class="price-row"><span class="price">9,900원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/yd1f4R3H4Q" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3251,7 +3250,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👙</span><span class="chip">브라팬티 4세트</span></div>
         <h3>비비안 젤라또 쫀득 브라팬티(끈형) 4세트</h3>
-        <p class="reason">비비안 젤라또 쫀득 브라팬티(끈형) 4세트입니다. 할인 전 109,900원에서 79,900원(27%), 온트너 수수료 15%입니다(2026-12-21 온트너 화면 확인·item 2076949430).</p>
+        <p class="reason">비비안 젤라또 쫀득 브라팬티(끈형) 4세트입니다. 할인 전 109,900원에서 79,900원(27%)입니다(2026-12-21 온트너 화면 확인·item 2076949430).</p>
         <div class="price-row"><span class="price">79,900원</span><span class="was">109,900원</span><span class="off">27%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/7IYQiL2j2c" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3259,7 +3258,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">자카드 가디건</span></div>
         <h3>르네디피 26FW 울캐시실크100 브러쉬 자카드 가디건</h3>
-        <p class="reason">르네디피 26FW 울캐시실크100 브러쉬 자카드 가디건입니다. 할인 전 149,000원에서 119,200원(20%), 온트너 수수료 15%입니다(2026-12-21 온트너 화면 확인·item 2093845468).</p>
+        <p class="reason">르네디피 26FW 울캐시실크100 브러쉬 자카드 가디건입니다. 할인 전 149,000원에서 119,200원(20%)입니다(2026-12-21 온트너 화면 확인·item 2093845468).</p>
         <div class="price-row"><span class="price">119,200원</span><span class="was">149,000원</span><span class="off">20%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/0klbH0ZmLo" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3267,7 +3266,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧶</span><span class="chip">시어니트 1+1</span></div>
         <h3>르네디피 26FW 엑스트라 파인울 100 시어니트 1+1</h3>
-        <p class="reason">르네디피 26FW 엑스트라 파인울 100 시어니트 1+1입니다. 할인 전 129,900원에서 90,930원(30%), 온트너 수수료 15%입니다(2026-12-21 온트너 화면 확인·item 2092468422).</p>
+        <p class="reason">르네디피 26FW 엑스트라 파인울 100 시어니트 1+1입니다. 할인 전 129,900원에서 90,930원(30%)입니다(2026-12-21 온트너 화면 확인·item 2092468422).</p>
         <div class="price-row"><span class="price">90,930원</span><span class="was">129,900원</span><span class="off">30%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/55YZIskRan" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3275,7 +3274,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👖</span><span class="chip">구스다운 스트레이트 팬츠</span></div>
         <h3>지스튜디오 26FW 뉴 헝가리구스다운 스트레이트 팬츠</h3>
-        <p class="reason">지스튜디오 26FW 뉴 헝가리구스다운 스트레이트 팬츠입니다. 할인 전 129,000원에서 116,100원(10%), 온트너 수수료 20%입니다(2026-12-22 온트너 화면 확인·item 2092080894).</p>
+        <p class="reason">지스튜디오 26FW 뉴 헝가리구스다운 스트레이트 팬츠입니다. 할인 전 129,000원에서 116,100원(10%)입니다(2026-12-22 온트너 화면 확인·item 2092080894).</p>
         <div class="price-row"><span class="price">116,100원</span><span class="was">129,000원</span><span class="off">10%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/J99Zg3wc1x" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3283,7 +3282,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">트위드 니트자켓</span></div>
         <h3>[최초가 179,000원] 지스튜디오 26SS 이태리 코필社 트위드 니트자켓 [블루, 핑크 ONLY]</h3>
-        <p class="reason">지스튜디오 26SS 이태리 코필社 트위드 니트자켓(블루·핑크 ONLY)입니다. 최초가 179,000원에서 64,900원, 온트너 수수료 20%입니다(2026-12-22 온트너 화면 확인·item 2077076308).</p>
+        <p class="reason">지스튜디오 26SS 이태리 코필社 트위드 니트자켓(블루·핑크 ONLY)입니다. 최초가 179,000원에서 64,900원입니다(2026-12-22 온트너 화면 확인·item 2077076308).</p>
         <div class="price-row"><span class="price">64,900원</span><span class="was">179,000원</span><span class="off">64%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/lzgrTaUxJ1" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3291,7 +3290,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👗</span><span class="chip">진주 뷔스티에</span></div>
         <h3>[최초가 99,000원] 지스튜디오 26FW 핸드메이드 FAUX 진주 뷔스티에</h3>
-        <p class="reason">지스튜디오 26FW 핸드메이드 FAUX 진주 뷔스티에입니다. 최초가 99,000원에서 69,900원, 온트너 수수료 20%입니다(2026-12-22 온트너 화면 확인·item 2089331614).</p>
+        <p class="reason">지스튜디오 26FW 핸드메이드 FAUX 진주 뷔스티에입니다. 최초가 99,000원에서 69,900원입니다(2026-12-22 온트너 화면 확인·item 2089331614).</p>
         <div class="price-row"><span class="price">69,900원</span><span class="was">99,000원</span><span class="off">29%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/VzcczfiAKp" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3303,7 +3302,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">가브리엘 시그니처 코트</span></div>
         <h3>[최초가599,000원]26FW 가브리엘 카멜100% 시그니처 코트</h3>
-        <p class="reason">바니스뉴욕 26FW 가브리엘 카멜100% 시그니처 코트입니다. 최초가 599,000원에서 519,000원(13%), 온트너 수수료 20%입니다(2026-12-23 온트너 화면 확인·item 2093741447).</p>
+        <p class="reason">바니스뉴욕 26FW 가브리엘 카멜100% 시그니처 코트입니다. 최초가 599,000원에서 519,000원(13%)입니다(2026-12-23 온트너 화면 확인·item 2093741447).</p>
         <div class="price-row"><span class="price">519,000원</span><span class="was">599,000원</span><span class="off">13%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/GUrzR9l6G9" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3311,7 +3310,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">야크울 롱코트</span></div>
         <h3>[최초가 299,000원] 지스튜디오 26FW 야크울 블렌디드 이중직 롱코트</h3>
-        <p class="reason">지스튜디오 26FW 야크울 블렌디드 이중직 롱코트입니다. 최초가 299,000원에서 149,500원(50%), 온트너 수수료 20%입니다(2026-12-23 온트너 화면 확인·item 2090680789).</p>
+        <p class="reason">지스튜디오 26FW 야크울 블렌디드 이중직 롱코트입니다. 최초가 299,000원에서 149,500원(50%)입니다(2026-12-23 온트너 화면 확인·item 2090680789).</p>
         <div class="price-row"><span class="price">149,500원</span><span class="was">299,000원</span><span class="off">50%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/qmWb47GXO0" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3319,7 +3318,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">알파카 롱코트</span></div>
         <h3>지스튜디오 26FW 이태리 델프라토社 알파카 롱코트</h3>
-        <p class="reason">지스튜디오 26FW 이태리 델프라토社 알파카 롱코트입니다. 할인 전 399,000원에서 299,000원(25%), 온트너 수수료 20%입니다(2026-12-23 온트너 화면 확인·item 2090684803).</p>
+        <p class="reason">지스튜디오 26FW 이태리 델프라토社 알파카 롱코트입니다. 할인 전 399,000원에서 299,000원(25%)입니다(2026-12-23 온트너 화면 확인·item 2090684803).</p>
         <div class="price-row"><span class="price">299,000원</span><span class="was">399,000원</span><span class="off">25%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/LXffK6G667" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3327,7 +3326,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👚</span><span class="chip">리치 벨벳 풀오버</span></div>
         <h3>[최초가 99,000원] 25FW 리치 벨벳 풀오버</h3>
-        <p class="reason">바니스뉴욕 25FW 리치 벨벳 풀오버입니다. 최초가 99,000원에서 9,900원(90%), 온트너 수수료 20%입니다(2026-12-23 온트너 화면 확인·item 2065121297).</p>
+        <p class="reason">바니스뉴욕 25FW 리치 벨벳 풀오버입니다. 최초가 99,000원에서 9,900원(90%)입니다(2026-12-23 온트너 화면 확인·item 2065121297).</p>
         <div class="price-row"><span class="price">9,900원</span><span class="was">99,000원</span><span class="off">90%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/kAsSTEx9qe" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3335,7 +3334,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👕</span><span class="chip">오비트 올인원 탑 3종</span></div>
         <h3>[최초가 89,900원] 베라왕 26FW 오비트 올인원 탑 3종</h3>
-        <p class="reason">베라왕 26FW 오비트 올인원 탑 3종입니다. 최초가 89,900원에서 49,900원(44%), 온트너 수수료 20%입니다(2026-12-23 온트너 화면 확인·item 2090402439).</p>
+        <p class="reason">베라왕 26FW 오비트 올인원 탑 3종입니다. 최초가 89,900원에서 49,900원(44%)입니다(2026-12-23 온트너 화면 확인·item 2090402439).</p>
         <div class="price-row"><span class="price">49,900원</span><span class="was">89,900원</span><span class="off">44%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/QkmClIzRiG" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3343,7 +3342,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👖</span><span class="chip">워싱벨벳 기모데님</span></div>
         <h3>[최초가 119,000원] 바니스뉴욕 25FW 워싱벨벳 기모데님</h3>
-        <p class="reason">바니스뉴욕 25FW 워싱벨벳 기모데님입니다. 최초가 119,000원에서 39,900원(66%), 온트너 수수료 20%입니다(2026-12-23 온트너 화면 확인·item 2073477659).</p>
+        <p class="reason">바니스뉴욕 25FW 워싱벨벳 기모데님입니다. 최초가 119,000원에서 39,900원(66%)입니다(2026-12-23 온트너 화면 확인·item 2073477659).</p>
         <div class="price-row"><span class="price">39,900원</span><span class="was">119,000원</span><span class="off">66%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/6yz6PMjlRX" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3351,7 +3350,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👖</span><span class="chip">헤리티지 기모 데님</span></div>
         <h3>[최초가 119,000원] 바니스뉴욕 25FW 헤리티지 기모 커브드 데님</h3>
-        <p class="reason">바니스뉴욕 25FW 헤리티지 기모 커브드 데님입니다. 최초가 119,000원에서 39,900원(66%), 온트너 수수료 20%입니다(2026-12-23 온트너 화면 확인·item 2072987010).</p>
+        <p class="reason">바니스뉴욕 25FW 헤리티지 기모 커브드 데님입니다. 최초가 119,000원에서 39,900원(66%)입니다(2026-12-23 온트너 화면 확인·item 2072987010).</p>
         <div class="price-row"><span class="price">39,900원</span><span class="was">119,000원</span><span class="off">66%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/NSOQ8R1jsL" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3359,7 +3358,7 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">라쿤울 니트맥시코트</span></div>
         <h3>[최초가 179,000원/아이보리 ONLY] 애드아보아 25FW 라쿤울 블렌디드 이중직 벨티드 니트맥시코트</h3>
-        <p class="reason">애드아보아 25FW 라쿤울 블렌디드 이중직 벨티드 니트맥시코트입니다. 최초가 179,000원에서 69,000원(61%), 온트너 수수료 20%입니다(2026-12-23 온트너 화면 확인·item 2066483687).</p>
+        <p class="reason">애드아보아 25FW 라쿤울 블렌디드 이중직 벨티드 니트맥시코트입니다. 최초가 179,000원에서 69,000원(61%)입니다(2026-12-23 온트너 화면 확인·item 2066483687).</p>
         <div class="price-row"><span class="price">69,000원</span><span class="was">179,000원</span><span class="off">61%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/3KEoNztART" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
@@ -3367,64 +3366,64 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧶</span><span class="chip">가디건</span></div>
         <h3>지스튜디오 26FW 알파카 가디건+머플러 2종</h3>
-        <p class="reason">알파카 소재 가디건과 머플러를 함께 구성한 2종 세트입니다. 119,000원에서 83,300원(30%)으로 내려왔고, 2026-12-24 CJ온스타일 화면 값이며 수수료 20% 구간입니다.</p>
-        <div class="price-row"><span class="price">83,300원</span><span class="was">119,000원</span><span class="off">30%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">알파카 소재 가디건과 머플러를 함께 구성한 2종 세트입니다. 119,000원에서 83,300원(30%)으로 내려왔고, 2026-12-24 CJ온스타일 화면 값입니다.</p>
+        <div class="price-row"><span class="price">83,300원</span><span class="was">119,000원</span><span class="off">30%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/Mf7jRuHNdJ" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">덕다운 패딩</span></div>
         <h3>까사렐 26FW 하이브리드 덕다운 니트패딩 1종</h3>
-        <p class="reason">덕다운과 니트를 결합한 하이브리드 니트패딩입니다. 159,000원에서 129,000원(19%)으로 내려왔고, 2026-12-24 CJ온스타일 화면 값이며 수수료 20% 구간입니다.</p>
-        <div class="price-row"><span class="price">129,000원</span><span class="was">159,000원</span><span class="off">19%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">덕다운과 니트를 결합한 하이브리드 니트패딩입니다. 159,000원에서 129,000원(19%)으로 내려왔고, 2026-12-24 CJ온스타일 화면 값입니다.</p>
+        <div class="price-row"><span class="price">129,000원</span><span class="was">159,000원</span><span class="off">19%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/B9vFnTRI0j" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧣</span><span class="chip">터틀넥</span></div>
         <h3>베라왕 [방송중 2만세일+앱1만] 26FW 캐시미어 울100 샬롯 터틀넥 풀오버</h3>
-        <p class="reason">캐시미어와 울 100% 소재의 샬롯 터틀넥 풀오버입니다. 69,900원에서 59,900원(14%)으로 내려왔고, 2026-12-24 CJ온스타일 화면 값이며 수수료 20% 구간입니다.</p>
-        <div class="price-row"><span class="price">59,900원</span><span class="was">69,900원</span><span class="off">14%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">캐시미어와 울 100% 소재의 샬롯 터틀넥 풀오버입니다. 69,900원에서 59,900원(14%)으로 내려왔고, 2026-12-24 CJ온스타일 화면 값입니다.</p>
+        <div class="price-row"><span class="price">59,900원</span><span class="was">69,900원</span><span class="off">14%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/VhA2iAQOMu" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👖</span><span class="chip">데님</span></div>
         <h3>바니스뉴욕 [최초가 119,000원] 25FW 이자벨 투턱 데님</h3>
-        <p class="reason">바니스뉴욕 25FW 이자벨 투턱 데님입니다. 최초가 119,000원에서 39,900원으로 내려왔고, 2026-12-24 CJ온스타일 화면 값이며 수수료 20% 구간입니다(item 2061874216).</p>
-        <div class="price-row"><span class="price">39,900원</span><span class="was">119,000원</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">바니스뉴욕 25FW 이자벨 투턱 데님입니다. 최초가 119,000원에서 39,900원으로 내려왔고, 2026-12-24 CJ온스타일 화면 값입니다(item 2061874216).</p>
+        <div class="price-row"><span class="price">39,900원</span><span class="was">119,000원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/DJYcLoUb0K" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">데님자켓</span></div>
         <h3>채컬렉티브 [최초가 99,000원] 26SS 스터드 데님자켓</h3>
-        <p class="reason">채컬렉티브 26SS 스터드 데님자켓입니다. 최초가 99,000원에서 35,900원으로 내려왔고, 2026-12-24 CJ온스타일 화면 값이며 수수료 20% 구간입니다(item 2078944506).</p>
-        <div class="price-row"><span class="price">35,900원</span><span class="was">99,000원</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">채컬렉티브 26SS 스터드 데님자켓입니다. 최초가 99,000원에서 35,900원으로 내려왔고, 2026-12-24 CJ온스타일 화면 값입니다(item 2078944506).</p>
+        <div class="price-row"><span class="price">35,900원</span><span class="was">99,000원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/1WAGd5OXZ2" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👖</span><span class="chip">커브드 데님</span></div>
         <h3>까사렐 [최초가 79,900원] 26FW 컬러 커브드 데님 2종</h3>
-        <p class="reason">까사렐 26FW 컬러 커브드 데님 2종입니다. 59,900원에서 10% 할인한 53,910원이고, 2026-12-24 CJ온스타일 화면 값이며 수수료 20% 구간입니다(item 2090665817).</p>
-        <div class="price-row"><span class="price">53,910원</span><span class="was">59,900원</span><span class="off">10%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">까사렐 26FW 컬러 커브드 데님 2종입니다. 59,900원에서 10% 할인한 53,910원이고, 2026-12-24 CJ온스타일 화면 값입니다(item 2090665817).</p>
+        <div class="price-row"><span class="price">53,910원</span><span class="was">59,900원</span><span class="off">10%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/ogWWl5oANH" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">구스 트렌치 다운</span></div>
         <h3>르네디피 26FW 헝가리 구스 트렌치 다운</h3>
-        <p class="reason">르네디피 26FW 헝가리 구스 트렌치 다운입니다. 2026-12-25 CJ온스타일 화면 값 259,000원이고 수수료 15% 구간입니다(item 2093359014).</p>
-        <div class="price-row"><span class="price">259,000원</span><span class="ship">수수료 15%</span></div>
+        <p class="reason">르네디피 26FW 헝가리 구스 트렌치 다운입니다. 2026-12-25 CJ온스타일 화면 값 259,000원입니다(item 2093359014).</p>
+        <div class="price-row"><span class="price">259,000원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/V9Zm5cezsq" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧶</span><span class="chip">캐시미어 가디건</span></div>
         <h3>베라왕 26FW 캐시미어100 홀가먼트 비쥬 가디건</h3>
-        <p class="reason">베라왕 26FW 캐시미어100 홀가먼트 비쥬 가디건입니다. 2026-12-25 CJ온스타일 화면 값 149,000원이고 수수료 20% 구간입니다(item 2093114469).</p>
-        <div class="price-row"><span class="price">149,000원</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">베라왕 26FW 캐시미어100 홀가먼트 비쥬 가디건입니다. 2026-12-25 CJ온스타일 화면 값 149,000원입니다(item 2093114469).</p>
+        <div class="price-row"><span class="price">149,000원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/vPIa7DiATm" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
@@ -3433,80 +3432,80 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">비딩 자수 가디건</span></div>
         <h3>에르헴 26FW 캐시미어100 카시오페아 비딩 자수 가디건 1종</h3>
-        <p class="reason">에르헴 26FW 캐시미어100 카시오페아 비딩 자수 가디건 1종입니다. 원가 189,000원에서 151,200원(20% 할인)이고, 2026-12-25 CJ온스타일 온트너 화면 기준 수수료 15% 구간입니다(item 2091086936).</p>
-        <div class="price-row"><span class="price">151,200원</span><span class="was">189,000원</span><span class="off">20%</span><span class="ship">수수료 15%</span></div>
+        <p class="reason">에르헴 26FW 캐시미어100 카시오페아 비딩 자수 가디건 1종입니다. 원가 189,000원에서 151,200원(20% 할인)이고, 2026-12-25 CJ온스타일 온트너 화면 값입니다(item 2091086936).</p>
+        <div class="price-row"><span class="price">151,200원</span><span class="was">189,000원</span><span class="off">20%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/K7ickzarJo" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧶</span><span class="chip">캐시미어 롤넥</span></div>
         <h3>베라왕 26FW 캐시미어100 롤넥 풀오버</h3>
-        <p class="reason">베라왕 26FW 캐시미어100 롤넥 풀오버입니다. 2026-12-25 CJ온스타일 온트너 화면 값 119,000원이고 수수료 20% 구간입니다(item 2093118761).</p>
-        <div class="price-row"><span class="price">119,000원</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">베라왕 26FW 캐시미어100 롤넥 풀오버입니다. 2026-12-25 CJ온스타일 온트너 화면 값 119,000원입니다(item 2093118761).</p>
+        <div class="price-row"><span class="price">119,000원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/7oUxNHUs1y" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧶</span><span class="chip">터틀넥 니트 3종</span></div>
         <h3>[최초가 79,900원] 더엣지 26FW 울실크블렌드 터틀넥 니트 3종</h3>
-        <p class="reason">더엣지 26FW 울실크블렌드 터틀넥 니트 3종입니다. 최초가 79,900원에서 59,900원(25% 할인)이고, 2026-12-25 CJ온스타일 온트너 화면 기준 수수료 20% 구간입니다(item 2089149934).</p>
-        <div class="price-row"><span class="price">59,900원</span><span class="was">79,900원</span><span class="off">25%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">더엣지 26FW 울실크블렌드 터틀넥 니트 3종입니다. 최초가 79,900원에서 59,900원(25% 할인)이고, 2026-12-25 CJ온스타일 온트너 화면 값입니다(item 2089149934).</p>
+        <div class="price-row"><span class="price">59,900원</span><span class="was">79,900원</span><span class="off">25%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/jI5lQnRgxR" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">✨</span><span class="chip">니트탑 3종</span></div>
         <h3>[최초가 79,900원] 채컬렉티브 26SS 아세테이트 블렌디드 니트탑 3종</h3>
-        <p class="reason">채컬렉티브 26SS 아세테이트 블렌디드 니트탑 3종입니다. 최초가 79,900원에서 25,900원(68% 할인)이고, 2026-12-25 CJ온스타일 온트너 화면 기준 수수료 20% 구간입니다(item 2079162741).</p>
-        <div class="price-row"><span class="price">25,900원</span><span class="was">79,900원</span><span class="off">68%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">채컬렉티브 26SS 아세테이트 블렌디드 니트탑 3종입니다. 최초가 79,900원에서 25,900원(68% 할인)이고, 2026-12-25 CJ온스타일 온트너 화면 값입니다(item 2079162741).</p>
+        <div class="price-row"><span class="price">25,900원</span><span class="was">79,900원</span><span class="off">68%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/2YoF3JZqc3" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧶</span><span class="chip">캐시미어 골지 니트</span></div>
         <h3>지스튜디오 26FW 캐시미어100 골지 니트</h3>
-        <p class="reason">지스튜디오 26FW 캐시미어100 골지 니트입니다. 할인전 139,000원에서 111,200원(20% 할인)이고, 2026-12-26 CJ온스타일 온트너 화면 기준 수수료 20% 구간입니다(item 2088725816).</p>
-        <div class="price-row"><span class="price">111,200원</span><span class="was">139,000원</span><span class="off">20%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">지스튜디오 26FW 캐시미어100 골지 니트입니다. 할인전 139,000원에서 111,200원(20% 할인)이고, 2026-12-26 CJ온스타일 온트너 화면 값입니다(item 2088725816).</p>
+        <div class="price-row"><span class="price">111,200원</span><span class="was">139,000원</span><span class="off">20%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/b1L2en80Kn" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👜</span><span class="chip">레더 파크백</span></div>
         <h3>바니스뉴욕 레더 파크백</h3>
-        <p class="reason">바니스뉴욕 레더 파크백입니다. 할인전 299,000원에서 134,550원(55% 할인)이고, 2026-12-26 CJ온스타일 온트너 화면 기준 수수료 20% 구간입니다(item 2078259993).</p>
-        <div class="price-row"><span class="price">134,550원</span><span class="was">299,000원</span><span class="off">55%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">바니스뉴욕 레더 파크백입니다. 할인전 299,000원에서 134,550원(55% 할인)이고, 2026-12-26 CJ온스타일 온트너 화면 값입니다(item 2078259993).</p>
+        <div class="price-row"><span class="price">134,550원</span><span class="was">299,000원</span><span class="off">55%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/eTxWOQzkCJ" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👗</span><span class="chip">모헤어 원피스</span></div>
         <h3>지스튜디오 26FW 레이어드 모헤어원피스</h3>
-        <p class="reason">지스튜디오 26FW 레이어드 모헤어원피스입니다. 할인전 99,000원에서 79,000원(20% 할인)이고, 2026-12-26 CJ온스타일 온트너 화면 기준 수수료 20% 구간입니다(item 2088090452).</p>
-        <div class="price-row"><span class="price">79,000원</span><span class="was">99,000원</span><span class="off">20%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">지스튜디오 26FW 레이어드 모헤어원피스입니다. 할인전 99,000원에서 79,000원(20% 할인)이고, 2026-12-26 CJ온스타일 온트너 화면 값입니다(item 2088090452).</p>
+        <div class="price-row"><span class="price">79,000원</span><span class="was">99,000원</span><span class="off">20%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/9x3BGkeoAa" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👖</span><span class="chip">위노나 팬츠</span></div>
         <h3>베라왕 26FW 스트레이트 위노나 팬츠</h3>
-        <p class="reason">베라왕 26FW 스트레이트 위노나 팬츠입니다. 할인전 79,900원에서 59,900원(25% 할인)이고, 2026-12-26 CJ온스타일 온트너 화면 기준 수수료 20% 구간입니다(item 2089339925).</p>
-        <div class="price-row"><span class="price">59,900원</span><span class="was">79,900원</span><span class="off">25%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">베라왕 26FW 스트레이트 위노나 팬츠입니다. 할인전 79,900원에서 59,900원(25% 할인)이고, 2026-12-26 CJ온스타일 온트너 화면 값입니다(item 2089339925).</p>
+        <div class="price-row"><span class="price">59,900원</span><span class="was">79,900원</span><span class="off">25%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/iFtuo3xeiu" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧶</span><span class="chip">브러시드 니트</span></div>
         <h3>드베로타 26FW 캐시울100 브러시드 니트점퍼</h3>
-        <p class="reason">드베로타 26FW 캐시울100 브러시드 니트점퍼입니다. 할인전 199,000원에서 159,000원(20% 할인)이고, 2026-12-26 CJ온스타일 온트너 화면 기준 수수료 20% 구간입니다(item 2092478723).</p>
-        <div class="price-row"><span class="price">159,000원</span><span class="was">199,000원</span><span class="off">20%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">드베로타 26FW 캐시울100 브러시드 니트점퍼입니다. 할인전 199,000원에서 159,000원(20% 할인)이고, 2026-12-26 CJ온스타일 온트너 화면 값입니다(item 2092478723).</p>
+        <div class="price-row"><span class="price">159,000원</span><span class="was">199,000원</span><span class="off">20%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/uuoQYYIHaz" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👚</span><span class="chip">브이넥 루즈핏니트</span></div>
         <h3>지스튜디오 26FW 캐시미어100 브이넥 루즈핏니트</h3>
-        <p class="reason">지스튜디오 26FW 캐시미어100 브이넥 루즈핏니트입니다. 할인전 129,000원에서 116,100원(10% 할인)이고, 2026-12-26 CJ온스타일 온트너 화면 기준 수수료 20% 구간입니다(item 2088726099).</p>
-        <div class="price-row"><span class="price">116,100원</span><span class="was">129,000원</span><span class="off">10%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">지스튜디오 26FW 캐시미어100 브이넥 루즈핏니트입니다. 할인전 129,000원에서 116,100원(10% 할인)이고, 2026-12-26 CJ온스타일 온트너 화면 값입니다(item 2088726099).</p>
+        <div class="price-row"><span class="price">116,100원</span><span class="was">129,000원</span><span class="off">10%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/l0No5EksHx" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
     </div>
@@ -3516,24 +3515,24 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">레더 다운</span></div>
         <h3>베라왕 26FW FAUX밍크 카라 레더 다운</h3>
-        <p class="reason">베라왕 26FW FAUX밍크 카라 레더 다운입니다. 할인전 159,000원에서 120,840원(24% 할인)이고, 2026-12-27 CJ온스타일 온트너 화면 기준 수수료 20% 구간입니다(item 2095280270).</p>
-        <div class="price-row"><span class="price">120,840원</span><span class="was">159,000원</span><span class="off">24%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">베라왕 26FW FAUX밍크 카라 레더 다운입니다. 할인전 159,000원에서 120,840원(24% 할인)이고, 2026-12-27 CJ온스타일 온트너 화면 값입니다(item 2095280270).</p>
+        <div class="price-row"><span class="price">120,840원</span><span class="was">159,000원</span><span class="off">24%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/Hw0wiHuNne" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧣</span><span class="chip">캐시미어 머플러</span></div>
         <h3>지스튜디오 26FW 캐시미어100 더블페이스 양면 머플러</h3>
-        <p class="reason">지스튜디오 26FW 캐시미어100 더블페이스 양면 머플러입니다. 할인전 179,000원에서 149,000원(17% 할인)이고, 2026-12-27 CJ온스타일 온트너 화면 기준 수수료 19% 구간입니다(item 2092743705).</p>
-        <div class="price-row"><span class="price">149,000원</span><span class="was">179,000원</span><span class="off">17%</span><span class="ship">수수료 19%</span></div>
+        <p class="reason">지스튜디오 26FW 캐시미어100 더블페이스 양면 머플러입니다. 할인전 179,000원에서 149,000원(17% 할인)이고, 2026-12-27 CJ온스타일 온트너 화면 값입니다(item 2092743705).</p>
+        <div class="price-row"><span class="price">149,000원</span><span class="was">179,000원</span><span class="off">17%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/ikDuNomc32" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">클라우드 자켓</span></div>
         <h3>바니스뉴욕 26FW 컬러밤 울블렌드 클라우드 자켓</h3>
-        <p class="reason">바니스뉴욕 [최초가 129,000원] 26FW 컬러밤 울블렌드 클라우드 자켓입니다. 할인전 99,000원에서 79,000원(20% 할인)이고, 2026-12-27 CJ온스타일 온트너 화면 기준 수수료 20% 구간입니다(item 2091727623).</p>
-        <div class="price-row"><span class="price">79,000원</span><span class="was">99,000원</span><span class="off">20%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">바니스뉴욕 [최초가 129,000원] 26FW 컬러밤 울블렌드 클라우드 자켓입니다. 할인전 99,000원에서 79,000원(20% 할인)이고, 2026-12-27 CJ온스타일 온트너 화면 값입니다(item 2091727623).</p>
+        <div class="price-row"><span class="price">79,000원</span><span class="was">99,000원</span><span class="off">20%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/nb0iQ0IqMq" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
@@ -3541,24 +3540,24 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">나그랑 후드 집업</span></div>
         <h3>드베로타 [2만원인하] 26FW 호주산 울 100 나그랑 후드 집업</h3>
-        <p class="reason">드베로타 [2만원인하] 26FW 호주산 울 100 나그랑 후드 집업입니다. 2026-12-27 CJ온스타일 온트너 화면 기준 판매가 99,000원이고 수수료 20% 구간입니다(item 2092480677).</p>
-        <div class="price-row"><span class="price">99,000원</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">드베로타 [2만원인하] 26FW 호주산 울 100 나그랑 후드 집업입니다. 2026-12-27 CJ온스타일 온트너 화면 기준 판매가 99,000원입니다(item 2092480677).</p>
+        <div class="price-row"><span class="price">99,000원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/s15NZ5tKt3" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧶</span><span class="chip">러플 가디건 3종</span></div>
         <h3>더엣지 [최초가 79,900원] 26FW 워셔블 울혼방 니팅 러플 가디건 3종</h3>
-        <p class="reason">더엣지 [최초가 79,900원] 26FW 워셔블 울혼방 니팅 러플 가디건 3종입니다. 2026-12-27 CJ온스타일 온트너 화면 기준 판매가 39,900원이고 수수료 20% 구간입니다(item 2089553357).</p>
-        <div class="price-row"><span class="price">39,900원</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">더엣지 [최초가 79,900원] 26FW 워셔블 울혼방 니팅 러플 가디건 3종입니다. 2026-12-27 CJ온스타일 온트너 화면 기준 판매가 39,900원입니다(item 2089553357).</p>
+        <div class="price-row"><span class="price">39,900원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/Kt3Pg6A2oz" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">캐시미어 가디건</span></div>
         <h3>베라왕 26FW 캐시미어100 샬롯 홀가먼트 가디건</h3>
-        <p class="reason">베라왕 26FW 캐시미어100 샬롯 홀가먼트 가디건입니다. 할인전 189,000원에서 160,650원(15% 할인)이고, 2026-12-27 CJ온스타일 온트너 화면 기준 수수료 20% 구간입니다(item 2091808843).</p>
-        <div class="price-row"><span class="price">160,650원</span><span class="was">189,000원</span><span class="off">15%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">베라왕 26FW 캐시미어100 샬롯 홀가먼트 가디건입니다. 할인전 189,000원에서 160,650원(15% 할인)이고, 2026-12-27 CJ온스타일 온트너 화면 값입니다(item 2091808843).</p>
+        <div class="price-row"><span class="price">160,650원</span><span class="was">189,000원</span><span class="off">15%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/i16MsgRklq" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
@@ -3566,24 +3565,24 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">컬리 부클 하프코트</span></div>
         <h3>더엣지 [최초가 99,900원] 26FW 컬리 부클 하프코트</h3>
-        <p class="reason">더엣지 [최초가 99,900원] 26FW 컬리 부클 하프코트입니다. 2026-12-27 CJ온스타일 온트너 화면 기준 판매가 69,900원이고 수수료 20% 구간입니다(item 2093356410).</p>
-        <div class="price-row"><span class="price">69,900원</span><span class="was">99,900원</span><span class="off">30%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">더엣지 [최초가 99,900원] 26FW 컬리 부클 하프코트입니다. 2026-12-27 CJ온스타일 온트너 화면 기준 판매가 69,900원입니다(item 2093356410).</p>
+        <div class="price-row"><span class="price">69,900원</span><span class="was">99,900원</span><span class="off">30%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/ZCd814DrZd" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">알파카 롱 니트코트</span></div>
         <h3>M12 [최초가 69,900원] 26FW 알파카블렌드 롱 니트코트 1종</h3>
-        <p class="reason">M12 [최초가 69,900원] 26FW 알파카블렌드 롱 니트코트 1종입니다. 2026-12-27 CJ온스타일 온트너 화면 기준 판매가 39,900원이고 수수료 20% 구간입니다(item 2092825059).</p>
-        <div class="price-row"><span class="price">39,900원</span><span class="was">69,900원</span><span class="off">43%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">M12 [최초가 69,900원] 26FW 알파카블렌드 롱 니트코트 1종입니다. 2026-12-27 CJ온스타일 온트너 화면 기준 판매가 39,900원입니다(item 2092825059).</p>
+        <div class="price-row"><span class="price">39,900원</span><span class="was">69,900원</span><span class="off">43%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/lHJU8FQgnb" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">헤링본 퀼팅코트</span></div>
         <h3>바니스뉴욕 [최초가 239,000원] 26FW 윈터 아르젠토 헤링본 퀼팅코트</h3>
-        <p class="reason">바니스뉴욕 [최초가 239,000원] 26FW 윈터 아르젠토 헤링본 퀼팅코트입니다. 2026-12-27 CJ온스타일 온트너 화면 기준 판매가 199,000원이고 수수료 20% 구간입니다(item 2093944162).</p>
-        <div class="price-row"><span class="price">199,000원</span><span class="was">239,000원</span><span class="off">17%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">바니스뉴욕 [최초가 239,000원] 26FW 윈터 아르젠토 헤링본 퀼팅코트입니다. 2026-12-27 CJ온스타일 온트너 화면 기준 판매가 199,000원입니다(item 2093944162).</p>
+        <div class="price-row"><span class="price">199,000원</span><span class="was">239,000원</span><span class="off">17%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/4vOR2ykpnu" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
@@ -3591,24 +3590,24 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧶</span><span class="chip">캐시미어 투웨이 가디건</span></div>
         <h3>애드아보아 [최초가 149,000원] 26FW 캐시미어100 투웨이 가디건</h3>
-        <p class="reason">애드아보아 [최초가 149,000원] 26FW 캐시미어100 투웨이 가디건입니다. 2026-12-28 CJ온스타일 온트너 화면 기준 판매가 149,000원이고 수수료 20% 구간입니다(item 2091528238).</p>
-        <div class="price-row"><span class="price">149,000원</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">애드아보아 [최초가 149,000원] 26FW 캐시미어100 투웨이 가디건입니다. 2026-12-28 CJ온스타일 온트너 화면 기준 판매가 149,000원입니다(item 2091528238).</p>
+        <div class="price-row"><span class="price">149,000원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/sciOPy5V9p" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧶</span><span class="chip">헤어리 쉬어 가디건</span></div>
         <h3>바니스뉴욕 [최초가 109,000원] 26FW 비비 헤어리 쉬어 가디건</h3>
-        <p class="reason">바니스뉴욕 [최초가 109,000원] 26FW 비비 헤어리 쉬어 가디건입니다. 2026-12-28 CJ온스타일 온트너 화면 기준 판매가 99,000원이고 수수료 20% 구간입니다(item 2091955118).</p>
-        <div class="price-row"><span class="price">99,000원</span><span class="was">109,000원</span><span class="off">9%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">바니스뉴욕 [최초가 109,000원] 26FW 비비 헤어리 쉬어 가디건입니다. 2026-12-28 CJ온스타일 온트너 화면 기준 판매가 99,000원입니다(item 2091955118).</p>
+        <div class="price-row"><span class="price">99,000원</span><span class="was">109,000원</span><span class="off">9%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/J8MVyocuNy" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧶</span><span class="chip">울블렌드 페플럼</span></div>
         <h3>더엣지 [최초가 69,900원] 26FW 울블렌드 페플럼 가디건</h3>
-        <p class="reason">더엣지 [최초가 69,900원] 26FW 울블렌드 페플럼 가디건입니다. 2026-12-28 CJ온스타일 온트너 화면 기준 판매가 39,900원이고 수수료 20% 구간입니다(item 2080810650).</p>
-        <div class="price-row"><span class="price">39,900원</span><span class="was">69,900원</span><span class="off">43%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">더엣지 [최초가 69,900원] 26FW 울블렌드 페플럼 가디건입니다. 2026-12-28 CJ온스타일 온트너 화면 기준 판매가 39,900원입니다(item 2080810650).</p>
+        <div class="price-row"><span class="price">39,900원</span><span class="was">69,900원</span><span class="off">43%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/7aC4JhL6It" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
@@ -3616,24 +3615,24 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">컬리퍼 재킷 다운</span></div>
         <h3>바니스뉴욕 [최초가 219,000원]26FW 모건 컬리퍼 재킷 다운</h3>
-        <p class="reason">바니스뉴욕 [최초가 219,000원]26FW 모건 컬리퍼 재킷 다운입니다. 2026-12-28 CJ온스타일 온트너 화면 기준 판매가 169,000원(최초가 219,000원·23% 할인)이고 수수료 20% 구간입니다(item 2091053485).</p>
-        <div class="price-row"><span class="price">169,000원</span><span class="was">219,000원</span><span class="off">23%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">바니스뉴욕 [최초가 219,000원]26FW 모건 컬리퍼 재킷 다운입니다. 2026-12-28 CJ온스타일 온트너 화면 기준 판매가 169,000원(최초가 219,000원·23% 할인)입니다(item 2091053485).</p>
+        <div class="price-row"><span class="price">169,000원</span><span class="was">219,000원</span><span class="off">23%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/gl5pvBzWSF" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">리복 골프 롱패딩</span></div>
         <h3>리복 골프 26FW 펌프 워밍 롱패딩 남성 여성 공용</h3>
-        <p class="reason">리복 골프 26FW 펌프 워밍 롱패딩 남성 여성 공용입니다. 2026-12-28 CJ온스타일 온트너 화면 기준 판매가 104,000원(할인 전 139,000원·25% 할인)이고 수수료 15% 구간입니다(item 2096213568).</p>
-        <div class="price-row"><span class="price">104,000원</span><span class="was">139,000원</span><span class="off">25%</span><span class="ship">수수료 15%</span></div>
+        <p class="reason">리복 골프 26FW 펌프 워밍 롱패딩 남성 여성 공용입니다. 2026-12-28 CJ온스타일 온트너 화면 기준 판매가 104,000원(할인 전 139,000원·25% 할인)입니다(item 2096213568).</p>
+        <div class="price-row"><span class="price">104,000원</span><span class="was">139,000원</span><span class="off">25%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/tqNaWhKQoH" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👖</span><span class="chip">서먼 울 와이드 팬츠</span></div>
         <h3>바니스뉴욕 [최초가 159,000원]25FW 서먼 울 와이드 팬츠</h3>
-        <p class="reason">바니스뉴욕 [최초가 159,000원]25FW 서먼 울 와이드 팬츠입니다. 2026-12-28 CJ온스타일 온트너 화면 기준 판매가 49,000원(최초가 159,000원)이고 수수료 20% 구간입니다(item 2064928845).</p>
-        <div class="price-row"><span class="price">49,000원</span><span class="was">159,000원</span><span class="off">69%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">바니스뉴욕 [최초가 159,000원]25FW 서먼 울 와이드 팬츠입니다. 2026-12-28 CJ온스타일 온트너 화면 기준 판매가 49,000원(최초가 159,000원)입니다(item 2064928845).</p>
+        <div class="price-row"><span class="price">49,000원</span><span class="was">159,000원</span><span class="off">69%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/vIQSRQht8A" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
@@ -3641,24 +3640,24 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">브러시드 캐시미어100 코트</span></div>
         <h3>베라왕 26FW 브러시드 캐시미어100 코트</h3>
-        <p class="reason">베라왕 26FW 브러시드 캐시미어100 코트입니다. 2026-12-28 CJ온스타일 온트너 화면 기준 판매가 1,701,000원(할인 전 1,890,000원·10% 할인)이고 수수료 20% 구간입니다(item 2094034264).</p>
-        <div class="price-row"><span class="price">1,701,000원</span><span class="was">1,890,000원</span><span class="off">10%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">베라왕 26FW 브러시드 캐시미어100 코트입니다. 2026-12-28 CJ온스타일 온트너 화면 기준 판매가 1,701,000원(할인 전 1,890,000원·10% 할인)입니다(item 2094034264).</p>
+        <div class="price-row"><span class="price">1,701,000원</span><span class="was">1,890,000원</span><span class="off">10%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/sren7p5Dji" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👗</span><span class="chip">캐시미어울 니트원피스</span></div>
         <h3>애드아보아 [최초가 119,000원] 26SS 캐시미어울 블렌디드 니트원피스</h3>
-        <p class="reason">애드아보아 [최초가 119,000원] 26SS 캐시미어울 블렌디드 니트원피스입니다. 2026-12-28 CJ온스타일 온트너 화면 기준 판매가 39,900원(최초가 119,000원)이고 수수료 20% 구간입니다(item 2077646583).</p>
-        <div class="price-row"><span class="price">39,900원</span><span class="was">119,000원</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">애드아보아 [최초가 119,000원] 26SS 캐시미어울 블렌디드 니트원피스입니다. 2026-12-28 CJ온스타일 온트너 화면 기준 판매가 39,900원(최초가 119,000원)입니다(item 2077646583).</p>
+        <div class="price-row"><span class="price">39,900원</span><span class="was">119,000원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/EGQWGTvjQj" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👖</span><span class="chip">칼라거펠트 기모 데님팬츠</span></div>
         <h3>칼라거펠트 [최초가 79,900원] 테이퍼드핏 기모 데님팬츠</h3>
-        <p class="reason">칼라거펠트 [최초가 79,900원] 테이퍼드핏 기모 데님팬츠입니다. 2026-12-28 CJ온스타일 온트너 화면 기준 판매가 29,900원(최초가 79,900원)이고 수수료 20% 구간입니다(item 2040053688).</p>
-        <div class="price-row"><span class="price">29,900원</span><span class="was">79,900원</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">칼라거펠트 [최초가 79,900원] 테이퍼드핏 기모 데님팬츠입니다. 2026-12-28 CJ온스타일 온트너 화면 기준 판매가 29,900원(최초가 79,900원)입니다(item 2040053688).</p>
+        <div class="price-row"><span class="price">29,900원</span><span class="was">79,900원</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/NGzeZim4zn" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
@@ -3666,24 +3665,24 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧥</span><span class="chip">시어링 후드 베스트</span></div>
         <h3>더엣지 [최초가 69,900원] 26FW 시어링 후드 베스트</h3>
-        <p class="reason">더엣지 [최초가 69,900원] 26FW 시어링 후드 베스트입니다. 2026-12-29 CJ온스타일 온트너 화면 기준 판매가 35,910원(할인 전 39,900원·10% 할인, 최초가 69,900원)이고 수수료 20% 구간입니다(item 2094746285).</p>
-        <div class="price-row"><span class="price">35,910원</span><span class="was">39,900원</span><span class="off">10%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">더엣지 [최초가 69,900원] 26FW 시어링 후드 베스트입니다. 2026-12-29 CJ온스타일 온트너 화면 기준 판매가 35,910원(할인 전 39,900원·10% 할인, 최초가 69,900원)입니다(item 2094746285).</p>
+        <div class="price-row"><span class="price">35,910원</span><span class="was">39,900원</span><span class="off">10%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/TwI3ej7xWi" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧶</span><span class="chip">카멜 실크 핸드메이드 케이프</span></div>
         <h3>지스튜디오 26FW 카멜 실크 블렌디드 핸드메이드 케이프</h3>
-        <p class="reason">지스튜디오 26FW 카멜 실크 블렌디드 핸드메이드 케이프입니다. 2026-12-29 CJ온스타일 온트너 화면 기준 판매가 134,100원(할인 전 149,000원·10% 할인)이고 수수료 20% 구간입니다(item 2092080547).</p>
-        <div class="price-row"><span class="price">134,100원</span><span class="was">149,000원</span><span class="off">10%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">지스튜디오 26FW 카멜 실크 블렌디드 핸드메이드 케이프입니다. 2026-12-29 CJ온스타일 온트너 화면 기준 판매가 134,100원(할인 전 149,000원·10% 할인)입니다(item 2092080547).</p>
+        <div class="price-row"><span class="price">134,100원</span><span class="was">149,000원</span><span class="off">10%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/POS4goDjd2" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👖</span><span class="chip">알파카 울 니트팬츠</span></div>
         <h3>지스튜디오 26FW 알파카 울 홀가먼트 니트팬츠</h3>
-        <p class="reason">지스튜디오 26FW 알파카 울 홀가먼트 니트팬츠입니다. 2026-12-29 CJ온스타일 온트너 화면 기준 판매가 81,750원(할인 전 109,000원·25% 할인)이고 수수료 20% 구간입니다(item 2089624047).</p>
-        <div class="price-row"><span class="price">81,750원</span><span class="was">109,000원</span><span class="off">25%</span><span class="ship">수수료 20%</span></div>
+        <p class="reason">지스튜디오 26FW 알파카 울 홀가먼트 니트팬츠입니다. 2026-12-29 CJ온스타일 온트너 화면 기준 판매가 81,750원(할인 전 109,000원·25% 할인)입니다(item 2089624047).</p>
+        <div class="price-row"><span class="price">81,750원</span><span class="was">109,000원</span><span class="off">25%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/gAZ8Q0DfFv" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
@@ -3691,16 +3690,16 @@
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">🧶</span><span class="chip">버튼업 하이넥 풀오버</span></div>
         <h3>에르헴 26FW 캐시미어 100 버튼업 하이넥 풀오버 1종</h3>
-        <p class="reason">에르헴 26FW 캐시미어 100 버튼업 하이넥 풀오버 1종입니다. 2026-12-30 CJ온스타일 온트너 화면 기준 판매가 126,650원(할인 전 149,000원·15% 할인)이고 수수료 15% 구간입니다(item 2095334020).</p>
-        <div class="price-row"><span class="price">126,650원</span><span class="was">149,000원</span><span class="off">15%</span><span class="ship">수수료 15%</span></div>
+        <p class="reason">에르헴 26FW 캐시미어 100 버튼업 하이넥 풀오버 1종입니다. 2026-12-30 CJ온스타일 온트너 화면 기준 판매가 126,650원(할인 전 149,000원·15% 할인)입니다(item 2095334020).</p>
+        <div class="price-row"><span class="price">126,650원</span><span class="was">149,000원</span><span class="off">15%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/5CeeJy6jzz" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
       <article class="card">
         <div class="card-top"><span class="emoji" aria-hidden="true">👖</span><span class="chip">스트라이프 와이드팬츠</span></div>
         <h3>에르헴 [방송중 앱5만] 캐시미어울 스트라이프 와이드팬츠 1종</h3>
-        <p class="reason">에르헴 [방송중 앱5만] 캐시미어울 스트라이프 와이드팬츠 1종입니다. 2026-12-30 CJ온스타일 온트너 화면 기준 판매가 99,000원(할인 전 149,000원·34% 할인)이고 수수료 15% 구간입니다(item 2091238734).</p>
-        <div class="price-row"><span class="price">99,000원</span><span class="was">149,000원</span><span class="off">34%</span><span class="ship">수수료 15%</span></div>
+        <p class="reason">에르헴 [방송중 앱5만] 캐시미어울 스트라이프 와이드팬츠 1종입니다. 2026-12-30 CJ온스타일 온트너 화면 기준 판매가 99,000원(할인 전 149,000원·34% 할인)입니다(item 2091238734).</p>
+        <div class="price-row"><span class="price">99,000원</span><span class="was">149,000원</span><span class="off">34%</span><span class="ship">CJ온스타일</span></div>
         <a class="btn cjon" href="https://cjon.style/ppwt1rMuY4" target="_blank" rel="sponsored nofollow noopener">CJ온스타일에서 보기</a>
       </article>
 
